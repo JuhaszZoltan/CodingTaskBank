@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  color: #1f2a44;
+  background-color: #e8ecf6;
+  font-family: Verdana, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+#drawing {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+#drawing line {
+  stroke: #7486b8;
+  stroke-width: 2;
+}
+
+#drawing circle {
+  fill: #d1495b;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 4px 16px;
+  border: 1px solid #7486b8;
+  text-align: right;
+}
+
+form label {
+  margin-right: 12px;
+}
+
+.error {
+  color: #b3261e;
+}
+
+.success {
+  color: #1b6e3c;
+  font-weight: bold;
+}

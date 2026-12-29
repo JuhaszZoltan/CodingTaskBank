@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hány kézfogás?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Hány kézfogás?</h1>
+    <p>Egy társaságban mindenki mindenkivel kezet fog, pontosan egyszer. Rajzoljunk minden embernek egy pontot, minden kézfogásnak egy vonalat! Az ilyen rajz neve a matematikában teljes gráf.</p>
+
+    <p>
+      <label for="people">Hányan vannak?</label>
+      <input type="range" id="people" min="2" max="10" value="5">
+      <span id="people-label"></span>
+    </p>
+    <svg id="drawing" viewBox="0 0 300 300" role="img" aria-label="A társaság rajza"></svg>
+    <p>Kézfogások száma: <strong id="handshakes"></strong></p>
+
+    <h2>Táblázat</h2>
+    <table>
+      <thead>
+        <tr><th>Ember</th><th>Kézfogás</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+
+    <h2>Villámkérdés</h2>
+    <form id="quiz">
+      <p>Hány kézfogás van egy 11 fős társaságban?</p>
+      <label><input type="radio" name="answer" value="22"> 22</label>
+      <label><input type="radio" name="answer" value="55"> 55</label>
+      <label><input type="radio" name="answer" value="110"> 110</label>
+      <label><input type="radio" name="answer" value="121"> 121</label>
+      <button type="submit">Ellenőrzés</button>
+    </form>
+    <p id="quiz-result"></p>
+  </main>
+
+  <script src="draw.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

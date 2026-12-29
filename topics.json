@@ -246,6 +246,83 @@
       ]
     },
     {
+      "id": "html-css",
+      "title": "HTML és CSS",
+      "description": "Weboldalak kész szövegből és képekből: szabályos HTML, saját stíluslap vagy Bootstrap, telefonra és széles képernyőre.",
+      "tasks": [
+        {
+          "id": "buso-carnival",
+          "title": "Busójárás",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: kész szövegből szabályos HTML-oldal, két lebegtetett képpel és egy kiegészítendő stíluslappal."
+        },
+        {
+          "id": "hoopoe",
+          "title": "Búbos banka",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: ismertető oldal lebegtetett képekkel, összevont cellás táblázattal és saját stíluslappal, telefonra is."
+        },
+        {
+          "id": "coat-of-arms",
+          "title": "Címertan",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: listák, lábjegyzet és osztályokkal színezett kártyák saját CSS-sel, telefonos elrendezéssel."
+        },
+        {
+          "id": "dragon-boat",
+          "title": "Sárkányhajó",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat Bootstrap 5-tel: rugalmas képek, két töréspontos rács, táblázat és egy kevés saját CSS."
+        },
+        {
+          "id": "handmade-paper",
+          "title": "Merített papír",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: weboldal drótváz alapján, saját stíluslappal, telefonra és széles képernyőre."
+        }
+      ]
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript",
+      "description": "Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok és az oldal tartalmának módosítása.",
+      "tasks": [
+        {
+          "id": "easter-curd",
+          "title": "Sárgatúró",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: egy recept hozzávalóinak átszámítása, eseménykezeléssel, saját függvénnyel és hibás adat jelzésével."
+        },
+        {
+          "id": "oasis-riddle",
+          "title": "Tevék és struccok",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: fejtörő két beviteli mezővel, feltételekkel, a tippek számlálásával és pontos visszajelzéssel."
+        },
+        {
+          "id": "complete-graphs",
+          "title": "Hány kézfogás?",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: csúszka, egymásba ágyazott ciklus, ciklussal épített táblázat és rádiógombos villámkérdés."
+        },
+        {
+          "id": "forest-railway",
+          "title": "Erdei vasút",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: legördülő listák feltöltése tömbből, menetidő és jegyár számítása, a megállók kiírása mindkét irányban."
+        }
+      ]
+    },
+    {
       "id": "aspnet-mvc",
       "title": "ASP.NET Core MVC",
       "description": "Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.",

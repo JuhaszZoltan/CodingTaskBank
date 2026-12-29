@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vadgesztenye Erdei Vasút</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Vadgesztenye Erdei Vasút</h1>
+    <p>A kisvonat a völgyből a kilátóig jár. Válaszd ki, hol szállsz fel, és meddig utazol!</p>
+
+    <form id="planner">
+      <label for="from">Honnan?</label>
+      <select id="from"></select>
+      <label for="to">Hová?</label>
+      <select id="to"></select>
+      <button type="submit">Mutasd az utat</button>
+    </form>
+
+    <p id="message"></p>
+
+    <section id="result" hidden>
+      <h2>Az utad</h2>
+      <p>Menetidő: <strong id="duration"></strong></p>
+      <p>Jegyár: <strong id="price"></strong></p>
+      <h3>Megállók</h3>
+      <ol id="stops"></ol>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

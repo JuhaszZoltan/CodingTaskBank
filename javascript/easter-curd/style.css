@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  color: #40330f;
+  background-color: #fff6d6;
+  font-family: Verdana, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+h1,
+h2 {
+  color: #8a5a00;
+}
+
+input {
+  width: 70px;
+  padding: 6px;
+  font-size: 1rem;
+}
+
+#message {
+  min-height: 1.6em;
+  margin: 0;
+}
+
+.error {
+  color: #b3261e;
+  font-weight: bold;
+}

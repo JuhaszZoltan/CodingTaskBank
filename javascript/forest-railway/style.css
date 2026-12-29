@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  color: #24361f;
+  background-color: #dfead6;
+  font-family: Verdana, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+h1,
+h2 {
+  color: #7a3b12;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+}
+
+select,
+button {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 16px;
+}
+
+.error {
+  color: #b3261e;
+  font-weight: bold;
+}

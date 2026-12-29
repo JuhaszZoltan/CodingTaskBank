@@ -77,6 +77,29 @@ Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapc
 | [Trolihálózat](sql/trolley-lines/README.md) | középhaladó | 60 perc |
 | [Kockaverseny](sql/cube-contest/README.md) | középhaladó | 60 perc |
 
+### HTML és CSS
+
+Weboldalak kész szövegből és képekből: szabályos HTML, saját stíluslap vagy Bootstrap, telefonra és széles képernyőre.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Busójárás](html-css/buso-carnival/README.md) | kezdő | 45 perc |
+| [Búbos banka](html-css/hoopoe/README.md) | alapvizsga | 60 perc |
+| [Címertan](html-css/coat-of-arms/README.md) | alapvizsga | 60 perc |
+| [Sárkányhajó](html-css/dragon-boat/README.md) | alapvizsga | 60 perc |
+| [Merített papír](html-css/handmade-paper/README.md) | alapvizsga | 60 perc |
+
+### JavaScript
+
+Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok és az oldal tartalmának módosítása.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Sárgatúró](javascript/easter-curd/README.md) | kezdő | 45 perc |
+| [Tevék és struccok](javascript/oasis-riddle/README.md) | kezdő | 45 perc |
+| [Hány kézfogás?](javascript/complete-graphs/README.md) | középhaladó | 60 perc |
+| [Erdei vasút](javascript/forest-railway/README.md) | középhaladó | 60 perc |
+
 ### ASP.NET Core MVC
 
 Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.

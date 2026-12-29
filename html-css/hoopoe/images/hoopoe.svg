@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#dfeaf2"/>
+<circle cx="320" cy="70" r="34" fill="#ffe29a"/>
+<path d="M0 352 Q200 330 400 352 V400 H0Z" fill="#8fae6b"/>
+<rect x="60" y="334" width="230" height="20" rx="10" fill="#7a5a3a"/>
+<g transform="translate(40 40) scale(1 1)">
+<g transform="rotate(-78 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g><g transform="rotate(-60 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g><g transform="rotate(-42 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g><g transform="rotate(-24 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g><g transform="rotate(-6 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g><g transform="rotate(10 178 92)"><path d="M178 92 q-9 -34 0 -66 q9 32 0 66z" fill="#d98a4e"/><path d="M178 38 q-4 -7 0 -14 q4 7 0 14z" fill="#1d1a18"/></g>
+<path d="M60 236 L18 330 L40 336 L92 252Z" fill="#1d1a18"/><path d="M36 286 l24 10 l-6 14 l-25 -10z" fill="#fff"/>
+<path d="M160 82 C196 70 214 92 206 116 C204 160 186 232 120 262 C80 272 62 250 70 226 C92 176 130 150 142 110 C146 96 150 86 160 82Z" fill="#d98a4e"/>
+<path d="M132 160 C96 176 62 214 44 268 C82 274 126 250 142 208Z" fill="#1d1a18"/>
+<g stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M122 174 L138 204"/><path d="M104 190 L122 226"/><path d="M84 210 L102 246"/><path d="M66 236 L80 260"/></g>
+<path d="M204 94 Q250 96 286 126 Q246 112 203 108Z" fill="#2a2522"/>
+<circle cx="188" cy="97" r="5" fill="#111"/>
+<path d="M112 262 l-2 34 m24 -40 l4 34" stroke="#6d5b4d" stroke-width="6" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="196" viewBox="0 0 160 196">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M5 0 V10" stroke="#222" stroke-width="1.6"/></pattern></defs>
+<path d="M15 10 H145 V95 C145 145 110 172 80 186 C50 172 15 145 15 95Z" fill="#fff"/>
+<path d="M15 10 H145 V95 C145 145 110 172 80 186 C50 172 15 145 15 95Z" fill="url(#h)" stroke="#222" stroke-width="4"/>
+</svg>

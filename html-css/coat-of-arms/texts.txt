@@ -1,0 +1,46 @@
+Címertan
+
+A címertan, más néven heraldika a címerek leírásával és szabályaival foglalkozik.* A középkori lovagot a sisakja miatt nem lehetett felismerni, a pajzsát viszont messziről is. Ezért kellett, hogy a rajta lévő jel egyszerű és feltűnő legyen.
+
+A címer részei
+Pajzs
+Sisak
+Sisakdísz
+Takaró
+Jelmondat
+
+A pajzs a legfontosabb: címer lehet pajzs egymagában is, a többi rész viszont pajzs nélkül nem.
+
+Mázak
+A címertan a színeket mázaknak hívja. Két csoportjuk van:
+Fémek: arany és ezüst.
+Színek: vörös, kék, zöld, bíbor és fekete.
+A legfontosabb szabály: fémre ne kerüljön fém, színre ne kerüljön szín. Az arany csillag vörös pajzson messziről is látszik, a sárga csillag fehéren alig.
+
+Hogyan nyomtatták a színeket?
+A régi könyveket feketével nyomtatták, ezért minden mázhoz tartozik egy vonalkázás. A jelöléseket Silvester Petra Sancta 1638-ban kiadott könyve terjesztette el.
+
+Arany
+pontok
+#d4af37
+Ezüst
+üres
+#c0c0c0
+Vörös
+függőleges vonalak
+#b3262e
+Kék
+vízszintes vonalak
+#1f4e9c
+Zöld
+balról jobbra lejtő vonalak
+#2e7d32
+Bíbor
+jobbról balra lejtő vonalak
+#7b1fa2
+Fekete
+rács
+#222222
+
+* A szó a kikiáltó, vagyis a herold nevéből ered: ő jelentette be a lovagokat a tornán. Bővebben: Wikipédia
+https://hu.wikipedia.org/wiki/Heraldika

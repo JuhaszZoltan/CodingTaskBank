@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+<rect width="400" height="440" fill="#e6e0d2"/>
+<path d="M285 230 C350 210 385 270 372 335 C360 385 300 385 282 345Z" fill="#a78b5f" stroke="#6b5734" stroke-width="4"/>
+<path d="M300 235 q-10 -26 14 -34 q22 2 14 30z" fill="#a78b5f" stroke="#6b5734" stroke-width="4"/>
+<path d="M112 440 L130 235 Q200 195 270 235 L288 440Z" fill="#5b6f7f"/>
+<g stroke="#2d3b46" stroke-width="3" stroke-dasharray="8 5">
+<rect x="140" y="270" width="52" height="48" fill="#b5533c"/><rect x="205" y="300" width="58" height="52" fill="#d9a441"/>
+<rect x="150" y="345" width="50" height="55" fill="#4f7a52"/><rect x="215" y="380" width="46" height="60" fill="#8c5a86"/></g>
+<path d="M126 135 Q200 40 274 135 Q282 205 200 228 Q118 205 126 135Z" fill="#efe3c8" stroke="#a8946a" stroke-width="4"/>
+<path d="M120 120 Q200 20 280 120 Q250 96 200 96 Q150 96 120 120Z" fill="#7b3b2a"/>
+<ellipse cx="168" cy="146" rx="15" ry="11" fill="#1f1a15"/><ellipse cx="232" cy="146" rx="15" ry="11" fill="#1f1a15"/>
+<path d="M160 188 q14 -10 27 0 t27 0 t27 0" fill="none" stroke="#1f1a15" stroke-width="6" stroke-linecap="round"/>
+<path d="M200 156 v16" stroke="#a8946a" stroke-width="6" stroke-linecap="round"/>
+</svg>

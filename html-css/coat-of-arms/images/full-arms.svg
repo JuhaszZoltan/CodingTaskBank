@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+<rect width="400" height="440" fill="#fffdf6"/>
+<g fill="#2f5d8a" stroke="#1e3b57" stroke-width="3"><path d="M160 130 C90 110 60 170 92 205 C52 215 60 270 96 268 C80 300 104 326 122 316 L140 190Z"/><path d="M240 130 C310 110 340 170 308 205 C348 215 340 270 304 268 C320 300 296 326 278 316 L260 190Z"/></g>
+<path d="M132 190 H268 V285 C268 330 232 352 200 366 C168 352 132 330 132 285Z" fill="#b3262e" stroke="#222" stroke-width="4"/>
+<path d="M200 212 l11 27 29 2 -22 19 7 28 -25 -15 -25 15 7 -28 -22 -19 29 -2z" fill="#f0c33c" stroke="#7a5a10" stroke-width="2"/>
+<path d="M164 184 Q160 116 200 112 Q240 116 236 184Z" fill="#c3c9cf" stroke="#555" stroke-width="3"/>
+<path d="M172 146 H228 V158 H172Z" fill="#333"/><path d="M182 158 V182 M194 158 V182 M206 158 V182 M218 158 V182" stroke="#555" stroke-width="3"/>
+<path d="M168 112 l4 -20 14 12 14 -16 14 16 14 -12 4 20z" fill="#f0c33c" stroke="#7a5a10" stroke-width="2"/>
+<path d="M200 86 C188 70 190 44 210 26 C208 44 220 50 218 66 C216 80 208 84 200 86Z" fill="#fff" stroke="#777" stroke-width="2"/>
+<path d="M84 384 Q200 412 316 384 L330 412 Q200 442 70 412Z" fill="#f2e3b8" stroke="#8b7340" stroke-width="3"/>
+<text x="200" y="418" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#3a2f1d">Lassan, de biztosan</text>
+<path d="M346 330 L262 300" stroke="#5b4a2f" stroke-width="2"/><circle cx="346" cy="330" r="15" fill="#fff" stroke="#5b4a2f" stroke-width="2"/><text x="346" y="336" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#3a2f1d">1</text><path d="M346 120 L232 150" stroke="#5b4a2f" stroke-width="2"/><circle cx="346" cy="120" r="15" fill="#fff" stroke="#5b4a2f" stroke-width="2"/><text x="346" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#3a2f1d">2</text><path d="M300 44 L222 56" stroke="#5b4a2f" stroke-width="2"/><circle cx="300" cy="44" r="15" fill="#fff" stroke="#5b4a2f" stroke-width="2"/><text x="300" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#3a2f1d">3</text><path d="M30 170 L84 180" stroke="#5b4a2f" stroke-width="2"/><circle cx="30" cy="170" r="15" fill="#fff" stroke="#5b4a2f" stroke-width="2"/><text x="30" y="176" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#3a2f1d">4</text><path d="M30 360 L92 396" stroke="#5b4a2f" stroke-width="2"/><circle cx="30" cy="360" r="15" fill="#fff" stroke="#5b4a2f" stroke-width="2"/><text x="30" y="366" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#3a2f1d">5</text>
+</svg>
