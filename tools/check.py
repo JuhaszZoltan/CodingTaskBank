@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 # Nyelv, adatbázis-kezelő vagy keretrendszer; a több változatban megoldható lapokon ez a blokk címe.
 LANGUAGES = {
-    "python": "Pythonban", "csharp": "C#-ban", "winforms": "WinFormsban", "wpf": "WPF-ben",
+    "python": "Pythonban", "csharp": "C#-ban", "winforms": "WinFormsban", "wpf": "WPF-ben", "maui": "MAUI-ban",
     "sql": "", "mariadb": "MariaDB-ben", "tsql": "T-SQL-ben", "sqlite": "SQLite-ban",
     "html-css": "", "javascript": "JavaScriptben", "typescript": "TypeScriptben",
 }

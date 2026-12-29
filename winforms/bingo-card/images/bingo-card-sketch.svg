@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" width="500" height="440" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="498.5" height="438.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H492.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H499.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Bingókártya</text>
+<path d="M474 11 l8 8 M482 11 l-8 8 M448 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<rect x="20" y="44" width="260" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="150.0" y="62.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Új kártya</text>
+<rect x="20" y="84" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="72" y="84" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="124" y="84" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="176" y="84" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="228" y="84" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="136" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="72" y="136" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="124" y="136" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="176" y="136" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="228" y="136" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="188" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="72" y="188" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="124" y="188" width="52" height="52" fill="#fbe7a1" stroke="#8c97a6"/>
+<text x="150.0" y="218.5" font-size="12.5" fill="#5d6878" text-anchor="middle" font-weight="400" font-style="italic">X</text>
+<rect x="176" y="188" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="228" y="188" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="240" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="72" y="240" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="124" y="240" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="176" y="240" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="228" y="240" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="292" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="72" y="292" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="124" y="292" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="176" y="292" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="228" y="292" width="52" height="52" fill="#ffffff" stroke="#8c97a6"/>
+<text x="292" y="104" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">25 mező, a program hozza létre</text>
+<text x="292" y="122" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">kattintásra jelölt, újra: jelöletlen</text>
+<rect x="20" y="354" width="260" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="28" y="369.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">BINGÓ!</text>
+<text x="292" y="369" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">csak nyeréskor látszik</text>
+<rect x="20" y="392" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<text x="27" y="408" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">bingo.txt</text>
+<rect x="200" y="390" width="80" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="240.0" y="408.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Mentés</text>
+</svg>

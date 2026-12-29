@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466 482" width="466" height="482" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="464.5" height="480.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H458.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H465.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Királynők a táblán</text>
+<path d="M440 11 l8 8 M448 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M414 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(22.0 24.0)">
+<text x="0.0" y="47.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">A tábla mérete (sor × oszlop):</text>
+<rect x="196" y="30" width="54" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="203.0" y="46.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">8</text>
+<line x1="230" y1="30" x2="230" y2="54" stroke="#8c97a6"/>
+<path d="M236 40 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<rect x="258" y="30" width="54" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="265.0" y="46.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">8</text>
+<line x1="292" y1="30" x2="292" y2="54" stroke="#8c97a6"/>
+<path d="M298 40 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<rect x="326" y="28" width="96" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="374.0" y="46.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Új tábla</text>
+<text x="0.0" y="80.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="600">Feladvány megoldva!</text>
+<text x="0.0" y="103.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Királynők: 8 / 8</text>
+<rect x="0" y="116" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="116" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="116" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="116" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<text x="140.0" y="145.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="160" y="116" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="116" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="116" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="116" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="156" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="156" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="156" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="156" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="156" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="156" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<text x="220.0" y="185.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="240" y="156" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="156" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="196" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="196" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="196" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="196" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="196" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="196" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="196" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="196" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<text x="300.0" y="225.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="0" y="236" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="236" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="236" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<text x="100.0" y="265.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="120" y="236" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="236" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="236" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="236" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="236" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="276" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<text x="20.0" y="305.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="40" y="276" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="276" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="276" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="276" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="276" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="276" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="276" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="316" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="316" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="316" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="316" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="316" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="316" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="316" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<text x="260.0" y="345.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="280" y="316" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="356" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="356" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="80" y="356" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="356" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="356" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<text x="180.0" y="385.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="200" y="356" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="356" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="356" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="0" y="396" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="40" y="396" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<text x="60.0" y="425.4" font-size="26" fill="#1b2330" text-anchor="middle">♛</text>
+<rect x="80" y="396" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="120" y="396" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="160" y="396" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="200" y="396" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="240" y="396" width="40" height="40" fill="#cd853f" stroke="#d3d3d3" stroke-width="1"/>
+<rect x="280" y="396" width="40" height="40" fill="#ffe4c4" stroke="#d3d3d3" stroke-width="1"/>
+</g>
+</svg>

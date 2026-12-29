@@ -41,7 +41,7 @@
 <rect x="196" y="354" width="164" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="204.0" y="369.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Elköltve: 5400 Ft</text>
 <rect x="20" y="382" width="160" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="28.0" y="397.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Maradt: -400 Ft</text>
+<text x="28.0" y="397.7" font-size="13" fill="#ff0000" text-anchor="start" font-weight="400" font-style="italic">Maradt: -400 Ft</text>
 <rect x="196" y="382" width="164" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="204.0" y="397.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Ebből étel: 2750 Ft</text>
 <rect x="20" y="422" width="120" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>

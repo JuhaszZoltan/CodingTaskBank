@@ -107,6 +107,128 @@
       ]
     },
     {
+      "id": "csharp-algorithms",
+      "title": "C# algoritmusok",
+      "description": "Konzolos programok, amelyekben nem egy lekérdezés, hanem egy jól átgondolt algoritmus a megoldás: sorozatok, mátrixok, titkosírások, játékok és keresések.",
+      "languages": [
+        "csharp"
+      ],
+      "tasks": [
+        {
+          "id": "longest-tennis-set",
+          "title": "A leghosszabb teniszjátszma",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: labdamenetek sorából játékok, a játékokból egy teljes teniszjátszma, saját osztállyal, amely a játék szabályát is ismeri."
+        },
+        {
+          "id": "laser-shooting",
+          "title": "Lézerlövészet",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: koordinátákból távolság, távolságból pontszám, pontszámokból végeredmény, saját osztállyal és csoportosítással."
+        },
+        {
+          "id": "subtitles",
+          "title": "Videófelirat átalakítása",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: két soronként összetartozó adatok beolvasása, időszámítás, és egy valódi feliratformátum (`.srt`) előállítása."
+        },
+        {
+          "id": "web-server-log",
+          "title": "Egy webszerver naplója",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: valódi naplófájl feldolgozása többféle elválasztóval, hiányzó értékkel és angol dátummal, saját osztállyal és csoportosítással."
+        },
+        {
+          "id": "hammer-throw",
+          "title": "Kalapácsvetés",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: szám, rontott és kihagyott kísérlet egy oszlopban, két adat egy mezőben, és a döntősök listája új fájlba."
+        },
+        {
+          "id": "character-decoder",
+          "title": "Karakterek képpontokból",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: képpontokból rajzolt betűk beolvasása, megjelenítése és felismerése összehasonlítással."
+        },
+        {
+          "id": "bingo",
+          "title": "Bingó",
+          "level": "vizsgaszint",
+          "time": "100 perc",
+          "summary": "Vizsgaszintű feladat: 5×5-ös kártyák mátrixban, sorok, oszlopok és átlók ellenőrzése, és egy teljes játék lejátszása."
+        },
+        {
+          "id": "adfgvx-cipher",
+          "title": "ADFGVX-titkosírás",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy félkész titkosító osztály befejezése lépésről lépésre, kétdimenziós kódtáblával."
+        },
+        {
+          "id": "playfair-cipher",
+          "title": "Playfair-titkosírás",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: betűpárok titkosítása és visszafejtése egy 5×5-ös kulcstáblával, saját osztályban."
+        },
+        {
+          "id": "n-queens",
+          "title": "Királynők a sakktáblán",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: egy rekurzív keresés kiegészítése, amely minden szabályos elhelyezést megtalál."
+        },
+        {
+          "id": "chat-log",
+          "title": "Csevegések naplója",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: időpontok és időtartamok, két fájl összevetése, és a leghosszabb csend megkeresése egymást átfedő beszélgetések között."
+        },
+        {
+          "id": "game-of-life",
+          "title": "Életjáték",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: Conway életjátéka mátrixban, generációról generációra, élő konzolos megjelenítéssel."
+        },
+        {
+          "id": "turning-grille",
+          "title": "Titkosírás forgó ráccsal",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: egy forgatható kódlemez szimulálása mátrixszal, kivételdobással és a rács szabályosságának ellenőrzésével."
+        },
+        {
+          "id": "reversi",
+          "title": "Reversi",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: egy táblás játék állásának elemzése mátrixszal, nyolc irányban, a legjobb lépés megkereséséig."
+        },
+        {
+          "id": "crossword",
+          "title": "Keresztrejtvény rácsa",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: egy keresztrejtvény beolvasása mátrixba, a szavak hosszának statisztikája és a mezők automatikus számozása."
+        },
+        {
+          "id": "maze",
+          "title": "Útkeresés labirintusban",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: egy labirintus beolvasása mátrixba, és út keresése a bejárattól a kijáratig visszalépéssel."
+        }
+      ]
+    },
+    {
       "id": "csharp-linq",
       "title": "C# LINQ",
       "description": "Konzolos programok, amelyek egy adatfájlból LINQ-lekérdezésekkel válaszolnak kérdésekre.",
@@ -129,6 +251,13 @@
           "summary": "Középhaladó feladat: napló beolvasása saját osztályba, időpontok átszámítása saját metódussal, egyszerű LINQ-lekérdezések és új fájl készítése."
         },
         {
+          "id": "helsinki-1952",
+          "title": "Helsinki, 1952",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: a leghíresebb magyar olimpiai szereplés adatai, számolás feltétellel, összegzés és csoportosítás LINQ-kal."
+        },
+        {
           "id": "island-nations",
           "title": "Szigetvilág",
           "level": "középhaladó",
@@ -143,11 +272,39 @@
           "summary": "Középhaladó feladat: valódi adatok beolvasása saját osztályba, összetett mező szétbontása, háromféle válasz egy bekért évre, és két csoportosítás (`GroupBy`)."
         },
         {
+          "id": "airliners",
+          "title": "Utasszállító repülőgépek",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: repülőgéptípusok adatai, szöveges tartományból kiolvasott szám, csoportosítás évtized és sebesség szerint LINQ-kal."
+        },
+        {
           "id": "paper-planes",
           "title": "Papírrepülő-verseny",
           "level": "középhaladó",
           "time": "75 perc",
           "summary": "Középhaladó feladat: soronként öt mérés beolvasása tömbbe, a három legjobb összege számított tulajdonságként, százalék, szűrt csoportosítás és eredménylista fájlba."
+        },
+        {
+          "id": "dairy-farm",
+          "title": "Tehenészet",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: amikor a fájl több sora tartozik egyetlen objektumhoz, heti összesítés és rokonsági keresés azonosító alapján."
+        },
+        {
+          "id": "mountain-bike-marathon",
+          "title": "Hegyikerékpár-maraton",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: egy verseny eredménylistája, versenyidő mint időtartam, rejtett adat a rajtszámban, csoportosítások LINQ-kal."
+        },
+        {
+          "id": "football-pools",
+          "title": "Totóeredmények",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: 1630 fogadási forduló adatai, egy `int` változóba már nem férő összeg, és karakterek számolása LINQ-kal."
         },
         {
           "id": "hiking-tours",
@@ -171,6 +328,13 @@
           "summary": "Vizsgaszintű feladat, középpontban a csoportosítással: `GroupBy`, összegek, átlagok és csoportonkénti legjobbak LINQ-kal."
         },
         {
+          "id": "super-bowl",
+          "title": "Super Bowl-döntők",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: összetett mezők szétbontása, római számok, csoportosítás, halmazművelet és egy új fájl futó számlálókkal."
+        },
+        {
           "id": "food-order",
           "title": "Falatfutár",
           "level": "vizsgaszint",
@@ -188,8 +352,8 @@
     },
     {
       "id": "winforms",
-      "title": "Windows Forms",
-      "description": "Egyablakos asztali programok vezérlőkkel és eseményekkel.",
+      "title": "Grafikus alkalmazások (WinForms, WPF, MAUI)",
+      "description": "Egyablakos programok vezérlőkkel és eseményekkel, Windows Formsban vagy WPF-ben; hat feladat telefonra is, MAUI-ban.",
       "languages": [
         "csharp"
       ],
@@ -199,49 +363,278 @@
           "title": "Edzésnapló",
           "level": "kezdő",
           "time": "45 perc",
-          "summary": "Kezdő Windows Forms-feladat: vezérlők és beállításaik, eseménykezelés, a beírt adat ellenőrzése és összegzés egy mezőben."
+          "summary": "Kezdő feladat: vezérlők és beállításaik, eseménykezelés, a beírt adat ellenőrzése és összegzés egy mezőben.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
+        },
+        {
+          "id": "marathon-speed",
+          "title": "Bükk Maraton",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő asztali feladat: választás legördülő listából, idő beolvasása és ellenőrzése, számolás két mértékegységben.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "sudoku-checker",
+          "title": "Sudoku-ellenőrző",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő asztali feladat: szám léptetése két gombbal, szöveg hosszának kiírása gépelés közben, ellenőrzés üzenetablakkal.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
         },
         {
           "id": "pocket-money",
           "title": "Zsebpénz-napló",
           "level": "kezdő",
           "time": "60 perc",
-          "summary": "Kezdő Windows Forms-feladat tippekkel: eseménykezelés, számolás mezőkben, megerősítő ablak, a végén a `ComboBox` használata."
+          "summary": "Kezdő feladat tippekkel: eseménykezelés, számolás mezőkben, megerősítő ablak, a végén választás legördülő listából.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
         },
         {
           "id": "cruising-speed",
           "title": "Utazósebesség",
           "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Középhaladó Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben."
-        },
-        {
-          "id": "gingerbread-workshop",
-          "title": "Mézeskalács-műhely",
-          "level": "középhaladó",
-          "time": "60 perc",
-          "summary": "Középhaladó Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen."
+          "summary": "Középhaladó feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
         },
         {
           "id": "dna-checker",
           "title": "DNS-ellenőrző",
           "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Középhaladó Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal."
+          "summary": "Középhaladó feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
+        },
+        {
+          "id": "playfair-text",
+          "title": "Playfair: a titkosítandó szöveg",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó asztali feladat: szöveg folyamatos ellenőrzése több szabállyal, állapot jelzése színnel, a hibás rész kijelölése.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "gingerbread-workshop",
+          "title": "Mézeskalács-műhely",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó asztali feladat: legördülő lista feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
         },
         {
           "id": "clock-tower",
           "title": "Toronyóra",
           "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Középhaladó Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása."
+          "summary": "Középhaladó feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
         },
         {
           "id": "ancient-trees",
           "title": "Famatuzsálemek",
           "level": "középhaladó",
           "time": "75 perc",
-          "summary": "Középhaladó Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel."
+          "summary": "Középhaladó asztali feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "bingo-card",
+          "title": "Bingókártya",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: vezérlők létrehozása futás közben, véletlen számok ismétlés nélkül, nyerés vizsgálata, mentés fájlba.",
+          "languages": [
+            "winforms",
+            "wpf",
+            "maui"
+          ]
+        },
+        {
+          "id": "hammer-throw",
+          "title": "Kalapácsvetés",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű asztali feladat: adatfájl beolvasása saját osztályba, választás legördülő listából, kép megjelenítése, helyezés kiszámítása.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "chat-log",
+          "title": "Csevegések",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű asztali feladat: dátum és idő beolvasása fájlból, két legördülő lista feltöltése ismétlődés nélkül, szűrés és időtartamok összegzése.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "cipher-table",
+          "title": "Kódtábla-ellenőrző",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű asztali feladat: fájl kiválasztása párbeszédablakban, szövegfájl megjelenítése táblázatként, több szempontú ellenőrzés egymásba ágyazott ciklusokkal.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "letter-reader",
+          "title": "Betűfelismerő",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű asztali feladat: rajzolható rács, beolvasás saját osztályba nyolcsoros egységekből, minták összehasonlítása.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "queens-puzzle",
+          "title": "Királynők a táblán",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű asztali feladat: változó méretű tábla létrehozása, kétdimenziós tömb, a sakk ütési szabályainak vizsgálata.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "maze-maker",
+          "title": "Labirintuskészítő",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó asztali feladat: vezérlők létrehozása futás közben, kétdimenziós tömb, mentés szövegfájlba párbeszédablakkal és hibakezeléssel.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "maze-solver",
+          "title": "Útkereső",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó asztali feladat: szövegfájl beolvasása kétdimenziós tömbbe, útkereső algoritmus megírása leírás alapján, megjelenítés lépésenként, időzítővel.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "game-of-life",
+          "title": "Életjáték",
+          "level": "haladó",
+          "time": "120 perc",
+          "summary": "Haladó asztali feladat: szimuláció kétdimenziós tömbbel, időzítő, állás mentése és betöltése fájlválasztó ablakkal.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        },
+        {
+          "id": "crossword-maker",
+          "title": "Keresztrejtvény-készítő",
+          "level": "haladó",
+          "time": "120 perc",
+          "summary": "Haladó asztali feladat: rács szerkesztése kattintással, szókezdetek keresése kétdimenziós tömbben, automatikus sorszámozás.",
+          "languages": [
+            "winforms",
+            "wpf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maui",
+      "title": "Mobilalkalmazások (.NET MAUI)",
+      "description": "Androidos appok, amelyek a telefon képességeire épülnek: időzítő, érzékelő, navigáció, hálózat, adatbázis, helymeghatározás.",
+      "languages": [
+        "maui"
+      ],
+      "tasks": [
+        {
+          "id": "egg-timer",
+          "title": "Lágy tojás",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő mobilos feladat: választólista, visszaszámláló időzítővel, rezgés, megjegyzett beállítás."
+        },
+        {
+          "id": "spirit-level",
+          "title": "Vízmérték",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó mobilos feladat: gyorsulásmérő olvasása, dőlésszög számítása, vezérlő mozgatása, rezgés."
+        },
+        {
+          "id": "farmers-market",
+          "title": "Termelői piac",
+          "level": "középhaladó",
+          "time": "90 perc",
+          "summary": "Középhaladó mobilos feladat: beépített adatfájl, két fül, részletek oldal, kedvencek megjegyzése."
+        },
+        {
+          "id": "travel-money",
+          "title": "Útipénz",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó mobilos feladat: adat lekérése webes szolgáltatásból, átváltás, hibakezelés, mentett árfolyam."
+        },
+        {
+          "id": "plant-care",
+          "title": "Szobanövények",
+          "level": "haladó",
+          "time": "120 perc",
+          "summary": "Haladó mobilos feladat: SQLite-adatbázis a telefonon, felvétel, módosítás, törlés, számított állapot, rendezés."
+        },
+        {
+          "id": "treasure-hunt",
+          "title": "Kincskereső",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó mobilos feladat: helymeghatározás, engedélykérés, távolság számítása, folyamatos követés, rezgés."
         }
       ]
     },
@@ -286,9 +679,11 @@
     {
       "id": "sql",
       "title": "SQL-lekérdezések",
-      "description": "Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapcsolótábláig.",
+      "description": "Adatbázisok lekérdezése és módosítása MariaDB-ben, T-SQL-ben (SQL Server) és SQLite-ban, az első táblától az ablakfüggvényekig.",
       "languages": [
-        "sql"
+        "mariadb",
+        "tsql",
+        "sqlite"
       ],
       "tasks": [
         {
@@ -297,6 +692,20 @@
           "level": "kezdő",
           "time": "45 perc",
           "summary": "Kezdő feladat: egy adatbázis és egyetlen tábla létrehozása, majd szűrés, számított oszlop és csoportosítás SQL-ben."
+        },
+        {
+          "id": "hungarian-towns",
+          "title": "Magyarország városai",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: valódi adatok 346 városról, szűréssel, három tábla összekapcsolásával és csoportosítással."
+        },
+        {
+          "id": "juice-maker",
+          "title": "Gyümölcslevek kiszállítása",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy év kiszállításainak lekérdezése, dátumra szűréssel, összegzéssel és csoportosítással."
         },
         {
           "id": "reader-survey",
@@ -313,6 +722,55 @@
           "summary": "Középhaladó feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal."
         },
         {
+          "id": "protected-birds",
+          "title": "Védett madarak",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: Magyarország védett madárfajai három egymásra épülő táblában, hiányzó (`NULL`) adatokkal."
+        },
+        {
+          "id": "tour-of-hungary",
+          "title": "Tour de Hongrie 2020",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy kerékpárverseny szakaszeredményei, idő típusú oszloppal, összesített idővel és a kiesettekkel."
+        },
+        {
+          "id": "marathon-relay",
+          "title": "Maratonváltó",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy futóverseny időeredményei, másodpercben tárolt idővel, csapatonkénti összegzéssel."
+        },
+        {
+          "id": "euroskills",
+          "title": "EuroSkills 2018: a szakmák versenye",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy szakmai Európa-bajnokság eredményei, feltételes megszámolással és részt nem vevő országokkal."
+        },
+        {
+          "id": "ninepin-bowling",
+          "title": "Tekebajnokság",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy tekeverseny eredményhirdető táblázata, három szempont szerinti rendezéssel és összegzéssel."
+        },
+        {
+          "id": "public-libraries",
+          "title": "Nyilvános könyvtárak",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: 1375 könyvtár valódi címe, szövegrészek kezelésével, irányítószámokkal és különböző értékek megszámolásával."
+        },
+        {
+          "id": "blue-ribbon-regatta",
+          "title": "Kékszalag vitorlásverseny",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: 556 hajó eredménye egy balatoni vitorlásversenyen, célba nem ért hajókkal és százalékszámítással."
+        },
+        {
           "id": "guitar-bands",
           "title": "Gitárosok és zenekarok",
           "level": "középhaladó",
@@ -327,11 +785,130 @@
           "summary": "Középhaladó feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja."
         },
         {
+          "id": "spa-waters",
+          "title": "Gyógyvizek és fürdők",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: magyarországi fürdők és gyógyvizek, kapcsolótáblával, hiányzó párok keresésével."
+        },
+        {
+          "id": "paralympics",
+          "title": "Magyar érmek a paralimpiákon",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: a magyar paralimpiai érmek öt táblában, adatjavítással, éremtáblázattal és feltételes összegzéssel."
+        },
+        {
           "id": "cube-contest",
           "title": "Kockaverseny",
           "level": "középhaladó",
           "time": "60 perc",
           "summary": "Középhaladó feladat: egy rosszul tervezett tábla átalakítása, az öt azonos szerepű oszlopból öt sor lesz."
+        },
+        {
+          "id": "event-planner",
+          "title": "Rendezvényszervező",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy rendezvényszervező cég decemberi naptára, dátumszámítással és egymást átfedő eseményekkel."
+        },
+        {
+          "id": "development-centre",
+          "title": "Fejlesztőközpont",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: kis adatbázis öt táblával, ahol az eredményt kézzel is ellenőrizheted."
+        },
+        {
+          "id": "family-inn",
+          "title": "Családi fogadó",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy hétszobás fogadó féléves foglalásai, vendégéjszakákkal és szabad szobák keresésével."
+        },
+        {
+          "id": "language-exams",
+          "title": "Nyelvvizsgák",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy nyelviskola negyedéves vizsgái, betelt időpontokkal, szabad helyekkel és dátumidő típussal."
+        },
+        {
+          "id": "oldtimer-rental",
+          "title": "Oldtimer autókölcsönző",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy veterán autókat kölcsönző cég egyhavi bérlései, bevétellel és soha ki nem bérelt autókkal."
+        },
+        {
+          "id": "parking-garage",
+          "title": "Parkolóház",
+          "level": "vizsgaszint",
+          "time": "75 perc",
+          "summary": "Vizsgaszintű feladat: egy ötszintes parkolóház egyhavi foglalásai, tartozásokkal és szintenkénti összesítéssel."
+        },
+        {
+          "id": "school-admission",
+          "title": "Felvételi rangsor",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: egy középiskola felvételi pontjai, számított összpontszámmal, rangsorral és ablakfüggvénnyel."
+        },
+        {
+          "id": "tennis-beijing",
+          "title": "A pekingi tenisztorna",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: kilenc év tenisztornái, ahol a mérkőzések két idegen kulccsal is a játékosok táblájára mutatnak."
+        },
+        {
+          "id": "formula-one-2015",
+          "title": "A Forma–1 2015-ös szezonja",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: egy Forma–1-szezon minden rajt- és célpozíciója, a végén a világbajnoki pontverseny kiszámításával."
+        },
+        {
+          "id": "grant-invoices",
+          "title": "Pályázatok és számlák",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: harminc pályázat ezer számlája, kerethez mért százalékkal, túlköltéssel és halmozott összeggel."
+        },
+        {
+          "id": "kettlebell-gym",
+          "title": "Kettlebell-edzőterem",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: egy edzőterem bérletei és eszközkölcsönzései, két tábla összevetésével és allekérdezésekkel."
+        },
+        {
+          "id": "cinema",
+          "title": "Űrmozi",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: egy tematikus mozihónap vetítései és jegyei, kedvezményes árakkal és olyan vendégekkel, akik minden művészfilmet láttak."
+        },
+        {
+          "id": "burger-orders",
+          "title": "Hamburgerező",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: egy hamburgerező egynapi ötszáz rendelése, csúcsidővel, rendelési értékkel és hiányzó italokkal."
+        },
+        {
+          "id": "patisserie-allergens",
+          "title": "Mentes cukrászda",
+          "level": "haladó",
+          "time": "75 perc",
+          "summary": "Haladó feladat: egy cukrászda allergénei kapcsolótáblával, hiányzó tápértékekkel és soronként összefűzött szövegekkel."
+        },
+        {
+          "id": "pasta-factory",
+          "title": "Tésztaüzem",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: egy tésztaüzem két havi rendelései hatezer tétellel, bevétellel, önmagával összekapcsolt táblával és ablakfüggvénnyel."
         }
       ]
     },
@@ -486,6 +1063,44 @@
       ]
     },
     {
+      "id": "angular",
+      "title": "Angular",
+      "description": "Frontendfeladatok Angular 22-vel és TypeScripttel, az egyoldalas alkalmazástól a kész kiszolgálóra épülő nyilvántartásig.",
+      "languages": [
+        "typescript"
+      ],
+      "tasks": [
+        {
+          "id": "planet-scale",
+          "title": "Bolygómérleg",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: egyoldalas alkalmazás signalokkal, listával, szűréssel, rendezéssel és feltételes megjelenítéssel."
+        },
+        {
+          "id": "word-cards",
+          "title": "Szókártyák",
+          "level": "középhaladó",
+          "time": "90 perc",
+          "summary": "Középhaladó feladat: együttműködő komponensek, közös adat service-ben, űrlap és mentés a böngészőben."
+        },
+        {
+          "id": "lavender-harvest",
+          "title": "Levendulaszüret",
+          "level": "vizsgaszint",
+          "time": "120 perc",
+          "summary": "Vizsgaszintű feladat: foglalási felület kész kiszolgálóhoz, listával, adatlappal, űrlappal és hibakezeléssel."
+        },
+        {
+          "id": "watch-workshop",
+          "title": "Kattogó Óraműhely",
+          "level": "haladó",
+          "time": "180 perc",
+          "summary": "Haladó feladat: munkalapok teljes kezelése kész kiszolgálóhoz, a címben tárolt szűrővel, közös űrlappal és egységtesztekkel."
+        }
+      ]
+    },
+    {
       "id": "aspnet-mvc",
       "title": "ASP.NET Core MVC",
       "description": "Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.",
@@ -525,6 +1140,20 @@
       ],
       "tasks": [
         {
+          "id": "lost-property",
+          "title": "Talált tárgyak",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő REST API egyetlen kész táblával: lista, egy elem, keresés, új elem és egy állapot átállítása."
+        },
+        {
+          "id": "meter-log",
+          "title": "Mérőóra-napló",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó REST API két kapcsolt táblával: beágyazott adatok, fogyasztás számolása és két szabály, amelyet minden új leolvasásnak be kell tartania."
+        },
+        {
           "id": "board-game-library",
           "title": "Kockavár társasjáték-kölcsönző",
           "level": "vizsgaszint",
@@ -537,6 +1166,20 @@
           "level": "vizsgaszint",
           "time": "80 perc",
           "summary": "Vizsgaszintű REST API, középpontban a Visual Studio controller-generátorával: a generált kód hibáinak felismerése és kijavítása."
+        },
+        {
+          "id": "film-club",
+          "title": "Filmklub",
+          "level": "vizsgaszint",
+          "time": "100 perc",
+          "summary": "Vizsgaszintű REST API három kapcsolt táblával: filmek kezelése, szavazás és üzleti szabályok 409-es válasszal."
+        },
+        {
+          "id": "parcel-locker",
+          "title": "Csomagautomata",
+          "level": "haladó",
+          "time": "120 perc",
+          "summary": "Haladó REST API: a legkisebb megfelelő rekesz kiválasztása, átvételi kód, zárolás és egyszerre érkező kérések."
         }
       ]
     },

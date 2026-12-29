@@ -2,13 +2,27 @@
 
 **Középhaladó feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja.** Ajánlott idő: 60 perc.
 
+> MariaDB-ben, T-SQL-ben (SQL Server) és SQLite-ban is megoldhatod. Ami rendszerenként eltér, külön szerepel.
+
 Egy város trolihálózatának adatait kaptad meg. Egy járat több megállóban is megáll, egy megállóban több járat is megáll, ráadásul a megállók **sorrendje** is számít. Ezért a kapcsolótáblában nem csak két azonosító van, hanem egy sorszám is.
 
 ## A forrásfájl
 
-A [`trolley-lines.sql`](trolley-lines.sql) `UTF-8` kódolású szkript. Létrehozza a `trolley_network` adatbázist, benne a három táblát, és feltölti őket. Ha valamit elrontasz, futtasd le újra: mindig a kiinduló állapotot állítja vissza.
+### MariaDB-ben
 
-**`stops`**: a megállók
+A [`trolley-lines.mariadb.sql`](trolley-lines.mariadb.sql) `UTF-8` kódolású szkript: létrehozza a `trolley_network` adatbázist, benne a táblákat, és feltölti őket. Ha valamit elrontasz, futtasd le újra: mindig a kiinduló állapotot állítja vissza.
+
+### T-SQL-ben
+
+A [`trolley-lines.tsql.sql`](trolley-lines.tsql.sql) `UTF-8` kódolású szkript: létrehozza a `trolley_network` adatbázist, benne a táblákat, és feltölti őket. LocalDB-n is fut. Ha valamit elrontasz, futtasd le újra: mindig a kiinduló állapotot állítja vissza.
+
+### SQLite-ban
+
+SQLite-ban egy fájl egy adatbázis. Hozz létre egy üres `trolley_network.db` fájlt, nyisd meg, és futtasd benne az `UTF-8` kódolású [`trolley-lines.sqlite.sql`](trolley-lines.sqlite.sql) szkriptet: létrehozza és feltölti a táblákat. Ha valamit elrontasz, futtasd le újra: mindig a kiinduló állapotot állítja vissza.
+
+## Az adatbázis
+
+**`stops`**: a megállók (18 sor)
 
 | oszlop | jelentése |
 |---|---|
@@ -17,7 +31,7 @@ A [`trolley-lines.sql`](trolley-lines.sql) `UTF-8` kódolású szkript. Létreho
 | `has_ticket_machine` | van-e jegyautomata (logikai) |
 | `is_accessible` | akadálymentes-e (logikai) |
 
-**`trolley_lines`**: a járatok
+**`trolley_lines`**: a járatok (6 sor)
 
 | oszlop | jelentése |
 |---|---|
@@ -26,7 +40,7 @@ A [`trolley-lines.sql`](trolley-lines.sql) `UTF-8` kódolású szkript. Létreho
 | `first_departure` | az első indulás ideje |
 | `is_low_floor` | alacsony padlós-e (logikai) |
 
-**`line_stops`**: melyik járat hol áll meg
+**`line_stops`**: melyik járat hol áll meg (kapcsolótábla) (36 sor)
 
 | oszlop | jelentése |
 |---|---|
@@ -34,31 +48,50 @@ A [`trolley-lines.sql`](trolley-lines.sql) `UTF-8` kódolású szkript. Létreho
 | `position` | hányadik megálló a járat útvonalán, 1-től számozva |
 | `stop_id` | a megálló azonosítója, idegen kulcs a `stops` táblára |
 
-Az elsődleges kulcs a `line_id` és a `position` együtt. Az adatbázis minden járatnak csak az egyik irányát tárolja. A város és a járatok kitaláltak.
+Az elsődleges kulcs a `line_id` és a `position` együtt.
+
+Az adatbázis minden járatnak csak az egyik irányát tárolja. A város és a járatok kitaláltak.
 
 ## Követelmények
 
-- **MariaDB**, a kliensprogram szabadon választható.
-- Az utasításaidat gyűjtsd egy `solutions.sql` fájlba, mindegyik előtt megjegyzésben a feladat számával (`-- 4. feladat`).
+- Az utasításaidat gyűjtsd egy `solutions.sql` fájlba, mindegyik előtt megjegyzésben a feladat számával (`-- 3. feladat`).
 - A lekérdezések csak a kért oszlopokat adják vissza, a mintában látható oszlopnevekkel, és más adatokkal is jó eredményt adjanak.
 - A 2. és a 3. feladat megváltoztatja az adatokat: a minták a módosítás **utáni** állapotot mutatják.
+- A tizedesjegyek száma és a logikai érték kiírása (1 vagy `true`) programonként eltérhet, ez nem hiba.
 
 ## Feladatok
 
 | # | feladat |
 |---|---|
-| 1. | Futtasd le a szkriptet, és ellenőrizd, hogy 18 megálló, 6 járat és 36 útvonalsor van az adatbázisban! |
+| 1. | Futtasd le a forrásfájlt, és ellenőrizd, hogy minden sor betöltődött-e! A sorok számát a táblák leírásánál találod. |
 | 2. | A `Kórház` megállót átépítették, már akadálymentes. Módosítsd! |
 | 3. | A `T3` járatot meghosszabbították: a `Ligetfürdő` után a **6. megállója** az új `Vadaspark` lett, amely akadálymentes, és van benne jegyautomata. Két `INSERT` kell hozzá, jó sorrendben. |
 | 4. | Mely járatok indulnak **reggel 5 óra előtt**? A jelüket és az első indulásukat írd ki, a legkorábbival kezdve! |
-| 5. | Mely `tér` végű megállókban **nincs** jegyautomata? Név szerint rendezd! |
+| 5. | Mely `tér` végű megállókban **nincs** jegyautomata? A megálló azonosítója szerint rendezd! |
 | 6. | Hol áll meg a `T3` járat? A sorszámot és a megálló nevét írd ki, az útvonal sorrendjében! |
 | 7. | **Járatonként** hány megálló van? A legtöbbel kezdd, azonos számnál a járat jele szerint rendezz! |
-| 8. | Mely megállókban áll meg **legalább három** járat? A nevüket és a járatok számát írd ki, a legtöbbel kezdve, azonos számnál név szerint! |
-| 9. | Hol kell még akadálymentesíteni? Írd ki azokat a **nem akadálymentes** megállókat, amelyekben **alacsony padlós** járat is megáll! Minden megálló egyszer szerepeljen, ábécérendben! |
+| 8. | Mely megállókban áll meg **legalább három** járat? A nevüket és a járatok számát írd ki, a legtöbbel kezdve, azonos számnál a megálló azonosítója szerint! |
+| 9. | Hol kell még akadálymentesíteni? Írd ki azokat a **nem akadálymentes** megállókat, amelyekben **alacsony padlós** járat is megáll! Minden megálló egyszer szerepeljen, az azonosítójával együtt, aszerint rendezve! |
 | \* | Szorgalmi: melyik járattal juthatsz el átszállás nélkül az `Egyetem` megállótól a `Széchenyi tér` megállóig a tárolt irányban? Írd ki a járat jelét és a két megálló sorszámát! |
 
+## Segítség
+
+### MariaDB-ben
+
+- Logikai oszlop: `WHERE x = TRUE`, röviden `WHERE x`.
+
+### T-SQL-ben
+
+- Logikai oszlop (`BIT`): `WHERE x = 1`. `TRUE` kulcsszó nincs.
+- Ékezetes szöveg elé `N` kell: `N'Győr'`. Nélküle az `ő` és az `ű` elromolhat.
+
+### SQLite-ban
+
+- Logikai oszlop: egész szám, 1 vagy 0. A `WHERE x = 1` mindig jó.
+
 ## Minta a kimenethez
+
+**2. feladat:** az utasítás 1 sort érint.
 
 **4. feladat**
 
@@ -86,43 +119,44 @@ Az elsődleges kulcs a `line_id` és a `position` együtt. Az adatbázis minden 
 | 5 | Ligetfürdő |
 | 6 | Vadaspark |
 
-**7. feladat** (az első három sor a 6-ból)
+**7. feladat**
 
 | line | stops |
 |---|---:|
 | T1 | 7 |
 | T4 | 7 |
 | T2 | 6 |
+| T3 | 6 |
+| T6 | 6 |
+| T5 | 5 |
 
 **8. feladat**
 
 | name | trolley_lines |
 |---|---:|
 | Széchenyi tér | 4 |
-| Egyetem | 3 |
-| Kórház | 3 |
-| Könyvtár | 3 |
 | Pályaudvar | 3 |
+| Kórház | 3 |
+| Egyetem | 3 |
 | Piac tér | 3 |
+| Könyvtár | 3 |
 | Újtelep | 3 |
 
 **9. feladat**
 
-| name |
-|---|
-| Botanikus kert |
-| Hársfa tér |
-| Malom utca |
-| Révész utca |
-| Szőlőhegy |
+| id | name |
+|---:|---|
+| 4 | Malom utca |
+| 10 | Szőlőhegy |
+| 11 | Hársfa tér |
+| 14 | Révész utca |
+| 17 | Botanikus kert |
 
 **Szorgalmi**
 
 | line | from_position | to_position |
 |---|---:|---:|
 | T4 | 2 | 4 |
-
-> Ha a szorgalmi feladatban a `T1` is megjelenik, akkor a sorrendet még nem vizsgálod: a `T1` előbb áll meg a `Széchenyi tér` megállóban.
 
 ## Forrás
 

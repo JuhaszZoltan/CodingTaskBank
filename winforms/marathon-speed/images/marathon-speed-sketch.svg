@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 214" width="500" height="214" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="498.5" height="212.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H492.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H499.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Bükk Maraton</text>
+<path d="M474 11 l8 8 M482 11 l-8 8 M448 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<text x="20" y="63" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Táv:</text>
+<rect x="160" y="47" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<text x="167" y="63" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">Közép – 57 km</text>
+<path d="M310 47 v24" stroke="#8c97a6"/><path d="M316 57 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<text x="20" y="97" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Idő [óra:perc:mp]:</text>
+<rect x="160" y="81" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<text x="167" y="97" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">1:00:00</text>
+<rect x="346" y="47" width="130" height="58" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="411.0" y="80.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Számol</text>
+<text x="20" y="136" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Átlagsebesség [km/h]:</text>
+<rect x="170" y="120" width="90" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="178" y="135.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="20" y="164" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Átlagsebesség [m/s]:</text>
+<rect x="170" y="148" width="90" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="178" y="163.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic"></text>
+<rect x="20" y="180" width="310" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="28" y="195.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">hibaüzenet, piros betűvel</text>
+</svg>

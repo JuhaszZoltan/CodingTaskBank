@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="558.5" height="358.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H552.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H559.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Betűfelismerő</text>
+<path d="M534 11 l8 8 M542 11 l-8 8 M508 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<rect x="20" y="46" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="46" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="104" y="46" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="146" y="46" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="20" y="88" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="88" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="104" y="88" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="146" y="88" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="130" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="130" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="104" y="130" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="146" y="130" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="172" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="172" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="104" y="172" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="146" y="172" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="214" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="214" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="104" y="214" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="146" y="214" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="256" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="256" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="104" y="256" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="146" y="256" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="20" y="298" width="42" height="42" fill="#2f4f4f" stroke="#8c97a6"/>
+<rect x="62" y="298" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="104" y="298" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<rect x="146" y="298" width="42" height="42" fill="#ffffff" stroke="#8c97a6"/>
+<text x="212" y="60" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Felismert betű:</text>
+<rect x="212" y="70" width="150" height="56" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="220" y="102.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">F</text>
+<text x="374" y="102" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">? – ha nincs ilyen a bankban</text>
+<rect x="212" y="138" width="150" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="287.0" y="156.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Törlés</text>
+<text x="212" y="190" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Betű a bankból:</text>
+<rect x="212" y="198" width="150" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<path d="M342 198 v24" stroke="#8c97a6"/><path d="M348 208 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<rect x="212" y="238" width="150" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="287.0" y="256.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Szó megfejtése</text>
+<rect x="212" y="276" width="150" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="220" y="291.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="374" y="291" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">a megfejtett szó</text>
+</svg>

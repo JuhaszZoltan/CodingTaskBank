@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 470" width="340" height="677" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<g transform="translate(0 0)">
+<rect x="0.75" y="0.75" width="234.5" height="468.5" rx="24" fill="#1b2330"/>
+<clipPath id="scr1"><rect x="7" y="7" width="222" height="456" rx="18"/></clipPath>
+<g clip-path="url(#scr1)">
+<rect x="7" y="7" width="222" height="456" fill="#ffffff"/>
+<rect x="7" y="7" width="222" height="18" fill="#14506b"/>
+<text x="21" y="20" font-size="9" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="201" y="13" width="15" height="7" rx="1.5" fill="none" stroke="#ffffff" stroke-width="1"/>
+<rect x="7" y="25" width="222" height="34" fill="#14506b"/>
+<text x="21" y="47" font-size="13.5" font-weight="600" fill="#ffffff">Utazósebesség</text>
+<text x="19.0" y="82.5" font-size="11.5" fill="#1b2330" text-anchor="start" font-weight="400">Útvonal:</text>
+<rect x="19" y="88.525" width="198" height="28" rx="3" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="26.0" y="106.5" font-size="11.5" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">honnan–hová</text>
+<text x="19.0" y="135.0" font-size="10.5" fill="#1b2330" text-anchor="start" font-weight="400">Távolság (km):</text>
+<text x="121.0" y="135.0" font-size="10.5" fill="#1b2330" text-anchor="start" font-weight="400">Repülési idő (perc):</text>
+<rect x="19" y="140.70000000000002" width="96.0" height="28" rx="3" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="26.0" y="158.7" font-size="11.5" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic"></text>
+<rect x="121.0" y="140.70000000000002" width="96.0" height="28" rx="3" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="128.0" y="158.7" font-size="11.5" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic"></text>
+<rect x="19" y="176.70000000000002" width="198" height="32" rx="6" fill="#14506b"/>
+<text x="118.0" y="197.2" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="500">Számol</text>
+<text x="19.0" y="228.2" font-size="11.5" fill="#1b2330" text-anchor="start" font-weight="400">Repülések:</text>
+<rect x="19" y="234.22500000000002" width="198" height="144.77499999999998" rx="3" fill="#ffffff" stroke="#8c97a6" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="27.0" y="251.2" font-size="11.5" fill="#5d6878" text-anchor="start" font-weight="400">…</text>
+<rect x="19" y="387.0" width="198" height="22.0" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="26.0" y="401.4" font-size="9.4" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Leggyorsabb: –</text>
+<rect x="19" y="417.0" width="198" height="32" rx="6" fill="#14506b"/>
+<text x="118.0" y="437.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="500">Törlés</text>
+</g>
+</g>
+</svg>

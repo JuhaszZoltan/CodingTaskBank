@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 564 226" width="564" height="226" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="562.5" height="224.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H556.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H563.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Sudoku-ellenőrző</text>
+<path d="M538 11 l8 8 M546 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M512 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(22.0 22.0)">
+<text x="0.0" y="49.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Új feladvány mérete:</text>
+<rect x="140" y="30" width="30" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="155.0" y="48.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">−</text>
+<rect x="176" y="32" width="40" height="24" rx="2" fill="#e9ecf1" stroke="#8c97a6" stroke-width="1"/>
+<text x="183.0" y="48.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">  6</text>
+<rect x="222" y="30" width="30" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="237.0" y="48.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">+</text>
+<text x="0.0" y="87.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Kezdőállapot:</text>
+<rect x="0" y="94" width="520" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="7.0" y="110.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">034000000024005300400105601200000041</text>
+<text x="0.0" y="139.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Hossz: 36 / 36</text>
+<rect x="0" y="154" width="110" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="55.0" y="172.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Ellenőrzés</text>
+</g>
+</svg>

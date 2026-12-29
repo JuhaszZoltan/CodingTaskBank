@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 191" width="490" height="191" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="488.5" height="189.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H482.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H489.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Bükk Maraton</text>
+<path d="M464 11 l8 8 M472 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M438 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(22.0 22.0)">
+<text x="0.0" y="48.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Táv:</text>
+<rect x="150" y="30" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="157.0" y="46.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">Közép – 57 km</text>
+<line x1="300" y1="30" x2="300" y2="54" stroke="#8c97a6"/>
+<path d="M306 40 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<text x="0.0" y="82.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Idő [óra:perc:mp]:</text>
+<rect x="150" y="64" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="157.0" y="80.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">3:12:45</text>
+<rect x="336" y="30" width="110" height="58" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="391.0" y="63.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Számol</text>
+<text x="0.0" y="117.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Átlagsebesség [km/h]:</text>
+<text x="150.0" y="117.0" font-size="14" fill="#1b2330" text-anchor="start" font-weight="600">17,74</text>
+<text x="0.0" y="143.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Átlagsebesség [m/s]:</text>
+<text x="150.0" y="143.0" font-size="14" fill="#1b2330" text-anchor="start" font-weight="600">4,93</text>
+</g>
+</svg>

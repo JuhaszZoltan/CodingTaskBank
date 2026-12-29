@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 436" width="560" height="436" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="558.5" height="434.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H552.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H559.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Királynők a táblán</text>
+<path d="M534 11 l8 8 M542 11 l-8 8 M508 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<text x="20" y="62" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">A tábla mérete (sor × oszlop):</text>
+<rect x="212" y="46" width="54" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<text x="219" y="62" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">8</text>
+<path d="M246 46 v24" stroke="#8c97a6"/><path d="M252 56 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<rect x="276" y="46" width="54" height="24" rx="2" fill="#ffffff" stroke="#8c97a6"/>
+<text x="283" y="62" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">8</text>
+<path d="M310 46 v24" stroke="#8c97a6"/><path d="M316 56 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<rect x="342" y="44" width="90" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="387.0" y="62.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Új tábla</text>
+<rect x="20" y="82" width="330" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="28" y="97.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Minden sorban helyezz el egy királynőt!</text>
+<rect x="20" y="110" width="160" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-dasharray="4 3"/>
+<text x="28" y="125.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Királynők: 0 / 8</text>
+<rect x="20" y="142" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="54" y="142" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="88" y="142" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="122" y="142" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<text x="139.0" y="163.5" font-size="12.5" fill="#5d6878" text-anchor="middle" font-weight="400" font-style="italic">♛</text>
+<rect x="156" y="142" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="190" y="142" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="224" y="142" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="258" y="142" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="20" y="176" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="54" y="176" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="88" y="176" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="122" y="176" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="156" y="176" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="190" y="176" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<text x="207.0" y="197.5" font-size="12.5" fill="#5d6878" text-anchor="middle" font-weight="400" font-style="italic">♛</text>
+<rect x="224" y="176" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="258" y="176" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="20" y="210" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="54" y="210" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="88" y="210" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="122" y="210" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="156" y="210" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="190" y="210" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="224" y="210" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="258" y="210" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="20" y="244" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="54" y="244" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="88" y="244" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="122" y="244" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="156" y="244" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="190" y="244" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="224" y="244" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="258" y="244" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="20" y="278" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="54" y="278" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="88" y="278" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="122" y="278" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="156" y="278" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="190" y="278" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="224" y="278" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="258" y="278" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="20" y="312" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="54" y="312" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="88" y="312" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="122" y="312" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="156" y="312" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="190" y="312" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="224" y="312" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="258" y="312" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="20" y="346" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="54" y="346" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="88" y="346" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="122" y="346" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="156" y="346" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="190" y="346" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="224" y="346" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="258" y="346" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="20" y="380" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="54" y="380" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="88" y="380" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="122" y="380" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="156" y="380" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="190" y="380" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<rect x="224" y="380" width="34" height="34" fill="#cf9a68" stroke="#8c97a6"/>
+<rect x="258" y="380" width="34" height="34" fill="#f6e3cc" stroke="#8c97a6"/>
+<text x="304" y="160" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">a mezőket a program hozza létre</text>
+<text x="304" y="178" font-size="11.5" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">kattintás: királynő le vagy fel</text>
+</svg>

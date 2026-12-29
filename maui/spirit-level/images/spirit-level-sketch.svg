@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 494" width="680" height="664" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<g transform="translate(0 0)">
+<rect x="0.75" y="0.75" width="234.5" height="468.5" rx="24" fill="#1b2330"/>
+<clipPath id="scr1"><rect x="7" y="7" width="222" height="456" rx="18"/></clipPath>
+<g clip-path="url(#scr1)">
+<rect x="7" y="7" width="222" height="456" fill="#ffffff"/>
+<rect x="7" y="7" width="222" height="18" fill="#14506b"/>
+<text x="21" y="20" font-size="9" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="201" y="13" width="15" height="7" rx="1.5" fill="none" stroke="#ffffff" stroke-width="1"/>
+<rect x="7" y="25" width="222" height="34" fill="#14506b"/>
+<text x="21" y="47" font-size="13.5" font-weight="600" fill="#ffffff">Vízmérték</text>
+<circle cx="118.0" cy="161" r="86" fill="#ffffff" stroke="#8c97a6" stroke-width="1.6"/><circle cx="118.0" cy="161" r="20" fill="none" stroke="#8c97a6" stroke-width="1.2"/><circle cx="153.0" cy="139" r="16" fill="#f59e0b"/>
+<rect x="19" y="263" width="198" height="22.8" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="26.0" y="278.7" font-size="12" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Oldalra: 10,0°</text>
+<rect x="19" y="293.8" width="198" height="22.8" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="26.0" y="309.5" font-size="12" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Hosszában: 6,3°</text>
+<rect x="19" y="324.6" width="198" height="32.0" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="118.0" y="346.7" font-size="17" fill="#14506b" text-anchor="middle" font-weight="400" font-style="italic"></text>
+<rect x="19" y="364.6" width="198" height="32" rx="6" fill="#14506b"/>
+<text x="118.0" y="385.1" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="500">Nullázás</text>
+</g>
+<text x="118.0" y="487" font-size="11.5" fill="#14506b" text-anchor="middle" font-style="italic">a jobb felső sarok van feljebb</text>
+</g>
+<g transform="translate(270 0)">
+<rect x="0.75" y="0.75" width="234.5" height="468.5" rx="24" fill="#1b2330"/>
+<clipPath id="scr2"><rect x="7" y="7" width="222" height="456" rx="18"/></clipPath>
+<g clip-path="url(#scr2)">
+<rect x="7" y="7" width="222" height="456" fill="#ffffff"/>
+<rect x="7" y="7" width="222" height="18" fill="#14506b"/>
+<text x="21" y="20" font-size="9" font-weight="600" fill="#ffffff">9:41</text>
+<rect x="201" y="13" width="15" height="7" rx="1.5" fill="none" stroke="#ffffff" stroke-width="1"/>
+<rect x="7" y="25" width="222" height="34" fill="#14506b"/>
+<text x="21" y="47" font-size="13.5" font-weight="600" fill="#ffffff">Vízmérték</text>
+<circle cx="118.0" cy="161" r="86" fill="#ffffff" stroke="#8c97a6" stroke-width="1.6"/><circle cx="118.0" cy="161" r="20" fill="none" stroke="#8c97a6" stroke-width="1.2"/><circle cx="120.0" cy="160" r="16" fill="#2e7d32"/>
+<rect x="19" y="263" width="198" height="22.8" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="26.0" y="278.7" font-size="12" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Oldalra: 0,4°</text>
+<rect x="19" y="293.8" width="198" height="22.8" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="26.0" y="309.5" font-size="12" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Hosszában: 0,2°</text>
+<rect x="19" y="324.6" width="198" height="32.0" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="118.0" y="346.7" font-size="17" fill="#14506b" text-anchor="middle" font-weight="400" font-style="italic">Vízszintes!</text>
+<rect x="19" y="364.6" width="198" height="32" rx="6" fill="#14506b"/>
+<text x="118.0" y="385.1" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="500">Nullázás</text>
+</g>
+<text x="118.0" y="487" font-size="11.5" fill="#14506b" text-anchor="middle" font-style="italic">a telefon vízszintesen fekszik</text>
+</g>
+</svg>

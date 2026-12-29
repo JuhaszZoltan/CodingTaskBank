@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 348" width="424" height="348" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="422.5" height="346.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H416.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H423.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Csevegések</text>
+<path d="M398 11 l8 8 M406 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M372 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(2.0 10.0)">
+<text x="20.0" y="61.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Kezdeményező:</text>
+<rect x="140" y="42" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="147.0" y="58.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">Lili</text>
+<line x1="290" y1="42" x2="290" y2="66" stroke="#8c97a6"/>
+<path d="M296 52 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<text x="20.0" y="95.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Fogadó:</text>
+<rect x="140" y="76" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="147.0" y="92.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">Kata</text>
+<line x1="290" y1="76" x2="290" y2="100" stroke="#8c97a6"/>
+<path d="M296 86 l4 5 l4 -5" fill="none" stroke="#5d6878" stroke-width="1.5"/>
+<text x="20.0" y="125.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Csevegések:</text>
+<rect x="20" y="134" width="380" height="148" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="28.0" y="153.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">1. 09.27. 21:13:30 – 09.27. 21:14:01</text>
+<text x="28.0" y="172.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">2. 09.27. 21:17:29 – 09.27. 21:19:33</text>
+<text x="28.0" y="191.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">3. 09.27. 22:26:35 – 09.27. 22:29:39</text>
+<text x="28.0" y="210.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">4. 09.28. 00:02:09 – 09.28. 00:11:00</text>
+<text x="28.0" y="229.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">5. 09.28. 01:03:59 – 09.28. 01:09:56</text>
+<text x="28.0" y="248.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">6. 09.28. 01:11:14 – 09.28. 01:20:16</text>
+<text x="28.0" y="267.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">7. 09.28. 02:15:22 – 09.28. 02:19:16</text>
+<rect x="20" y="294" width="380" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="28.0" y="309.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">7 csevegés, összesen 00:33:23</text>
+</g>
+</svg>
