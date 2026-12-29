@@ -1,0 +1,102 @@
+{
+  "topics": [
+    {
+      "id": "csharp-file-reading",
+      "title": "C# fájlbeolvasás",
+      "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.",
+      "tasks": [
+        {
+          "id": "reading-data-files",
+          "title": "Adatfájlból osztály: négy beolvasás",
+          "level": "kezdő",
+          "time": "3 óra (az 1. feladat kb. 70 perc, a többi 30–40 perc)",
+          "summary": "Kezdő feladatsor: négy különböző adatfájl beolvasása saját osztály példányaiba, a típusok és a tipikus hibák gyakorlásával."
+        }
+      ]
+    },
+    {
+      "id": "csharp-linq",
+      "title": "C# LINQ",
+      "description": "Konzolos programok, amelyek egy adatfájlból LINQ-lekérdezésekkel válaszolnak kérdésekre.",
+      "tasks": [
+        {
+          "id": "hiking-tours",
+          "title": "Bakancs Túraklub",
+          "level": "vizsgaszint",
+          "time": "60 perc",
+          "summary": "Vizsgaszintű feladat: egy CSV-fájl beolvasása saját osztályba, majd LINQ-lekérdezések, három csoportosítással (`GroupBy`)."
+        },
+        {
+          "id": "balaton-cruises",
+          "title": "Tópart Hajózás",
+          "level": "vizsgaszint",
+          "time": "60 perc",
+          "summary": "Vizsgaszintű feladat pontosvesszős fájllal: beolvasás saját osztályba, majd LINQ-lekérdezések, három csoportosítással (`GroupBy`)."
+        },
+        {
+          "id": "music-store",
+          "title": "Hangtár zeneáruház",
+          "level": "vizsgaszint",
+          "time": "70 perc",
+          "summary": "Vizsgaszintű feladat, középpontban a csoportosítással: `GroupBy`, összegek, átlagok és csoportonkénti legjobbak LINQ-kal."
+        },
+        {
+          "id": "food-order",
+          "title": "Falatfutár",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű, hosszabb feladatsor: szűrés dátumra és bekért adatra, csoportosítás (`GroupBy`) és az eredmény kiírása fájlba."
+        },
+        {
+          "id": "bike-rentals",
+          "title": "Városi Bringa",
+          "level": "haladó",
+          "time": "150 perc",
+          "summary": "Hosszú, haladó feladatsor: összetett feltételek, többszintű rendezés, csoportszűrés és állomásonkénti statisztika LINQ-kal."
+        }
+      ]
+    },
+    {
+      "id": "winforms",
+      "title": "Windows Forms",
+      "description": "Egyablakos asztali programok vezérlőkkel és eseményekkel.",
+      "tasks": [
+        {
+          "id": "workout-log",
+          "title": "Edzésnapló",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő Windows Forms-feladat: vezérlők és beállításaik, eseménykezelés, a beírt adat ellenőrzése és összegzés egy mezőben."
+        },
+        {
+          "id": "pocket-money",
+          "title": "Zsebpénz-napló",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő Windows Forms-feladat tippekkel: eseménykezelés, számolás mezőkben, megerősítő ablak, a végén a `ComboBox` használata."
+        }
+      ]
+    },
+    {
+      "id": "aspnet-api",
+      "title": "ASP.NET Core Web API",
+      "description": "REST API-k kész adatbázisból, végpontokkal és ellenőrzött hibaválaszokkal.",
+      "tasks": [
+        {
+          "id": "board-game-library",
+          "title": "Kockavár társasjáték-kölcsönző",
+          "level": "vizsgaszint",
+          "time": "80 perc",
+          "summary": "Vizsgaszintű REST API egyetlen táblával: kész SQL-szkriptből adatbázis, generált osztályok, végpontok, DTO-k és ellenőrzött hibaválaszok."
+        },
+        {
+          "id": "christmas-tree-lot",
+          "title": "Fenyőliget karácsonyfa-telep",
+          "level": "vizsgaszint",
+          "time": "80 perc",
+          "summary": "Vizsgaszintű REST API, középpontban a Visual Studio controller-generátorával: a generált kód hibáinak felismerése és kijavítása."
+        }
+      ]
+    }
+  ]
+}
