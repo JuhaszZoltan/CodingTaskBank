@@ -24,13 +24,13 @@ Konzolos feladatok az első ciklusoktól az ágazati alapvizsga szintjéig. Mind
 | [Tóparti triatlon](programming-basics/lake-triathlon/README.md) | alapvizsga | 70 perc |
 | [A legkisebb egyedi szám](programming-basics/lowest-unique-number/README.md) | alapvizsga | 70 perc |
 
-### C# fájlbeolvasás
+### Fájlbeolvasás
 
-Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.
+Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat. Pythonban vagy C#-ban is megoldhatod.
 
 | feladat | szint | ajánlott idő |
 |---|---|---|
-| [Adatfájlból osztály: négy beolvasás](csharp-file-reading/reading-data-files/README.md) | kezdő | 3 óra |
+| [Adatfájlból osztály: négy beolvasás](file-reading/reading-data-files/README.md) | kezdő | 3 óra |
 
 ### C# LINQ
 
@@ -99,6 +99,21 @@ Weboldalak kész szövegből és képekből: szabályos HTML, saját stíluslap 
 | [Sárkányhajó](html-css/dragon-boat/README.md) | alapvizsga | 60 perc |
 | [Merített papír](html-css/handmade-paper/README.md) | alapvizsga | 60 perc |
 
+### JavaScript és TypeScript
+
+Rövid, parancssoros gyakorlatok a nyelv szintaxisához, az első sablonszövegtől az aszinkron függvényekig. Mindegyiket megoldhatod JavaScriptben vagy TypeScriptben is.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Számok és szövegek](js-ts/strings-and-numbers/README.md) | kezdő | 45 perc |
+| [Elágazások és ciklusok](js-ts/conditions-and-loops/README.md) | kezdő | 60 perc |
+| [Kis függvények](js-ts/functions/README.md) | kezdő | 60 perc |
+| [Tömbök munkában](js-ts/arrays/README.md) | középhaladó | 60 perc |
+| [Könyvek és más objektumok](js-ts/objects/README.md) | középhaladó | 60 perc |
+| [Osztályok perselytől lejátszási listáig](js-ts/classes/README.md) | középhaladó | 75 perc |
+| [Totófordulók](js-ts/toto-rounds/README.md) | vizsgaszint | 90 perc |
+| [Modulok, hibák, várakozás](js-ts/modules-errors-async/README.md) | haladó | 90 perc |
+
 ### JavaScript
 
 Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok és az oldal tartalmának módosítása.
@@ -158,7 +173,7 @@ Az ajánlott idő becslés, nem határidő.
 2. Oldd meg a feladatot önállóan.
 3. Vesd össze az eredményt a mintával. Ahol eltér, ott a feltételt, a határértéket vagy a beolvasást nézd meg először.
 
-A „Programozási alapok” feladatait Pythonban és C#-ban is megoldhatod. A lapokon a követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve. A [weboldalon](https://juhaszzoltan.github.io/tasks/) a választott nyelv szerint látod a lapot.
+Több feladatot kétféleképpen is megoldhatsz: a „Programozási alapok” és a „Fájlbeolvasás” lapjait Pythonban vagy C#-ban, a „JavaScript és TypeScript” lapjait a két nyelv bármelyikén. Ezeken a lapokon a követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek a másik nyelven más a neve. A [weboldalon](https://juhaszzoltan.github.io/tasks/) a választott nyelv szerint látod a lapot.
 
 A témák elmélete és bevezető feladatai a jegyzetekben vannak: <https://juhaszzoltan.github.io/>
 
@@ -177,3 +192,5 @@ A témák elmélete és bevezető feladatai a jegyzetekben vannak: <https://juha
 [Juhász Zoltán](https://www.linkedin.com/in/juhaszzoltan/), 2026
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu)
+
+A licenc a gyűjtemény saját szövegére, adataira és rajzaira vonatkozik. Ahol a feladat végén forrás áll, ott az átvett képek és adatok a megnevezett szerzőké vagy kiadóé.

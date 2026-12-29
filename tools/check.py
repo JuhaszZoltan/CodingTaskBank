@@ -5,7 +5,12 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGUAGES = ("python", "csharp", "sql", "html-css", "javascript")
+# Nyelv, adatbázis-kezelő vagy keretrendszer; a több változatban megoldható lapokon ez a blokk címe.
+LANGUAGES = {
+    "python": "Pythonban", "csharp": "C#-ban", "winforms": "WinFormsban", "wpf": "WPF-ben",
+    "sql": "", "mariadb": "MariaDB-ben", "tsql": "T-SQL-ben", "sqlite": "SQLite-ban",
+    "html-css": "", "javascript": "JavaScriptben", "typescript": "TypeScriptben",
+}
 LEVELS = ("kezdő", "alapvizsga", "középhaladó", "vizsgaszint", "haladó")
 errors = []
 
@@ -14,13 +19,14 @@ listed = set()
 index = (ROOT / "README.md").read_text(encoding="utf-8")
 
 for topic in topics:
-    languages = topic.get("languages", [])
-    for language in languages:
-        if language not in LANGUAGES:
-            errors.append(f"{topic['id']}: ismeretlen nyelv: {language}")
     for task in topic["tasks"]:
         path = f"{topic['id']}/{task['id']}"
         listed.add(path)
+        languages = task.get("languages", topic.get("languages", []))
+        unknown = [language for language in languages if language not in LANGUAGES]
+        if unknown:
+            errors.append(f"{path}: ismeretlen nyelv: {', '.join(unknown)}")
+            continue
         sheet = ROOT / path / "README.md"
         if not sheet.is_file():
             errors.append(f"{path}: nincs README.md")
@@ -44,9 +50,14 @@ for topic in topics:
                 errors.append(f"{path}: a leírás nem hivatkozik erre a fájlra: {file.name}")
         if re.search(r"\[`[^`\]]*\]\(", text):
             errors.append(f"{path}: lezáratlan kódjelölés egy hivatkozásban")
-        blocks = re.findall(r"(?m)^### (Pythonban|C#-ban)$", text)
-        if len(languages) > 1 and (not blocks or blocks != ["Pythonban", "C#-ban"] * (len(blocks) // 2)):
-            errors.append(f"{path}: a két nyelv blokkjai nem párban állnak")
+        names = [LANGUAGES[language] for language in languages]
+        several = len(names) > 1 and all(names)  # html-css és javascript egy lapon: nincs választó
+        code = re.sub(r"(?ms)^```.*?^```", "", text)
+        blocks = [h for h in re.findall(r"(?m)^### (.+?)\s*$", code) if several and h in names]
+        if several and blocks != names * (len(blocks) // len(names)):
+            errors.append(f"{path}: a blokkok nem ebben a sorrendben, hiánytalanul állnak: {', '.join(names)}")
+        if several and "is megoldhatod." not in text:
+            errors.append(f"{path}: hiányzik a mondat, hogy melyik változatokban oldható meg")
         if text.count("```") % 2:
             errors.append(f"{path}: lezáratlan kódblokk")
 

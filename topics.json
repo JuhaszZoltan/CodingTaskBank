@@ -89,10 +89,11 @@
       ]
     },
     {
-      "id": "csharp-file-reading",
-      "title": "C# fájlbeolvasás",
-      "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.",
+      "id": "file-reading",
+      "title": "Fájlbeolvasás",
+      "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat. Pythonban vagy C#-ban is megoldhatod.",
       "languages": [
+        "python",
         "csharp"
       ],
       "tasks": [
@@ -376,6 +377,73 @@
           "level": "alapvizsga",
           "time": "60 perc",
           "summary": "Alapvizsga-szintű feladat: weboldal drótváz alapján, saját stíluslappal, telefonra és széles képernyőre."
+        }
+      ]
+    },
+    {
+      "id": "js-ts",
+      "title": "JavaScript és TypeScript",
+      "description": "Rövid, parancssoros gyakorlatok a nyelv szintaxisához, az első sablonszövegtől az aszinkron függvényekig. Mindegyiket megoldhatod JavaScriptben vagy TypeScriptben is.",
+      "languages": [
+        "javascript",
+        "typescript"
+      ],
+      "tasks": [
+        {
+          "id": "strings-and-numbers",
+          "title": "Számok és szövegek",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: nyolc rövid gyakorlat sablonszövegre, kerekítésre, maradékra, átalakításra és szövegek feldolgozására."
+        },
+        {
+          "id": "conditions-and-loops",
+          "title": "Elágazások és ciklusok",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: nyolc rövid gyakorlat elágazásra, összetett feltételre, számlálós és feltételes ciklusra."
+        },
+        {
+          "id": "functions",
+          "title": "Kis függvények",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: kilenc kis függvény paraméterrel, alapértékkel, visszahívással és rekurzióval."
+        },
+        {
+          "id": "arrays",
+          "title": "Tömbök munkában",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: nyolc rövid gyakorlat tömbökre, a saját ciklustól a szűrésen és a rendezésen át a tömbök tömbjéig."
+        },
+        {
+          "id": "objects",
+          "title": "Könyvek és más objektumok",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: nyolc rövid gyakorlat objektumokra, másolásra, hiányzó adatokra, csoportosításra és JSON-ra."
+        },
+        {
+          "id": "classes",
+          "title": "Osztályok perselytől lejátszási listáig",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: hét gyakorlat privát mezőre, getterre, statikus tagra, öröklésre és hibadobásra."
+        },
+        {
+          "id": "toto-rounds",
+          "title": "Totófordulók",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: valódi adatfájl beolvasása objektumokba, statisztika, a leghosszabb sorozat keresése és JSON-fájl írása."
+        },
+        {
+          "id": "modules-errors-async",
+          "title": "Modulok, hibák, várakozás",
+          "level": "haladó",
+          "time": "90 perc",
+          "summary": "Haladó feladat: nyolc gyakorlat saját modulra, saját hibaosztályra, aszinkron függvényekre, generátorra és beolvasásra a terminálból."
         }
       ]
     },
