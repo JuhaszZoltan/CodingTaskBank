@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <header class="container">
+    <div id="photos" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#photos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1. kép"></button>
+        <button type="button" data-bs-target="#photos" data-bs-slide-to="1" aria-label="2. kép"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/resting-trees.jpg" class="d-block w-100" alt="Kidőlt fák a vízben">
+        </div>
+        <div class="carousel-item">
+          <img src="images/reeds.jpg" class="d-block w-100" alt="Nádas a vízparton">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#photos" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Előző</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#photos" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Következő</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-sm sticky-top" data-bs-theme="dark">
+    <div class="container">
+      <span class="navbar-brand">Tisza-tó</span>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="menu" class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#geography">Földrajz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sights">Látnivalók</a></li>
+          <li class="nav-item"><a class="nav-link" href="#plants">Növények</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>A Tisza-tó</h1>
+
+    <section id="geography">
+      <h2>Földrajz</h2>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <p>A Tisza-tó az Alföld északi részén fekszik. Nem magától keletkezett: a kiskörei duzzasztómű 1973-ban készült el, és fölötte lassan megtelt vízzel az ártér. Ma nyílt víz, sziget, holtág és keskeny csatorna váltja egymást a területén.</p>
+          <p>A természet hamar birtokba vette. A tó egyik része madárrezervátum, a Hortobágyi Nemzeti Parkhoz tartozik, és vele együtt 1999 óta a Világörökség része.</p>
+        </div>
+        <div class="col-lg-5">
+          <table>
+            <thead>
+              <tr>
+                <th>A Tisza-tó számokban</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hosszúság</td>
+                <td>27 km</td>
+              </tr>
+              <tr>
+                <td>Terület</td>
+                <td>127 km2</td>
+              </tr>
+              <tr>
+                <td>Ebből sziget</td>
+                <td>43 km2</td>
+              </tr>
+              <tr>
+                <td>Átlagos mélység</td>
+                <td>1,3 m</td>
+              </tr>
+              <tr>
+                <td>Legnagyobb mélység</td>
+                <td>17 m</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="sights">
+      <h2>Látnivalók</h2>
+      <p>Válassz a listából, és megmutatjuk, mi vár ott!</p>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div id="sight-list" class="list-group">
+            <button type="button" class="list-group-item list-group-item-action active" data-sight="ecocentre">Ökocentrum</button>
+            <button type="button" class="list-group-item list-group-item-action" data-sight="mini-village">Miniskanzen</button>
+            <button type="button" class="list-group-item list-group-item-action" data-sight="bird-reserve">Madárrezervátum</button>
+            <button type="button" class="list-group-item list-group-item-action" data-sight="thermal-bath">Termálfürdő</button>
+            <button type="button" class="list-group-item list-group-item-action" data-sight="horse-farm">Lovastanya</button>
+            <button type="button" class="list-group-item list-group-item-action" data-sight="beach">Szabadstrand</button>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <figure class="figure w-100">
+            <img id="sight-image" src="images/ecocentre.svg" class="figure-img img-fluid rounded w-100" alt="Ökocentrum">
+            <figcaption id="sight-text" class="figure-caption fs-6">Poroszlón, a tó partján 2012 óta várja a látogatókat. Az akváriumaiban a Tisza halai élnek, a tornyából belátni a tavat.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="plants">
+      <h2>Növények</h2>
+      <p>A nyílt vizet nyáron tündérrózsa és sulyom borítja, a partot nád és gyékény szegélyezi. Az ártéri erdőben fűz és nyár nő, alattuk nedves tavaszokon nyári tőzike virágzik.</p>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <img src="images/snowflake-flower.jpg" alt="Nyári tőzike">
+          Nyári tőzike
+        </div>
+        <div class="col-md-6">
+          <img src="images/white-water-lily.jpg" alt="Fehér tündérrózsa">
+          Fehér tündérrózsa
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 mt-5">A madarakat Kókay Szabolcs rajzolta (MME).</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

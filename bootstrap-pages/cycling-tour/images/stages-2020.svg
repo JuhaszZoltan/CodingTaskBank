@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial, Helvetica, sans-serif">
+<rect width="1000" height="640" rx="16" fill="#10386b"/>
+<polygon points="31 376 84 350 75 270 105 246 73 216 118 214 162 208 174 150 220 176 274 202 356 198 403 186 390 154 403 140 465 132 492 110 532 120 560 116 600 96 621 60 668 34 723 44 763 46 790 78 852 68 872 100 913 130 953 150 933 176 886 200 858 240 831 276 804 330 784 370 763 410 736 460 716 492 661 500 600 520 546 520 492 530 437 556 403 570 342 600 274 592 234 570 193 556 139 500 98 456 64 420" fill="#2f6db3" stroke="#a9cbed" stroke-width="3" stroke-linejoin="round"/>
+<path d="M174 150L220 176L274 202L356 198L403 186Q431 186 433 230T417 390T403 570" fill="none" stroke="#8fc1ee" stroke-width="4"/>
+<path d="M913 130Q831 70 736 144T641 240T580 350T580 520" fill="none" stroke="#8fc1ee" stroke-width="4"/>
+<ellipse cx="254" cy="380" rx="52" ry="9" transform="rotate(-24 254 380)" fill="#8fc1ee"/>
+<g fill="none" stroke="#ffd84a" stroke-width="6" stroke-linecap="round">
+<path d="M389 192C409 302 499 272 398 196"/>
+<path d="M781 244Q741 203 748 260"/>
+<path d="M685 286Q711 198 793 158"/>
+<path d="M773 86Q712 125 644 100"/>
+<path d="M666 130Q622 174 561 176"/>
+</g>
+<g fill="#c0392b" stroke="#fff" stroke-width="3">
+<circle cx="389" cy="192" r="8" fill="#c0392b"/>
+<circle cx="781" cy="244" r="8" fill="#10386b"/>
+<circle cx="748" cy="260" r="8" fill="#c0392b"/>
+<circle cx="685" cy="286" r="8" fill="#10386b"/>
+<circle cx="793" cy="158" r="8" fill="#c0392b"/>
+<circle cx="773" cy="86" r="8" fill="#10386b"/>
+<circle cx="644" cy="100" r="8" fill="#c0392b"/>
+<circle cx="666" cy="130" r="8" fill="#10386b"/>
+<circle cx="561" cy="176" r="8" fill="#c0392b"/>
+</g>
+<g fill="#fff" font-size="21" font-weight="bold">
+<text x="381" y="174" text-anchor="end">Esztergom</text>
+<text x="797" y="252" text-anchor="start">Debrecen</text>
+<text x="734" y="294" text-anchor="start">Hajdúszoboszló</text>
+<text x="669" y="294" text-anchor="end">Karcag</text>
+<text x="809" y="166" text-anchor="start">Nyíregyháza</text>
+<text x="789" y="94" text-anchor="start">Sárospatak</text>
+<text x="630" y="94" text-anchor="end">Kazincbarcika</text>
+<text x="680" y="152" text-anchor="start">Miskolc</text>
+<text x="551" y="212" text-anchor="middle">Gyöngyös-Kékestető</text>
+</g>
+<g font-size="20" font-weight="bold" text-anchor="middle">
+<rect x="430" y="243" width="30" height="30" rx="6" fill="#ffd84a"/><text x="445" y="265" fill="#10386b">1</text>
+<rect x="738" y="213" width="30" height="30" rx="6" fill="#ffd84a"/><text x="753" y="235" fill="#10386b">2</text>
+<rect x="710" y="195" width="30" height="30" rx="6" fill="#ffd84a"/><text x="725" y="217" fill="#10386b">3</text>
+<rect x="695" y="94" width="30" height="30" rx="6" fill="#ffd84a"/><text x="710" y="116" fill="#10386b">4</text>
+<rect x="603" y="148" width="30" height="30" rx="6" fill="#ffd84a"/><text x="618" y="170" fill="#10386b">5</text>
+</g>
+<g font-size="18" fill="#fff"><circle cx="50" cy="566" r="8" fill="#10386b" stroke="#fff" stroke-width="3"/><text x="70" y="572">rajt</text><circle cx="50" cy="598" r="8" fill="#c0392b" stroke="#fff" stroke-width="3"/><text x="70" y="604">cél</text></g>
+</svg>

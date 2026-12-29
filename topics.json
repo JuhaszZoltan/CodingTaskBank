@@ -1106,6 +1106,13 @@
           "summary": "Középhaladó feladat Bootstrap 5-tel: képek rácsban, számozott rajz és felsorolás egymás mellett, járatkereső és „Fel” gomb JavaScripttel."
         },
         {
+          "id": "lake-tisza",
+          "title": "Tisza-tó",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: képlapozó, menü, táblázat és kártyák, a látnivalók képét JavaScript cseréli."
+        },
+        {
           "id": "logic-games",
           "title": "Logikai játékok",
           "level": "középhaladó",
@@ -1118,6 +1125,20 @@
           "level": "középhaladó",
           "time": "75 perc",
           "summary": "Középhaladó feladat Bootstrap 5-tel: hasábok, hanglejátszó, felugró nagyítás, típusválasztó képcserével és hangmagasság-számoló JavaScripttel."
+        },
+        {
+          "id": "cycling-tour",
+          "title": "Tour de Hongrie",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: képes oszlopok, lenyíló szakaszlista (accordion), és egy csúszka, amely JavaScripttel mutatja meg 41 verseny dobogósait."
+        },
+        {
+          "id": "bird-of-the-year",
+          "title": "Az év madara",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: egyforma magas madárkártyák, telefonos menü, madárhang, és évválasztó csúszka véletlen gombbal, JavaScripttel."
         },
         {
           "id": "paralympic-sports",

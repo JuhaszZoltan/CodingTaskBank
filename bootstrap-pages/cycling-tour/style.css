@@ -1,0 +1,16 @@
+:root {
+  --tour-blue: #0a1f66;
+}
+
+body {
+  color: var(--tour-blue);
+}
+
+.panel {
+  margin-top: 32px;
+  scroll-margin-top: 64px;
+}
+
+.picture {
+  max-width: 100%;
+}

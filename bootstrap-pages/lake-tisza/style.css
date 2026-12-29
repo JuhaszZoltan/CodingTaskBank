@@ -1,0 +1,18 @@
+body {
+  color: #1c2435;
+}
+
+h1 {
+  margin-top: 32px;
+}
+
+section {
+  padding-top: 32px;
+  scroll-margin-top: 56px;
+}
+
+.navbar,
+footer {
+  color: white;
+  background-color: #1c2435;
+}

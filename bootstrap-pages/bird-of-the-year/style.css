@@ -1,0 +1,25 @@
+:root {
+  --bird-orange: #b83a12;
+  --bird-cream: #fef4e6;
+}
+
+body {
+  color: #333a40;
+  background-color: var(--bird-cream);
+}
+
+section {
+  scroll-margin-top: 72px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: bold;
+}
+
+.bird {
+  height: 220px;
+  max-width: 100%;
+  object-fit: contain;
+}
