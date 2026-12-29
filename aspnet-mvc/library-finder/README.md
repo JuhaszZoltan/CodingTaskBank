@@ -1,6 +1,6 @@
 # Könyvtárkereső
 
-**Alapvizsga-szintű MVC-feladat két kapcsolt táblával: települések, könyvtáraik és egy kereső.** Ajánlott idő: 60 perc.
+**Középhaladó MVC-feladat két kapcsolt táblával: települések, könyvtáraik és egy kereső.** Ajánlott idő: 60 perc.
 
 Egy kistérség hat településének közös weboldala lesz, amelyen a lakók megkereshetik a legközelebbi könyvtárat. Az adatbázis már kész. Három oldal kell: a települések listája, egy település könyvtárai, és az összes könyvtár keresővel.
 

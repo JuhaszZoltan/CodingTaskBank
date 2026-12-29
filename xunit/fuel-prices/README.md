@@ -1,6 +1,6 @@
 # Benzinkút: két árváltozás között
 
-**Alapvizsga-szintű xUnit-feladat: egy dátumokkal számoló osztály tesztelése `[Theory]` tesztekkel, két elrejtett hiba megkeresése és javítása.** Ajánlott idő: 60 perc.
+**Középhaladó xUnit-feladat: egy dátumokkal számoló osztály tesztelése `[Theory]` tesztekkel, két elrejtett hiba megkeresése és javítása.** Ajánlott idő: 60 perc.
 
 Egy benzinkút vezetője feljegyzi, melyik napon változott az üzemanyag ára, és arra kíváncsi, mennyi volt a leghosszabb idő, amíg nem kellett átírni az ártáblát. A programja néha gyanús számot mutat: egyszer négy nap jött ki ott, ahol egy teljes hét telt el. A te dolgod, hogy tesztekkel megkeresd, hol hibázik.
 

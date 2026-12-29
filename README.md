@@ -47,11 +47,11 @@ Egyablakos asztali programok vezérlőkkel és eseményekkel.
 |---|---|---|
 | [Edzésnapló](winforms/workout-log/README.md) | kezdő | 45 perc |
 | [Zsebpénz-napló](winforms/pocket-money/README.md) | kezdő | 60 perc |
-| [Utazósebesség](winforms/cruising-speed/README.md) | alapvizsga | 60 perc |
-| [Mézeskalács-műhely](winforms/gingerbread-workshop/README.md) | alapvizsga | 60 perc |
-| [DNS-ellenőrző](winforms/dna-checker/README.md) | alapvizsga | 60 perc |
-| [Toronyóra](winforms/clock-tower/README.md) | alapvizsga | 60 perc |
-| [Famatuzsálemek](winforms/ancient-trees/README.md) | alapvizsga | 75 perc |
+| [Utazósebesség](winforms/cruising-speed/README.md) | középhaladó | 60 perc |
+| [Mézeskalács-műhely](winforms/gingerbread-workshop/README.md) | középhaladó | 60 perc |
+| [DNS-ellenőrző](winforms/dna-checker/README.md) | középhaladó | 60 perc |
+| [Toronyóra](winforms/clock-tower/README.md) | középhaladó | 60 perc |
+| [Famatuzsálemek](winforms/ancient-trees/README.md) | középhaladó | 75 perc |
 
 ### Egységtesztelés xUnittal
 
@@ -60,9 +60,9 @@ Kész vagy félkész osztályokhoz írt automatikus tesztek: a tesztekkel hibát
 | feladat | szint | ajánlott idő |
 |---|---|---|
 | [Kötetszámok római számmal](xunit/roman-numerals/README.md) | kezdő | 45 perc |
-| [Benzinkút: két árváltozás között](xunit/fuel-prices/README.md) | alapvizsga | 60 perc |
-| [Törtek egyszerűsítése](xunit/fractions/README.md) | alapvizsga | 60 perc |
-| [Armstrong-számok, előbb a teszt](xunit/armstrong-numbers/README.md) | alapvizsga | 60 perc |
+| [Benzinkút: két árváltozás között](xunit/fuel-prices/README.md) | középhaladó | 60 perc |
+| [Törtek egyszerűsítése](xunit/fractions/README.md) | középhaladó | 60 perc |
+| [Armstrong-számok, előbb a teszt](xunit/armstrong-numbers/README.md) | középhaladó | 60 perc |
 
 ### SQL-lekérdezések
 
@@ -71,10 +71,10 @@ Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapc
 | feladat | szint | ajánlott idő |
 |---|---|---|
 | [Lakásfelújítás](sql/flat-renovation/README.md) | kezdő | 45 perc |
-| [Olvasói szavazás](sql/reader-survey/README.md) | alapvizsga | 60 perc |
-| [Vízállás](sql/water-levels/README.md) | alapvizsga | 60 perc |
-| [Gitárosok és zenekarok](sql/guitar-bands/README.md) | alapvizsga | 60 perc |
-| [Trolihálózat](sql/trolley-lines/README.md) | alapvizsga | 60 perc |
+| [Olvasói szavazás](sql/reader-survey/README.md) | középhaladó | 60 perc |
+| [Vízállás](sql/water-levels/README.md) | középhaladó | 60 perc |
+| [Gitárosok és zenekarok](sql/guitar-bands/README.md) | középhaladó | 60 perc |
+| [Trolihálózat](sql/trolley-lines/README.md) | középhaladó | 60 perc |
 | [Kockaverseny](sql/cube-contest/README.md) | középhaladó | 60 perc |
 
 ### ASP.NET Core MVC
@@ -84,8 +84,8 @@ Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-néze
 | feladat | szint | ajánlott idő |
 |---|---|---|
 | [Az év madara](aspnet-mvc/birds-of-the-year/README.md) | kezdő | 60 perc |
-| [Könyvtárkereső](aspnet-mvc/library-finder/README.md) | alapvizsga | 60 perc |
-| [Gyógyfürdők](aspnet-mvc/thermal-baths/README.md) | alapvizsga | 60 perc |
+| [Könyvtárkereső](aspnet-mvc/library-finder/README.md) | középhaladó | 60 perc |
+| [Gyógyfürdők](aspnet-mvc/thermal-baths/README.md) | középhaladó | 60 perc |
 
 ### ASP.NET Core Web API
 
@@ -112,7 +112,7 @@ Otthoni és kisvállalati hálózatok felépítése, beállítása és javítás
 A szintek jelentése:
 
 - **kezdő:** a témával most ismerkedőknek, sokszor tippekkel vagy részletes útmutatóval;
-- **alapvizsga:** akkora feladat, mint az ágazati alapvizsga egy-egy része, legfeljebb nagyjából egy óra;
+- **alapvizsga:** akkora feladat, mint az ágazati alapvizsga egyik része (weboldal, Python-program vagy hálózat), nagyjából egy óra;
 - **középhaladó:** a téma alapjait már ismered, és önállóan használod;
 - **vizsgaszint:** becslésünk szerint akkora falat, mint a technikusi vizsga hasonló része;
 - **haladó:** hosszabb vagy összetettebb annál.

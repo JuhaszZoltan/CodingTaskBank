@@ -1,6 +1,6 @@
 # Famatuzsálemek
 
-**Alapvizsga-szintű Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel.** Ajánlott idő: 75 perc.
+**Középhaladó Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel.** Ajánlott idő: 75 perc.
 
 Egy természetvédő egyesület a környék legöregebb fáit tartja számon. Minden fának van azonosítója, és pár évente újra megmérik a törzs kerületét és a fa magasságát. Készíts programot, amellyel az önkéntesek megkereshetik a fát, és rögzíthetik az új mérést.
 

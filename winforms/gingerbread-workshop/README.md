@@ -1,6 +1,6 @@
 # Mézeskalács-műhely
 
-**Alapvizsga-szintű Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen.** Ajánlott idő: 60 perc.
+**Középhaladó Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen.** Ajánlott idő: 60 perc.
 
 Egy kis műhely december 1-jétől 24-éig süt és árul mézeskalácsot. Ami aznap nem kel el, azt másnap árulják tovább. A pultnál esténként papírra írják, mennyi sült és mennyi fogyott, de a maradékot rendszeresen elszámolják. Készíts nekik programot, amely a napi két számból mindig kiszámolja a készletet.
 

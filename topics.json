@@ -127,37 +127,37 @@
         {
           "id": "cruising-speed",
           "title": "Utazósebesség",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben."
+          "summary": "Középhaladó Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben."
         },
         {
           "id": "gingerbread-workshop",
           "title": "Mézeskalács-műhely",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen."
+          "summary": "Középhaladó Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen."
         },
         {
           "id": "dna-checker",
           "title": "DNS-ellenőrző",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal."
+          "summary": "Középhaladó Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal."
         },
         {
           "id": "clock-tower",
           "title": "Toronyóra",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása."
+          "summary": "Középhaladó Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása."
         },
         {
           "id": "ancient-trees",
           "title": "Famatuzsálemek",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "75 perc",
-          "summary": "Alapvizsga-szintű Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel."
+          "summary": "Középhaladó Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel."
         }
       ]
     },
@@ -176,23 +176,23 @@
         {
           "id": "fuel-prices",
           "title": "Benzinkút: két árváltozás között",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű xUnit-feladat: egy dátumokkal számoló osztály tesztelése `[Theory]` tesztekkel, két elrejtett hiba megkeresése és javítása."
+          "summary": "Középhaladó xUnit-feladat: egy dátumokkal számoló osztály tesztelése `[Theory]` tesztekkel, két elrejtett hiba megkeresése és javítása."
         },
         {
           "id": "fractions",
           "title": "Törtek egyszerűsítése",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű xUnit-feladat: egy saját osztály konstruktorának, metódusának és kivételeinek tesztelése, két elrejtett hiba javításával."
+          "summary": "Középhaladó xUnit-feladat: egy saját osztály konstruktorának, metódusának és kivételeinek tesztelése, két elrejtett hiba javításával."
         },
         {
           "id": "armstrong-numbers",
           "title": "Armstrong-számok, előbb a teszt",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű xUnit-feladat fordított sorrendben: előbb a teszteket írod meg, utána a három hiányzó metódust, lépésről lépésre."
+          "summary": "Középhaladó xUnit-feladat fordított sorrendben: előbb a teszteket írod meg, utána a három hiányzó metódust, lépésről lépésre."
         }
       ]
     },
@@ -211,30 +211,30 @@
         {
           "id": "reader-survey",
           "title": "Olvasói szavazás",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű feladat: két összekapcsolt tábla módosítása és lekérdezése, hiányzó értékekkel, `JOIN`-nal és csoportosítással."
+          "summary": "Középhaladó feladat: két összekapcsolt tábla módosítása és lekérdezése, hiányzó értékekkel, `JOIN`-nal és csoportosítással."
         },
         {
           "id": "water-levels",
           "title": "Vízállás",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal."
+          "summary": "Középhaladó feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal."
         },
         {
           "id": "guitar-bands",
           "title": "Gitárosok és zenekarok",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű feladat: kapcsolótábla létrehozása összetett kulccsal, majd lekérdezések három táblából."
+          "summary": "Középhaladó feladat: kapcsolótábla létrehozása összetett kulccsal, majd lekérdezések három táblából."
         },
         {
           "id": "trolley-lines",
           "title": "Trolihálózat",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja."
+          "summary": "Középhaladó feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja."
         },
         {
           "id": "cube-contest",
@@ -260,16 +260,16 @@
         {
           "id": "library-finder",
           "title": "Könyvtárkereső",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű MVC-feladat két kapcsolt táblával: települések, könyvtáraik és egy kereső."
+          "summary": "Középhaladó MVC-feladat két kapcsolt táblával: települések, könyvtáraik és egy kereső."
         },
         {
           "id": "thermal-baths",
           "title": "Gyógyfürdők",
-          "level": "alapvizsga",
+          "level": "középhaladó",
           "time": "60 perc",
-          "summary": "Alapvizsga-szintű MVC-feladat űrlappal: gyógyfürdők listája és új fürdő felvétele ellenőrzött adatokkal."
+          "summary": "Középhaladó MVC-feladat űrlappal: gyógyfürdők listája és új fürdő felvétele ellenőrzött adatokkal."
         }
       ]
     },

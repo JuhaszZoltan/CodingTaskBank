@@ -1,6 +1,6 @@
 # Olvasói szavazás
 
-**Alapvizsga-szintű feladat: két összekapcsolt tábla módosítása és lekérdezése, hiányzó értékekkel, `JOIN`-nal és csoportosítással.** Ajánlott idő: 60 perc.
+**Középhaladó feladat: két összekapcsolt tábla módosítása és lekérdezése, hiányzó értékekkel, `JOIN`-nal és csoportosítással.** Ajánlott idő: 60 perc.
 
 Egy könyvesbolt megkérdezte az olvasóit, melyik a kedvenc regényük. A szavazás lezárult, az adatok egy kétablás adatbázisba kerültek. Nézd meg, mit szeretnek az olvasók!
 

@@ -1,6 +1,6 @@
 # Trolihálózat
 
-**Alapvizsga-szintű feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja.** Ajánlott idő: 60 perc.
+**Középhaladó feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja.** Ajánlott idő: 60 perc.
 
 Egy város trolihálózatának adatait kaptad meg. Egy járat több megállóban is megáll, egy megállóban több járat is megáll, ráadásul a megállók **sorrendje** is számít. Ezért a kapcsolótáblában nem csak két azonosító van, hanem egy sorszám is.
 

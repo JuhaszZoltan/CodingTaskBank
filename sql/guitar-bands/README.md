@@ -1,6 +1,6 @@
 # Gitárosok és zenekarok
 
-**Alapvizsga-szintű feladat: kapcsolótábla létrehozása összetett kulccsal, majd lekérdezések három táblából.** Ajánlott idő: 60 perc.
+**Középhaladó feladat: kapcsolótábla létrehozása összetett kulccsal, majd lekérdezések három táblából.** Ajánlott idő: 60 perc.
 
 Egy zenekarban több gitáros is játszhat, és egy gitáros élete során több zenekarban is megfordulhat. Ez **több-több kapcsolat**, ezért a zenekarok és a gitárosok táblája mellé egy harmadikra is szükség van. Ezt neked kell elkészítened.
 

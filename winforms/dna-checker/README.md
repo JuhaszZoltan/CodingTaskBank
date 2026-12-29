@@ -1,6 +1,6 @@
 # DNS-ellenőrző
 
-**Alapvizsga-szintű Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal.** Ajánlott idő: 60 perc.
+**Középhaladó Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal.** Ajánlott idő: 60 perc.
 
 A DNS-t négy betűvel írjuk le: A, C, G és T. Egy laborban a rövid, 12 betűs szeleteket kézzel gépelik be, és könnyű egy betűt kihagyni vagy mellényúlni. Készíts programot, amely már gépelés közben jelzi a hibát, és csak a szabályos szeletet engedi felvenni.
 

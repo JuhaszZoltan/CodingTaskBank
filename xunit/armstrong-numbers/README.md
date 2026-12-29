@@ -1,6 +1,6 @@
 # Armstrong-számok, előbb a teszt
 
-**Alapvizsga-szintű xUnit-feladat fordított sorrendben: előbb a teszteket írod meg, utána a három hiányzó metódust, lépésről lépésre.** Ajánlott idő: 60 perc.
+**Középhaladó xUnit-feladat fordított sorrendben: előbb a teszteket írod meg, utána a három hiányzó metódust, lépésről lépésre.** Ajánlott idő: 60 perc.
 
 Egy rejtvényoldal számjegyes játékokat készít. Az egyikhez **Armstrong-számok** kellenek: ezeknél, ha minden számjegyet annyiadik hatványra emelünk, ahány jegyű a szám, és az eredményeket összeadjuk, magát a számot kapjuk.
 

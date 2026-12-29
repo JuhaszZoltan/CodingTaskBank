@@ -1,6 +1,6 @@
 # Toronyóra
 
-**Alapvizsga-szintű Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása.** Ajánlott idő: 60 perc.
+**Középhaladó Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása.** Ajánlott idő: 60 perc.
 
 Sok régi toronyóra számlapján római számok állnak I-től XII-ig. Készíts átváltót, amely a római számot arab számmá alakítja, és vissza. Az irányt egy gombbal lehet megfordítani.
 

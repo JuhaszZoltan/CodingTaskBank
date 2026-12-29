@@ -1,6 +1,6 @@
 # Vízállás
 
-**Alapvizsga-szintű feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal.** Ajánlott idő: 60 perc.
+**Középhaladó feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal.** Ajánlott idő: 60 perc.
 
 A folyók mellett vízmércék mutatják, milyen magasan áll a víz. A mért érték **negatív is lehet**: a vízmérce nullpontja nem a meder alja, hanem egy régen rögzített magasság. Ha a víz eléri a riasztási szintet, készültséget rendelnek el. Egy év méréseit kaptad meg, de néhány hiba is van bennük.
 

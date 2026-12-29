@@ -1,6 +1,6 @@
 # Törtek egyszerűsítése
 
-**Alapvizsga-szintű xUnit-feladat: egy saját osztály konstruktorának, metódusának és kivételeinek tesztelése, két elrejtett hiba javításával.** Ajánlott idő: 60 perc.
+**Középhaladó xUnit-feladat: egy saját osztály konstruktorának, metódusának és kivételeinek tesztelése, két elrejtett hiba javításával.** Ajánlott idő: 60 perc.
 
 Egy matematikai gyakorlóprogram törtekkel dolgozik. A diákok panaszkodnak: a program a 4/12-et 2/6-ra egyszerűsíti, pedig az 1/3. Valaki azt is állítja, hogy sikerült nullás nevezőjű törtet készítenie. Írj teszteket a `Fraction` osztályhoz, és javítsd ki, ami rossz!
 

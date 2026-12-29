@@ -1,6 +1,6 @@
 # Gyógyfürdők
 
-**Alapvizsga-szintű MVC-feladat űrlappal: gyógyfürdők listája és új fürdő felvétele ellenőrzött adatokkal.** Ajánlott idő: 60 perc.
+**Középhaladó MVC-feladat űrlappal: gyógyfürdők listája és új fürdő felvétele ellenőrzött adatokkal.** Ajánlott idő: 60 perc.
 
 Egy idegenforgalmi iroda gyógyfürdőket gyűjt a honlapjára. A munkatársak eddig kézzel írták be az új fürdőket az adatbázisba, és sok volt az elírás. Készíts listát a meglévő fürdőkről, és egy űrlapot, amely csak értelmes adatokat fogad el!
 

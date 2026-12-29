@@ -1,6 +1,6 @@
 # Utazósebesség
 
-**Alapvizsga-szintű Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben.** Ajánlott idő: 60 perc.
+**Középhaladó Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben.** Ajánlott idő: 60 perc.
 
 Az utasszállító gépek a hangnál lassabban repülnek, de nem sokkal. Hogy éppen mennyivel, azt a Mach-szám mutatja meg: 0,8 Mach a hangsebesség 80 százaléka. Készíts programot, amely egy repülés távolságából és idejéből kiszámolja az átlagsebességet és a Mach-számot, és gyűjti az eredményeket.
 
