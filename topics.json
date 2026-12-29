@@ -1,10 +1,42 @@
 {
   "topics": [
     {
-      "id": "python",
-      "title": "Python",
-      "description": "Konzolos programok az ágazati alapvizsga szintjén: adatfájl beolvasása saját osztályba, majd válaszok a nevezetes algoritmusokkal.",
+      "id": "programming-basics",
+      "title": "Programozási alapok",
+      "description": "Konzolos feladatok az első ciklusoktól az ágazati alapvizsga szintjéig. Mindegyiket megoldhatod Pythonban vagy C#-ban is.",
+      "languages": [
+        "python",
+        "csharp"
+      ],
       "tasks": [
+        {
+          "id": "rock-paper-scissors",
+          "title": "Kő, papír, olló a gép ellen",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: játék a számítógép ellen véletlen számmal, ismétlődő bekéréssel és saját függvényekkel."
+        },
+        {
+          "id": "fraction-simplifier",
+          "title": "Törtegyszerűsítő",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: tört egyszerűsítése a legnagyobb közös osztóval, ciklussal, maradékos osztással és saját függvényekkel."
+        },
+        {
+          "id": "armstrong-numbers",
+          "title": "Armstrong-számok nyomában",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: különleges számok keresése egymásba ágyazott ciklussal, számjegyekre bontással és saját függvényekkel."
+        },
+        {
+          "id": "quiz-night",
+          "title": "Kvízest: a csapatok értékelése",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: ismeretlen számú adat bekérése, százalék, átlag, legnagyobb érték és táblázatos kiírás."
+        },
         {
           "id": "class-points",
           "title": "Pontverseny jegyekből",
@@ -34,11 +66,11 @@
           "summary": "Alapvizsga-szintű feladat: egy félkész program befejezése, az osztály kiegészítése, összegzés egy adott napig és fájlba írás."
         },
         {
-          "id": "lowest-unique-number",
-          "title": "A legkisebb egyedi szám",
+          "id": "river-levels",
+          "title": "Árad a Kanyargó",
           "level": "alapvizsga",
-          "time": "70 perc",
-          "summary": "Alapvizsga-szintű, gondolkodtatóbb feladat: egy tippelős játék nyertesének megkeresése saját függvényekkel, listákkal és fájlba írással."
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: számsorozat beolvasása szövegfájlból, átlag, maximum, megszámolás, a leghosszabb növekvő szakasz és fájlba írás."
         },
         {
           "id": "lake-triathlon",
@@ -46,48 +78,13 @@
           "level": "alapvizsga",
           "time": "70 perc",
           "summary": "Alapvizsga-szintű feladat időadatokkal: átváltás másodpercre és vissza saját függvényekkel, minimumkeresés több szempont szerint."
-        }
-      ]
-    },
-    {
-      "id": "csharp-basics",
-      "title": "C# alapok",
-      "description": "Konzolos programok ciklussal, elágazással, tömbbel, listával és saját metódusokkal, még saját osztály nélkül.",
-      "tasks": [
-        {
-          "id": "rock-paper-scissors",
-          "title": "Kő, papír, olló a gép ellen",
-          "level": "kezdő",
-          "time": "60 perc",
-          "summary": "Kezdő feladat: játék a számítógép ellen véletlen számmal, ismétlődő bekéréssel és saját metódusokkal."
         },
         {
-          "id": "fraction-simplifier",
-          "title": "Törtegyszerűsítő",
-          "level": "kezdő",
-          "time": "60 perc",
-          "summary": "Kezdő feladat: tört egyszerűsítése a legnagyobb közös osztóval, ciklussal, maradékos osztással és saját metódusokkal."
-        },
-        {
-          "id": "armstrong-numbers",
-          "title": "Armstrong-számok nyomában",
-          "level": "kezdő",
-          "time": "60 perc",
-          "summary": "Kezdő feladat: különleges számok keresése egymásba ágyazott ciklussal, számjegyekre bontással és saját metódusokkal."
-        },
-        {
-          "id": "quiz-night",
-          "title": "Kvízest: a csapatok értékelése",
-          "level": "kezdő",
-          "time": "60 perc",
-          "summary": "Kezdő feladat: ismeretlen számú adat bekérése, százalék, átlag, legnagyobb érték és táblázatos kiírás."
-        },
-        {
-          "id": "river-levels",
-          "title": "Árad a Kanyargó",
-          "level": "középhaladó",
-          "time": "60 perc",
-          "summary": "Középhaladó feladat: számsorozat beolvasása szövegfájlból tömbbe, átlag, maximum, megszámolás, a leghosszabb növekvő szakasz és fájlba írás."
+          "id": "lowest-unique-number",
+          "title": "A legkisebb egyedi szám",
+          "level": "alapvizsga",
+          "time": "70 perc",
+          "summary": "Alapvizsga-szintű, gondolkodtatóbb feladat: egy tippelős játék nyertesének megkeresése saját függvényekkel, listákkal és fájlba írással."
         }
       ]
     },
@@ -95,6 +92,9 @@
       "id": "csharp-file-reading",
       "title": "C# fájlbeolvasás",
       "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "reading-data-files",
@@ -109,6 +109,9 @@
       "id": "csharp-linq",
       "title": "C# LINQ",
       "description": "Konzolos programok, amelyek egy adatfájlból LINQ-lekérdezésekkel válaszolnak kérdésekre.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "caves",
@@ -186,6 +189,9 @@
       "id": "winforms",
       "title": "Windows Forms",
       "description": "Egyablakos asztali programok vezérlőkkel és eseményekkel.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "workout-log",
@@ -242,6 +248,9 @@
       "id": "xunit",
       "title": "Egységtesztelés xUnittal",
       "description": "Kész vagy félkész osztályokhoz írt automatikus tesztek: a tesztekkel hibát keresel, vagy megírod, ami hiányzik.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "roman-numerals",
@@ -277,6 +286,9 @@
       "id": "sql",
       "title": "SQL-lekérdezések",
       "description": "Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapcsolótábláig.",
+      "languages": [
+        "sql"
+      ],
       "tasks": [
         {
           "id": "flat-renovation",
@@ -326,6 +338,9 @@
       "id": "html-css",
       "title": "HTML és CSS",
       "description": "Weboldalak kész szövegből és képekből: szabályos HTML, saját stíluslap vagy Bootstrap, telefonra és széles képernyőre.",
+      "languages": [
+        "html-css"
+      ],
       "tasks": [
         {
           "id": "buso-carnival",
@@ -368,6 +383,9 @@
       "id": "javascript",
       "title": "JavaScript",
       "description": "Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok és az oldal tartalmának módosítása.",
+      "languages": [
+        "javascript"
+      ],
       "tasks": [
         {
           "id": "easter-curd",
@@ -403,6 +421,9 @@
       "id": "aspnet-mvc",
       "title": "ASP.NET Core MVC",
       "description": "Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "birds-of-the-year",
@@ -431,6 +452,9 @@
       "id": "aspnet-api",
       "title": "ASP.NET Core Web API",
       "description": "REST API-k kész adatbázisból, végpontokkal és ellenőrzött hibaválaszokkal.",
+      "languages": [
+        "csharp"
+      ],
       "tasks": [
         {
           "id": "board-game-library",

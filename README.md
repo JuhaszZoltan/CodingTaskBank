@@ -6,30 +6,23 @@ A feladatok neveit és adatait többnyire kitaláltuk. Néhány feladat ötlete 
 
 ## Feladatok
 
-### Python
+### Programozási alapok
 
-Konzolos programok az ágazati alapvizsga szintjén: adatfájl beolvasása saját osztályba, majd válaszok a nevezetes algoritmusokkal.
-
-| feladat | szint | ajánlott idő |
-|---|---|---|
-| [Pontverseny jegyekből](python/class-points/README.md) | kezdő | 45 perc |
-| [A Titanic utasai](python/titanic-survivors/README.md) | alapvizsga | 60 perc |
-| [Sportfesztivál](python/sports-festival/README.md) | alapvizsga | 60 perc |
-| [Gyertyaműhely](python/candle-workshop/README.md) | alapvizsga | 60 perc |
-| [A legkisebb egyedi szám](python/lowest-unique-number/README.md) | alapvizsga | 70 perc |
-| [Tóparti triatlon](python/lake-triathlon/README.md) | alapvizsga | 70 perc |
-
-### C# alapok
-
-Konzolos programok ciklussal, elágazással, tömbbel, listával és saját metódusokkal, még saját osztály nélkül.
+Konzolos feladatok az első ciklusoktól az ágazati alapvizsga szintjéig. Mindegyiket megoldhatod Pythonban vagy C#-ban is.
 
 | feladat | szint | ajánlott idő |
 |---|---|---|
-| [Kő, papír, olló a gép ellen](csharp-basics/rock-paper-scissors/README.md) | kezdő | 60 perc |
-| [Törtegyszerűsítő](csharp-basics/fraction-simplifier/README.md) | kezdő | 60 perc |
-| [Armstrong-számok nyomában](csharp-basics/armstrong-numbers/README.md) | kezdő | 60 perc |
-| [Kvízest: a csapatok értékelése](csharp-basics/quiz-night/README.md) | kezdő | 60 perc |
-| [Árad a Kanyargó](csharp-basics/river-levels/README.md) | középhaladó | 60 perc |
+| [Kő, papír, olló a gép ellen](programming-basics/rock-paper-scissors/README.md) | kezdő | 60 perc |
+| [Törtegyszerűsítő](programming-basics/fraction-simplifier/README.md) | kezdő | 60 perc |
+| [Armstrong-számok nyomában](programming-basics/armstrong-numbers/README.md) | kezdő | 60 perc |
+| [Kvízest: a csapatok értékelése](programming-basics/quiz-night/README.md) | kezdő | 60 perc |
+| [Pontverseny jegyekből](programming-basics/class-points/README.md) | kezdő | 45 perc |
+| [A Titanic utasai](programming-basics/titanic-survivors/README.md) | alapvizsga | 60 perc |
+| [Sportfesztivál](programming-basics/sports-festival/README.md) | alapvizsga | 60 perc |
+| [Gyertyaműhely](programming-basics/candle-workshop/README.md) | alapvizsga | 60 perc |
+| [Árad a Kanyargó](programming-basics/river-levels/README.md) | alapvizsga | 60 perc |
+| [Tóparti triatlon](programming-basics/lake-triathlon/README.md) | alapvizsga | 70 perc |
+| [A legkisebb egyedi szám](programming-basics/lowest-unique-number/README.md) | alapvizsga | 70 perc |
 
 ### C# fájlbeolvasás
 
@@ -165,6 +158,8 @@ Az ajánlott idő becslés, nem határidő.
 2. Oldd meg a feladatot önállóan.
 3. Vesd össze az eredményt a mintával. Ahol eltér, ott a feltételt, a határértéket vagy a beolvasást nézd meg először.
 
+A „Programozási alapok” feladatait Pythonban és C#-ban is megoldhatod. A lapokon a követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve. A [weboldalon](https://juhaszzoltan.github.io/tasks/) a választott nyelv szerint látod a lapot.
+
 A témák elmélete és bevezető feladatai a jegyzetekben vannak: <https://juhaszzoltan.github.io/>
 
 ## Hibát találtál?
@@ -174,7 +169,7 @@ A témák elmélete és bevezető feladatai a jegyzetekben vannak: <https://juha
 ## Felépítés
 
 - `<téma>/<feladat>/README.md`: a feladat leírása, mellette a forrásfájlok, az `images` mappában a képek.
-- `topics.json`: a témák és a feladatok sorrendje, szintje és rövid leírása.
+- `topics.json`: a témák és a feladatok sorrendje, nyelve, szintje és rövid leírása.
 - `tools/check.py`: ellenőrzi, hogy minden feladat szerepel-e a listákban, és minden hivatkozott fájl megvan-e. Futtatás: `python tools/check.py`.
 
 ## Szerző és licenc

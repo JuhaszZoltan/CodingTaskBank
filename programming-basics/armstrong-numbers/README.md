@@ -1,6 +1,8 @@
 # Armstrong-számok nyomában
 
-**Kezdő feladat: különleges számok keresése egymásba ágyazott ciklussal, számjegyekre bontással és saját metódusokkal.** Ajánlott idő: 60 perc.
+**Kezdő feladat: különleges számok keresése egymásba ágyazott ciklussal, számjegyekre bontással és saját függvényekkel.** Ajánlott idő: 60 perc.
+
+> Pythonban és C#-ban is megoldhatod. A követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve.
 
 A 153 különleges szám: ha a három számjegyét a harmadik hatványra emeled, és az eredményeket összeadod, visszakapod magát a számot.
 
@@ -10,6 +12,15 @@ Az ilyen számot **Armstrong-számnak** hívják. A kitevő mindig annyi, ahány
 
 ## Követelmények
 
+### Pythonban
+
+- **Python 3.15**, egyetlen programfájl: `armstrong_numbers.py`.
+- A lent megnevezett függvényeket pontosan ezzel a névvel, paraméterekkel és visszatérési típussal írd meg. Ezek ne írjanak ki semmit, csak számoljanak.
+- A változók, a paraméterek és a visszatérési értékek kapjanak típusjelölést (*type hint*).
+- A hatványozáshoz most ne a `**` műveletet használd: írj saját függvényt, amely ciklussal, szorzással számol.
+
+### C#-ban
+
 - **.NET 10** konzolos projekt (*Console App* sablon, **nem** *.NET Framework*), a neve `ArmstrongNumbersCLI`.
 - A lent megnevezett metódusokat pontosan ezzel a névvel, paraméterrel és visszatérési típussal írd meg. A metódusok ne írjanak ki semmit, csak számoljanak.
 - A program végig **egész számokkal** dolgozzon: a `Math.Pow` helyett írj saját hatványozó metódust, mert az tört számot (`double`) ad vissza.
@@ -18,16 +29,23 @@ Az ilyen számot **Armstrong-számnak** hívják. A kitevő mindig annyi, ahány
 
 | # | feladat |
 |---|---|
-| 1. | `int CountDigits(int n)`: hány számjegyből áll a pozitív egész szám? |
-| 2. | `int Power(int number, int exponent)`: a szám hatványa. A `Power(5, 3)` eredménye 125. |
-| 3. | `int PowerSum(int n)`: a számjegyek hatványainak összege, a kitevő a számjegyek száma. A `PowerSum(153)` eredménye 153, a `PowerSum(123)` eredménye 36. |
-| 4. | `bool IsArmstrong(int n)`: igaz, ha a szám Armstrong-szám. |
+| 1. | `count_digits(n: int) -> int` (C#-ban: `int CountDigits(int n)`): hány számjegyből áll a pozitív egész szám? |
+| 2. | `power(number: int, exponent: int) -> int` (C#-ban: `int Power(int number, int exponent)`): a szám hatványa. A `power(5, 3)` (C#-ban: `Power(5, 3)`) eredménye 125. |
+| 3. | `power_sum(n: int) -> int` (C#-ban: `int PowerSum(int n)`): a számjegyek hatványainak összege, a kitevő a számjegyek száma. A `power_sum(153)` (C#-ban: `PowerSum(153)`) eredménye 153, a `power_sum(123)` (C#-ban: `PowerSum(123)`) eredménye 36. |
+| 4. | `is_armstrong(n: int) -> bool` (C#-ban: `bool IsArmstrong(int n)`): igaz, ha a szám Armstrong-szám. |
 | 5. | Írd ki az összes **háromjegyű** Armstrong-számot, és azt, hogy hány darab van! |
 | 6. | Hány Armstrong-szám van az 1, 2, 3, 4 és 5 jegyű számok között? Minden számjegyszámhoz egy sort írj ki, és ne másold le ötször ugyanazt a ciklust! |
 | 7. | Kérj be egy 1 és 99999 közötti egész számot (hibás adatnál újra), és írd ki, hány számjegyű, mennyi a hatványok összege, és hogy Armstrong-szám-e! |
 | \* | Szorgalmi: a bekért számnál a teljes számolást írd ki: `371 = 3^3 + 7^3 + 1^3 = 27 + 343 + 1`! |
 
 ## Segítség
+
+### Pythonban
+
+- Az utolsó számjegy a 10-zel osztás maradéka: `153 % 10` eredménye 3. Az egész osztás levágja az utolsó számjegyet: `153 // 10` eredménye 15. Ezt a két lépést ismételd, amíg a szám 0 nem lesz.
+- A 6. feladatnál figyeld meg a határokat: 1–9, 10–99, 100–999. Mindegyik határ az előző tízszerese.
+
+### C#-ban
 
 - Az utolsó számjegy a 10-zel osztás maradéka: `153 % 10` eredménye 3. A maradék nélküli osztás levágja az utolsó számjegyet: `153 / 10` eredménye 15. Ezt a két lépést ismételd, amíg a szám 0 nem lesz.
 - A 6. feladatnál figyeld meg a határokat: 1–9, 10–99, 100–999. Mindegyik határ az előző tízszerese.

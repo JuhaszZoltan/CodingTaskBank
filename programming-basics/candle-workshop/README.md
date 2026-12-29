@@ -2,6 +2,8 @@
 
 **Alapvizsga-szintű feladat: egy félkész program befejezése, az osztály kiegészítése, összegzés egy adott napig és fájlba írás.** Ajánlott idő: 60 perc.
 
+> Pythonban és C#-ban is megoldhatod. A követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve.
+
 Egy kézműves műhelyben háromféle gyertya készül: mécses, oszlopgyertya és illatgyertya. A műhely vezetője naponta felírja, melyikből hány darab készült el, és hányat adtak el. Valaki már elkezdte a feldolgozó programot, de félbehagyta. Fejezd be!
 
 ## A kapott fájlok
@@ -21,6 +23,8 @@ nap;mecses_keszult;mecses_eladva;oszlop_keszult;oszlop_eladva;illat_keszult;illa
 | `oszlop_keszult`, `oszlop_eladva` | ugyanez oszlopgyertyából | egész szám |
 | `illat_keszult`, `illat_eladva` | ugyanez illatgyertyából | egész szám |
 
+### Pythonban
+
 A [`candle_workshop.py`](candle_workshop.py) a félkész program. Lefut, és ezt írja ki, de az eredmény **még hibás**, mert csak a mécsesekkel számol:
 
 ```plaintext
@@ -29,11 +33,30 @@ A [`candle_workshop.py`](candle_workshop.py) a félkész program. Lefut, és ezt
 
 Az árak a program elején, konstansokban vannak.
 
+### C#-ban
+
+A [`Program.cs`](Program.cs) és a [`Day.cs`](Day.cs) a félkész program. Lefut, és ezt írja ki, de az eredmény **még hibás**, mert csak a mécsesekkel számol:
+
+```plaintext
+1. feladat: Az összes bevétel: 41600 Ft
+```
+
+Az árak a `Day` osztályban, konstansokban vannak.
+
 ## Követelmények
+
+### Pythonban
 
 - **Python 3.15.** A kapott programot egészítsd ki, ne írj helyette újat. A két fájl maradjon egy mappában.
 - A meglévő neveket, a `read_days()` függvényt és a kód stílusát tartsd meg. Az új részekben is legyen típusjelölés (*type hint*).
 - Az összegzést, a keresést és a kiválogatást saját ciklussal írd meg.
+- Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
+
+### C#-ban
+
+- **.NET 10** konzolos projekt (*Console App* sablon, **nem** *.NET Framework*), a neve `CandleWorkshopCLI`. A kapott [`Program.cs`](Program.cs) kerüljön a régi helyére, mellé a [`Day.cs`](Day.cs), a `workshop.csv` pedig a projekt `data` mappájába.
+- A kapott programot egészítsd ki, ne írj helyette újat. A meglévő neveket, a `ReadDays` metódust és a kód stílusát tartsd meg. A hiányzó négy adathoz előbb vegyél fel egy-egy tulajdonságot az osztályba, a konstruktor pedig ezeket is töltse fel.
+- Az összegzést, a keresést és a kiválogatást saját ciklussal írd meg, LINQ nélkül.
 - Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
 
 ## Feladatok
@@ -41,8 +64,8 @@ Az árak a program elején, konstansokban vannak.
 | # | feladat |
 |---|---|
 | 0. | Olvasd végig a kapott programot, és futtasd le! |
-| 1. | Egészítsd ki a `Day` osztály konstruktorát a hiányzó négy attribútummal, az `income()` metódust pedig úgy, hogy mindhárom gyertyafajta bevételét összeadja! |
-| 2. | Írj a `Day` osztályba `made() -> int` metódust, amely megadja, hány gyertya készült aznap! Írd ki, összesen hány gyertya készült! |
+| 1. | Egészítsd ki a `Day` osztály konstruktorát a hiányzó négy attribútummal (C#-ban: tulajdonsággal), az `income()` (C#-ban: `Income()`) metódust pedig úgy, hogy mindhárom gyertyafajta bevételét összeadja! |
+| 2. | Írj a `Day` osztályba `made() -> int` (C#-ban: `int Made()`) metódust, amely megadja, hány gyertya készült aznap! Írd ki, összesen hány gyertya készült! |
 | 3. | Melyik volt az első olyan nap, amikor egyetlen gyertya sem készült? Ha nem volt ilyen, írd ki: `Minden nap készült gyertya.` |
 | 4. | Kérj be egy napot! Ha a felhasználó nem létező napot ad meg, kérdezz újra! Írd ki, melyik gyertyából hány darab volt készleten a nap végén! A műhely az első nap reggelén üres raktárral indult. |
 | 5. | Melyik gyertyafajta mennyi bevételt hozott összesen, és melyik hozta a legtöbbet? |

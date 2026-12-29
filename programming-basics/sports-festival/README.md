@@ -2,6 +2,8 @@
 
 **Alapvizsga-szintű feladat: soronként több szám tárolása listában, egymásba ágyazott ciklusok, ellenőrzött bekérés és maximumkeresés.** Ajánlott idő: 60 perc.
 
+> Pythonban és C#-ban is megoldhatod. A követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve.
+
 Egy város tíznapos sportfesztivált rendezett **július 3. és 12. között**. A szervezők sportáganként feljegyezték, melyik napon hány döntőt tartottak. Írj programot, amely az adatokból statisztikát készít!
 
 ## A forrásfájl
@@ -23,10 +25,22 @@ Például asztaliteniszből július 5-én és 10-én egy-egy, 11-én két dönt�
 
 ## Követelmények
 
+### Pythonban
+
 - **Python 3.15**, egyetlen programfájl: `sports_festival.py`. Mentsd a `finals.csv` mellé, ugyanabba a mappába. A program az adatfájlt a nevével, útvonal nélkül nyissa meg.
 - Saját osztály `Sport` néven, angol nevű attribútumokkal. A **konstruktora a fájl egy sorát kapja**, és az darabolja fel. A számokat számként tárold.
 - A fájlt `with open(...)` blokkban, `encoding="utf-8"` megadásával olvasd be egy objektumlistába. A fejlécet hagyd ki.
 - Az összegzést, a keresést és a kiválogatást saját ciklussal írd meg. A változók, a paraméterek és a visszatérési értékek kapjanak típusjelölést (*type hint*).
+- A napi darabszámokat az objektum egy **listában** tárolja. Az első nap (3) és az utolsó nap (12) legyen konstans.
+- Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
+
+### C#-ban
+
+- **.NET 10** konzolos projekt (*Console App* sablon, **nem** *.NET Framework*), a neve `SportsFestivalCLI`.
+- A `finals.csv` a projekt **`data` mappájában** legyen, és a program onnan, **relatív útvonallal** olvassa.
+- Saját osztály `Sport` néven, külön fájlban (`Sport.cs`), angol nevű tulajdonságokkal. A **konstruktora a fájl egy sorát kapja**, és az darabolja fel. A számokat számként tárold.
+- A fájlt egy objektumlistába (`List<Sport>`) olvasd be. A fejlécet hagyd ki.
+- Az összegzést, a keresést és a kiválogatást saját ciklussal írd meg, LINQ nélkül.
 - A napi darabszámokat az objektum egy **listában** tárolja. Az első nap (3) és az utolsó nap (12) legyen konstans.
 - Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
 
@@ -35,7 +49,7 @@ Például asztaliteniszből július 5-én és 10-én egy-egy, 11-én két dönt�
 | # | feladat |
 |---|---|
 | 1. | Hány sportág szerepelt a fesztiválon? |
-| 2. | Összesen hány döntőt rendeztek? Írj az osztályba `total() -> int` metódust, amely egy sportág döntőinek számát adja vissza, és használd fel! |
+| 2. | Összesen hány döntőt rendeztek? Írj az osztályba `total() -> int` (C#-ban: `int Total()`) metódust, amely egy sportág döntőinek számát adja vissza, és használd fel! |
 | 3. | Hány **napon** volt döntő atlétikából? |
 | 4. | Kérj be egy sportágat, és írd ki, összesen hány döntője volt! A kis- és a nagybetű ne számítson. Ha nincs ilyen, írd ki: `Nincs ilyen sportág.` |
 | 5. | Kérj be egy napot! Ha a felhasználó nem 3 és 12 közötti egész számot ad meg, kérdezz újra! Írd ki, hány döntő volt azon a napon összesen, és sorold fel az érintett sportágakat a döntőik számával! |

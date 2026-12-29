@@ -1,10 +1,22 @@
 # Törtegyszerűsítő
 
-**Kezdő feladat: tört egyszerűsítése a legnagyobb közös osztóval, ciklussal, maradékos osztással és saját metódusokkal.** Ajánlott idő: 60 perc.
+**Kezdő feladat: tört egyszerűsítése a legnagyobb közös osztóval, ciklussal, maradékos osztással és saját függvényekkel.** Ajánlott idő: 60 perc.
+
+> Pythonban és C#-ban is megoldhatod. A követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve.
 
 Matekórán a `18/12` helyett `3/2`-t írunk: a számlálót és a nevezőt is elosztjuk a legnagyobb közös osztójukkal, a 6-tal. Írj programot, amely bármilyen törtet egyszerűsít, és ha lehet, vegyes számként is kiírja!
 
 ## Követelmények
+
+### Pythonban
+
+- **Python 3.15**, egyetlen programfájl: `fraction_simplifier.py`.
+- A számláló **0 vagy pozitív** egész, a nevező **pozitív** egész szám lehet. Hibás adatnál a program szóljon, és kérdezzen újra.
+- A lent megnevezett két függvényt pontosan ezzel a névvel, paraméterekkel és visszatérési típussal írd meg.
+- A változók, a paraméterek és a visszatérési értékek kapjanak típusjelölést (*type hint*).
+- Az egész osztás jele a `//`: `84 // 12` eredménye 7. Hibás adatnál az `int()` leállítaná a programot, ezért előbb a `text.isdigit()` hívással nézd meg, csupa számjegy-e a szöveg.
+
+### C#-ban
 
 - **.NET 10** konzolos projekt (*Console App* sablon, **nem** *.NET Framework*), a neve `FractionSimplifierCLI`.
 - A számláló **0 vagy pozitív** egész, a nevező **pozitív** egész szám lehet. Hibás adatnál a program szóljon, és kérdezzen újra.
@@ -26,14 +38,14 @@ Ha az első szám a kisebb (például 12 és 18), az első lépés egyszerűen m
 
 | # | feladat |
 |---|---|
-| 1. | `int ReadNumber(string question, int min)`: kiírja a kérdést, és addig kér be egész számot, amíg legalább `min` nagyságút nem kap. Ezt adja vissza. Ezzel kérd be a számlálót és a nevezőt is! |
-| 2. | `int Gcd(int a, int b)`: a két szám legnagyobb közös osztója, a fenti algoritmussal. Ez a metódus ne írjon ki semmit. |
+| 1. | `read_number(question: str, minimum: int) -> int` (C#-ban: `int ReadNumber(string question, int min)`): kiírja a kérdést, és addig kér be egész számot, amíg legalább `minimum` (C#-ban: `min`) nagyságút nem kap. Ezt adja vissza. Ezzel kérd be a számlálót és a nevezőt is! |
+| 2. | `gcd(a: int, b: int) -> int` (C#-ban: `int Gcd(int a, int b)`): a két szám legnagyobb közös osztója, a fenti algoritmussal. Ez a függvény (C#-ban: metódus) ne írjon ki semmit. |
 | 3. | Írd ki a legnagyobb közös osztót és az egyszerűsített törtet: `18/12 = 3/2`! |
 | 4. | Ha a tört már nem egyszerűsíthető, ezt írd ki helyette! |
 | 5. | Ha az egyszerűsített nevező 1, akkor csak az egész számot írd ki: `84/12 = 7`! |
 | 6. | Ha a tört 1-nél nagyobb, és nem egész szám, írd ki vegyes számmal is: `1 egész 1/2`! |
 | 7. | A végén kérdezd meg, jöhet-e még egy tört, és `i` válaszra kezdd elölről! |
-| \* | Szorgalmi: kérj be két törtet, és írd ki az összegüket egyszerűsítve! A két metódusod ehhez is elég. |
+| \* | Szorgalmi: kérj be két törtet, és írd ki az összegüket egyszerűsítve! A két függvényed (C#-ban: metódusod) ehhez is elég. |
 
 ## Ellenőrizd!
 

@@ -2,6 +2,8 @@
 
 **Alapvizsga-szintű feladat időadatokkal: átváltás másodpercre és vissza saját függvényekkel, minimumkeresés több szempont szerint.** Ajánlott idő: 70 perc.
 
+> Pythonban és C#-ban is megoldhatod. A követelmények nyelvenként külön szerepelnek, a feladatokban pedig zárójelben áll, ha valaminek C#-ban más a neve.
+
 A tóparti triatlonon a versenyzők úsztak, kerékpároztak, végül futottak. A szervezők mindenkinek a három részidejét jegyezték fel, a teljes időt azonban senki nem számolta ki. Írj programot, amely összeadja a részidőket, és megkeresi a győzteseket!
 
 ## A forrásfájl
@@ -23,6 +25,8 @@ rajtszam;nev;nem;uszas;kerekpar;futas
 
 ## Követelmények
 
+### Pythonban
+
 - **Python 3.15**, egyetlen programfájl: `lake_triathlon.py`. Mentsd a `triathlon.csv` mellé, ugyanabba a mappába. A program az adatfájlt a nevével, útvonal nélkül nyissa meg.
 - Saját osztály `Racer` néven, angol nevű attribútumokkal. A **konstruktora a fájl egy sorát kapja**, és az darabolja fel. A számokat számként tárold.
 - A fájlt `with open(...)` blokkban, `encoding="utf-8"` megadásával olvasd be egy objektumlistába. A fejlécet hagyd ki.
@@ -30,12 +34,22 @@ rajtszam;nev;nem;uszas;kerekpar;futas
 - Írj két függvényt: a `to_seconds(text: str) -> int` a `perc:másodperc` alakú szöveget váltsa másodpercre, a `to_text(seconds: int) -> str` a másodpercet alakítsa `óra:perc:másodperc` alakú szöveggé, a perc és a másodperc mindig két számjegy legyen. Az objektum a részidőket **másodpercben** tárolja.
 - Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
 
+### C#-ban
+
+- **.NET 10** konzolos projekt (*Console App* sablon, **nem** *.NET Framework*), a neve `LakeTriathlonCLI`.
+- A `triathlon.csv` a projekt **`data` mappájában** legyen, és a program onnan, **relatív útvonallal** olvassa. A program által írt fájl is ide kerüljön.
+- Saját osztály `Racer` néven, külön fájlban (`Racer.cs`), angol nevű tulajdonságokkal. A **konstruktora a fájl egy sorát kapja**, és az darabolja fel. A számokat számként tárold.
+- A fájlt egy objektumlistába (`List<Racer>`) olvasd be. A fejlécet hagyd ki.
+- Az összegzést, a keresést és a kiválogatást saját ciklussal írd meg, LINQ nélkül.
+- Írj két `static` metódust a `Racer` osztályba: az `int ToSeconds(string text)` a `perc:másodperc` alakú szöveget váltsa másodpercre, a `string ToText(int seconds)` a másodpercet alakítsa `óra:perc:másodperc` alakú szöveggé, a perc és a másodperc mindig két számjegy legyen. Az objektum a részidőket **másodpercben** tárolja.
+- Minden kiírás a feladat sorszámával kezdődjön. A program más adatokkal is helyes választ adjon.
+
 ## Feladatok
 
 | # | feladat |
 |---|---|
 | 1. | Hány versenyző ért célba, és közülük hány nő? |
-| 2. | Írj az osztályba `total() -> int` metódust, amely a versenyző összidejét adja vissza másodpercben! Írd ki a fájlban elsőként szereplő versenyző nevét és összidejét! |
+| 2. | Írj az osztályba `total() -> int` (C#-ban: `int Total()`) metódust, amely a versenyző összidejét adja vissza másodpercben! Írd ki a fájlban elsőként szereplő versenyző nevét és összidejét! |
 | 3. | Ki nyert a nők, és ki a férfiak között? Írd ki a nevüket és az összidejüket! |
 | 4. | Mennyivel ért be később a női győztes, mint a férfi? |
 | 5. | Ki volt a leggyorsabb az úszásban, a kerékpározásban és a futásban? Írd ki a részidejüket is! |
@@ -73,9 +87,9 @@ A `results.txt` első három sora:
 
 | mit csinálsz? | mi az elvárt eredmény? |
 |---|---|
-| meghívod: `to_seconds("14:20")` | 860 |
-| meghívod: `to_text(3605)` | `1:00:05`, nem `1:0:5` |
-| meghívod: `to_text(860)` | `0:14:20` |
+| meghívod: `to_seconds("14:20")` (C#-ban: `Racer.ToSeconds("14:20")`) | 860 |
+| meghívod: `to_text(3605)` (C#-ban: `Racer.ToText(3605)`) | `1:00:05`, nem `1:0:5` |
+| meghívod: `to_text(860)` (C#-ban: `Racer.ToText(860)`) | `0:14:20` |
 | megkeresed a 107-es rajtszámot a `results.txt` fájlban | 1:30:00: ő a 6. feladatban még beleszámít |
 
 ## Forrás

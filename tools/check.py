@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+LANGUAGES = ("python", "csharp", "sql", "html-css", "javascript")
 LEVELS = ("kezdő", "alapvizsga", "középhaladó", "vizsgaszint", "haladó")
 errors = []
 
@@ -13,6 +14,10 @@ listed = set()
 index = (ROOT / "README.md").read_text(encoding="utf-8")
 
 for topic in topics:
+    languages = topic.get("languages", [])
+    for language in languages:
+        if language not in LANGUAGES:
+            errors.append(f"{topic['id']}: ismeretlen nyelv: {language}")
     for task in topic["tasks"]:
         path = f"{topic['id']}/{task['id']}"
         listed.add(path)
@@ -39,6 +44,9 @@ for topic in topics:
                 errors.append(f"{path}: a leírás nem hivatkozik erre a fájlra: {file.name}")
         if re.search(r"\[`[^`\]]*\]\(", text):
             errors.append(f"{path}: lezáratlan kódjelölés egy hivatkozásban")
+        blocks = re.findall(r"(?m)^### (Pythonban|C#-ban)$", text)
+        if len(languages) > 1 and (not blocks or blocks != ["Pythonban", "C#-ban"] * (len(blocks) // 2)):
+            errors.append(f"{path}: a két nyelv blokkjai nem párban állnak")
         if text.count("```") % 2:
             errors.append(f"{path}: lezáratlan kódblokk")
 
