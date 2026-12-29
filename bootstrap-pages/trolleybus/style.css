@@ -1,0 +1,20 @@
+:root {
+  --trolley-red: #c8102e;
+}
+
+h2 {
+  margin: 32px 0 16px;
+}
+
+section {
+  scroll-margin-top: 48px;
+}
+
+#menu {
+  background-color: var(--trolley-red);
+}
+
+#menu .nav-link {
+  color: white;
+  border-radius: 0;
+}

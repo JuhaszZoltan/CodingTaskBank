@@ -1,0 +1,41 @@
+.btn-nav,
+.btn-order {
+  --bs-btn-hover-color: #212529;
+  --bs-btn-hover-bg: #e09a00;
+  font-weight: 600;
+}
+
+.btn-nav {
+  background-color: #ffbe33;
+}
+
+.btn-order {
+  background-color: #dee2e6;
+}
+
+section {
+  scroll-margin-top: 56px;
+}
+
+.hero {
+  min-height: 34rem;
+  background: linear-gradient(to right, #111d, #1110), url("images/hero.jpg") right center / cover;
+}
+
+.offer {
+  color: white;
+  background-color: #222831;
+}
+
+.offer img {
+  object-fit: cover;
+}
+
+.food {
+  height: 12rem;
+  padding: 1rem;
+  background-color: #f1f2f3;
+  object-fit: contain;
+}
+
+/* Innentől írd a saját szabályaidat! */

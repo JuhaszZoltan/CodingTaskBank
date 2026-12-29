@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <header>
+  </header>
+
+  <nav class="navbar navbar-expand-sm bg-dark" data-bs-theme="dark">
+    <div class="container">
+      <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menü">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="menu" class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#history">Története</a></li>
+          <li class="nav-item"><a class="nav-link" href="#parts">Felépítése</a></li>
+          <li class="nav-item"><a class="nav-link" href="#head">Fej</a></li>
+          <li class="nav-item"><a class="nav-link" href="#neck">Nyak</a></li>
+          <li class="nav-item"><a class="nav-link" href="#body">Test</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <h1>A gitár</h1>
+    <div class="row">
+      <div class="col-6">
+        <section id="history">
+          <h2>Története</h2>
+          <p>A gitár pengetős hangszer: ujjal vagy pengetővel szólaltatod meg, és általában hat húrja van. * Van klasszikus, akusztikus és elektromos gitár is. Szinte minden zenei stílusban megtalálod, a kísérő szerepet és a szólót is eljátszhatod rajta.</p>
+          <p>A 15. század után alakult ki, de húros, pengetős hangszerek már az ókorban is voltak.</p>
+          <img src="images/woodcut.jpg" alt="Régi fametszet: egy zenész húros hangszeren játszik a fák alatt">
+          <h3>Típusai</h3>
+          <p>Kattints a nevére, és megmutatom!</p>
+          <ol id="types">
+            <li><button type="button" data-type="acoustic">Akusztikus gitár</button></li>
+            <li><button type="button" data-type="electric">Elektromos gitár</button></li>
+            <li><button type="button" data-type="acoustic-bass">Akusztikus basszusgitár</button></li>
+            <li><button type="button" data-type="electric-bass">Elektromos basszusgitár</button></li>
+          </ol>
+          <img src="images/acoustic.jpg" id="type-image" alt="Akusztikus gitár">
+        </section>
+        <section id="sound">
+          <h2>Hangja</h2>
+          <p>Így szól egy klasszikus gitár:</p>
+          <h3>Milyen magas?</h3>
+          <form id="fret-form">
+            <label for="string">Húr</label>
+            <select id="string"></select>
+            <label for="fret">Hányadik bund?</label>
+            <input type="range" id="fret" min="0" max="12" value="0">
+          </form>
+          <p id="frequency"></p>
+        </section>
+      </div>
+      <div class="col-6">
+        <section id="parts">
+          <h2>Felépítése</h2>
+          <p>Sokféle gitár van, de mindegyiknek van feje, nyaka és teste. Kattints a képre, és nagyobb lesz!</p>
+          <img src="images/parts.jpg" alt="Egy klasszikus és egy elektromos gitár, a részeik nevével">
+          <h3>Fej</h3>
+          <p>A nyak végén van, rajta a hangolókulcsokkal. A kulcsokkal feszíted meg vagy lazítod a húrokat: minél feszesebb egy húr, annál magasabban szól.</p>
+          <h3>Nyak</h3>
+          <p>Rajta van a fogólap, amelyet fémcsíkok, a bundok osztanak fel. Ha egy húrt lenyomsz, a rezgő része rövidebb lesz, a hangja pedig magasabb. A fémhúros gitárok nyakában fémpálca van, hogy a húrok ne hajlítsák meg.</p>
+          <h3>Test</h3>
+          <p>Az akusztikus gitár teste üreges, ez erősíti fel a húrok hangját. Az elektromos gitáré legtöbbször tömör: a rezgést hangszedő alakítja át elektromos jellé, és az erősítő szólaltatja meg.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

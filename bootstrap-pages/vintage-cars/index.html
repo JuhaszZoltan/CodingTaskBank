@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Névtelen oldal</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top bg-dark" data-bs-theme="dark" aria-label="Főmenü">
+    <div class="container">
+      <a class="navbar-brand" href="#">Oldtimer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu"
+        aria-controls="main-menu" aria-expanded="false" aria-label="Menü">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-menu">
+        <span class="navbar-text">Menüpontok</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- Diasor -->
+    <div id="slides" class="carousel slide my-4" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#slides" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1. dia"></button>
+        <button type="button" data-bs-target="#slides" data-bs-slide-to="1" aria-label="2. dia"></button>
+        <button type="button" data-bs-target="#slides" data-bs-slide-to="2" aria-label="3. dia"></button>
+      </div>
+      <div class="carousel-inner">
+          <div class="carousel-item active">
+            <!-- a kép helye -->
+            <div class="carousel-caption d-none d-md-block">
+              <p class="h2">Béreljen klasszikust!</p>
+              <p>Nálunk minden régi óriást megtalál.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <!-- a kép helye -->
+            <div class="carousel-caption d-none d-md-block">
+              <p class="h2">A keleti blokktól Hollywoodig</p>
+              <p class="h2">Az 1960 és 1990 közötti autógyártás remekművei közül válogathat.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <!-- a kép helye -->
+            <div class="carousel-caption d-none d-md-block">
+              <p class="h2">Élje át újra a gyerekkorát!</p>
+              <p>Ezek a matuzsálemek mindenki szívében ott hagytak egy kis nosztalgiát.</p>
+            </div>
+          </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#slides" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Előző</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#slides" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Következő</span>
+      </button>
+    </div>
+
+    <h1 class="my-4">Veteránautó-kölcsönzés</h1>
+
+    <!-- Rólunk -->
+    <section id="about">
+      <h2>Rólunk</h2>
+      <p>
+        Az <strong>Oldtimer Veteránautó-kölcsönző</strong> küldetése, hogy visszahozza a múlt egy igen
+        jellemző szeletét. Autóinkat a legkülönbözőbb korokból válogattuk össze, hogy visszarepíthessük
+        Önt az elmúlt évszázad autóipari csodáinak birodalmába.
+      </p>
+    </section>
+
+    <!-- Kínálat -->
+    <section id="fleet">
+      <h2>Kínálatunk</h2>
+      <div>
+        <div class="mb-4">
+          <article class="card h-100">
+            <img class="card-img-top" src="images/trabant.svg" alt="Trabant 601">
+            <div class="card-body">
+              <h3 class="card-title h4">Trabant 601</h3>
+              <p class="h5">Ár: 2.500 Ft. / óra</p>
+              <p class="card-text">A Trabant keletnémet gépkocsitípus, a zwickaui VEB Sachsenring gyártotta. Kelet-Németországban ez volt a legelterjedtebb autó.</p>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="btn btn-primary">Foglalás</a>
+            </div>
+          </article>
+        </div>
+        <div class="mb-4">
+          <article class="card h-100">
+            <img class="card-img-top" src="images/moskvich.svg" alt="Moszkvics 408">
+            <div class="card-body">
+              <h3 class="card-title h4">Moszkvics 408</h3>
+              <p class="h5">$8.50</p>
+              <p class="card-text">A Moszkvicsokat Moszkvában gyártotta a Moszkovszkij Zavod Malolitrazsnih Avtomobilej (MZMA). A 408-as 1964-ben jelent meg, és akár a 120 km/h-s sebességet is elérte.</p>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="btn btn-primary">Foglalás</a>
+            </div>
+          </article>
+        </div>
+        <div class="mb-4">
+          <article class="card h-100">
+            <img class="card-img-top" src="images/delorean.svg" alt="DeLorean DMC-12">
+            <div class="card-body">
+              <h3 class="card-title h4">DeLorean DMC-12</h3>
+              <p class="h5">Ár: 12.000 huf / óra</p>
+              <p class="card-text">Ezt a sportautót a John DeLorean alapította DeLorean Motor Company gyártotta 1981 és 1982 között. A Vissza a jövőbe filmekben egy átalakított példánya volt az időgép.</p>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="btn btn-primary">Foglalás</a>
+            </div>
+          </article>
+        </div>
+        <div class="mb-4">
+          <article class="card h-100">
+            <img class="card-img-top" src="images/cadillac.svg" alt="Cadillac Fleetwood Brougham">
+            <div class="card-body">
+              <h3 class="card-title h4">Cadillac Fleetwood Brougham</h3>
+              <p class="h5">15 000 Ft</p>
+              <p class="card-text">Amerikai luxusautó, az első példányai 1977-ben gurultak ki a gyár kapuján. A Fleetwood név a legjobban felszerelt modelleknek járt.</p>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="btn btn-primary">Foglalás</a>
+            </div>
+          </article>
+        </div>
+        <div class="mb-4">
+          <article class="card h-100">
+            <img class="card-img-top" src="images/ferrari.svg" alt="Ferrari 348">
+            <div class="card-body">
+              <h3 class="card-title h4">Ferrari 348</h3>
+              <p class="h5">18.000,- Ft</p>
+              <p class="card-text">A 348-as 1989 és 1995 között készült, középen elhelyezett V8-as motorral.</p>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="btn btn-primary">Foglalás</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nem elérhető autók -->
+    <section id="unavailable">
+      <h2>Most nem elérhető autóink</h2>
+      <p id="unavailable-list"></p>
+    </section>
+
+    <!-- Hírlevél -->
+    <section id="newsletter">
+      <h2>Feliratkozás a hírlevélre</h2>
+      <p>Értesüljön elsőként az akcióinkról és az új autóinkról!</p>
+      <form action="#newsletter">
+        <label class="visually-hidden" for="newsletter-email">E-mail-cím</label>
+        <input type="email" class="form-control mb-3" id="newsletter-email" placeholder="E-mail-cím" required>
+        <button type="submit" class="btn btn-secondary">Feliratkozás</button>
+      </form>
+    </section>
+
+    <!-- Vélemény -->
+    <section id="review">
+      <h2>Bérelt már nálunk?</h2>
+      <form id="review-form" novalidate>
+        <div class="mb-3">
+          <label class="form-label" for="review-text">Mondja el a véleményét!</label>
+          <textarea class="form-control" id="review-text" rows="3"></textarea>
+          <div class="invalid-feedback">Kérjük, írjon néhány szót a beküldés előtt!</div>
+        </div>
+        <button type="submit" class="btn btn-secondary">Beküldés</button>
+      </form>
+      <p id="review-message" class="alert alert-success mt-3 d-none" role="status"></p>
+    </section>
+  </main>
+
+  <!-- Kapcsolat -->
+  <footer id="contact" class="mt-5 py-5 bg-dark text-white text-center">
+    <address class="container mb-0">
+      Oldtimer Veteránautó-kölcsönző<br>
+      9999 Régihalom, Fő út 1.<br>
+      Telefon: +36 55 555 5555<br>
+      E-mail: <a class="link-light" href="mailto:kapcsolat@oldtimer.example">kapcsolat@oldtimer.example</a>
+    </address>
+  </footer>
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

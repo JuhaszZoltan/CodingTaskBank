@@ -1,0 +1,5 @@
+Cím: Túravezetés
+Szöveg: A Kékhegy még a Mátránál is magasabb: 1337 méter magasan fekvő tája és különlegesen jó levegője évtizedek óta vonzza a turistákat. Vezetett gyalogtúráinkra egész évben lehet jelentkezni.
+Gomb: Tovább az árlistára (a #prices részre ugrik)
+Kép: images/outside.jpg
+Helyettesítő szöveg: Faházak a havas fenyőerdő szélén

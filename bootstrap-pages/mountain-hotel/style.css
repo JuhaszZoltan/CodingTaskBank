@@ -1,0 +1,38 @@
+.main-nav {
+  background-color: #17365c;
+}
+
+section,
+footer {
+  scroll-margin-top: 56px;
+}
+
+.hero {
+  height: 75vh;
+  min-height: 25rem;
+  background: linear-gradient(#0006, #0006), url("images/evening.jpg") center / cover;
+}
+
+#prices {
+  background: linear-gradient(to right, #17365c, #2f74b5);
+}
+
+.chat {
+  background: url("images/valley.jpg") center / cover;
+}
+
+.question,
+.answer {
+  padding: 0.5rem;
+  background-color: #ffe9bd;
+}
+
+.answer {
+  color: #17365c;
+}
+
+.answer:empty {
+  display: none;
+}
+
+/* Innentől írd a saját szabályaidat! */

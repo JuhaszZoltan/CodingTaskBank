@@ -1084,6 +1084,135 @@
       ]
     },
     {
+      "id": "bootstrap-pages",
+      "title": "Bootstrap-weboldalak",
+      "description": "Félkész oldalak befejezése Bootstrap 5-tel, saját CSS-sel és JavaScripttel, kiszolgáló nélkül.",
+      "languages": [
+        "html-css"
+      ],
+      "tasks": [
+        {
+          "id": "printing-history",
+          "title": "Nyomtatás",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: hivatkozások és képek a kész oldalba, a rács átállítása, űrlap és árszámítás JavaScripttel."
+        },
+        {
+          "id": "trolleybus",
+          "title": "Trolibusz",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: képek rácsban, számozott rajz és felsorolás egymás mellett, járatkereső és „Fel” gomb JavaScripttel."
+        },
+        {
+          "id": "logic-games",
+          "title": "Logikai játékok",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: hasábok cseréje, képes blokkok, lépésszámító űrlap és rekordböngésző csúszka JavaScripttel."
+        },
+        {
+          "id": "guitar",
+          "title": "Gitár",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: hasábok, hanglejátszó, felugró nagyítás, típusválasztó képcserével és hangmagasság-számoló JavaScripttel."
+        },
+        {
+          "id": "paralympic-sports",
+          "title": "Paralimpia",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: menü és hasábok rendbetétele, kártya, és adatfájlból épített, kattintható sportágválasztó JavaScripttel."
+        },
+        {
+          "id": "mineral-water",
+          "title": "Ásványvíz",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: menü, táblázatok és űrlap rendbetétele, és szabályok alapján dolgozó címkeolvasó JavaScripttel."
+        },
+        {
+          "id": "lake-balaton",
+          "title": "Balaton",
+          "level": "középhaladó",
+          "time": "90 perc",
+          "summary": "Középhaladó feladat Bootstrap 5-tel: füles oldal átrendezése, képaláírások, és kereshető hallista JavaScripttel."
+        },
+        {
+          "id": "vintage-cars",
+          "title": "Oldtimer",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: egy autókölcsönző félkész oldala diasorral, kártyákkal, adatfájlból kiírt listával és ellenőrzött űrlappal."
+        },
+        {
+          "id": "pasta-factory",
+          "title": "Tésztaüzem",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: egy kézműves tésztaüzem oldala nagy fejlécképpel, termékkártyákkal, kiszámolt heti akcióval és nyereményjátékkal."
+        },
+        {
+          "id": "kettlebell",
+          "title": "Kettlebell",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: otthoni edzést népszerűsítő oldal kerek képekkel, árkártyákkal, formázott árakkal és véletlen gyakorlattal."
+        },
+        {
+          "id": "pastry-shop",
+          "title": "Cukrászda",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: cukrászda oldala két töréspontos rácsban álló termékekkel, üzenetküldő űrlappal és szerencsesüti-sorsolóval."
+        },
+        {
+          "id": "development-center",
+          "title": "Fejlesztőközpont",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: gyerekfoglalkozásokat bemutató oldal háttérképes fejléccel, két töréspontos ráccsal, felépített listával és űrlapellenőrzéssel."
+        },
+        {
+          "id": "space-cinema",
+          "title": "Űrmozi",
+          "level": "vizsgaszint",
+          "time": "90 perc",
+          "summary": "Vizsgaszintű feladat: mozi oldala hibás műsortáblázattal, filmkártyákkal, hírlevéllel és görgetésre megjelenő gombbal."
+        },
+        {
+          "id": "mountain-hotel",
+          "title": "Hegyi szálloda",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: szálloda oldala szolgáltatásokkal, árkártyákkal és kérdezőfelülettel, amely az oldal újratöltése után is emlékszik."
+        },
+        {
+          "id": "parking-garage",
+          "title": "Parkolóház",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: parkolóház oldala felugró ablakokkal, hibás HTML javításával, mezőnként jelzett űrlaphibákkal és futó parkolóórával."
+        },
+        {
+          "id": "event-agency",
+          "title": "Rendezvényszervező",
+          "level": "haladó",
+          "time": "100 perc",
+          "summary": "Haladó feladat: rendezvényszervező oldala mezőnkénti hibaüzenetekkel, gépelés közbeni ellenőrzéssel és felugró visszaigazolással."
+        },
+        {
+          "id": "burger-restaurant",
+          "title": "Hamburgerező",
+          "level": "haladó",
+          "time": "120 perc",
+          "summary": "Haladó feladat: étterem oldala adatokból felépített, szűrhető étlappal és asztalfoglalással, amely az időpontot is ellenőrzi."
+        }
+      ]
+    },
+    {
       "id": "angular",
       "title": "Angular",
       "description": "Frontendfeladatok Angular 22-vel és TypeScripttel, az egyoldalas alkalmazástól a kész kiszolgálóra épülő nyilvántartásig.",

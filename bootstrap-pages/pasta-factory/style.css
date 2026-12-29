@@ -1,0 +1,36 @@
+:root {
+  --brand: #51181b;
+}
+
+body {
+  line-height: 1.5;
+}
+.bg-brand {
+  background-color: var(--brand);
+}
+
+.btn-brand {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--brand);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #7a2a2e;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #7a2a2e;
+}
+
+section,
+footer {
+  scroll-margin-top: 56px;
+}
+
+.hero {
+  background-color: #c98a3c;
+}
+
+.hero-text {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #fffffff0;
+}
+
+/* Innentől írd a saját szabályaidat! */

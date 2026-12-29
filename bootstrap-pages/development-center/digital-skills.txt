@@ -1,0 +1,5 @@
+Kép: images/digital.jpg
+Helyettesítő szöveg: Két gyerek örömében felugrik egy laptop előtt
+Cím: Okos foglalkozások
+Leírás: A gyerekek megtanulják biztonságosan használni a digitális világ lehetőségeit. A foglalkozás a kritikus gondolkodást és a problémamegoldást is fejleszti. Általános iskolásoknak ajánljuk.
+Gomb: További információ

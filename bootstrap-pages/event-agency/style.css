@@ -1,0 +1,19 @@
+.btn-brand {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #1f7a9c;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #175e78;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #175e78;
+}
+
+section {
+  scroll-margin-top: 56px;
+}
+
+.hero-text {
+  padding: 1rem;
+  background-color: #ffffffe0;
+}
+
+/* Innentől írd a saját szabályaidat! */

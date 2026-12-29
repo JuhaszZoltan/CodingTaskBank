@@ -1,0 +1,17 @@
+/* A menü 56 képpont magas, és mindig a képernyő tetején áll. */
+body {
+  padding-top: 56px;
+}
+
+section {
+  padding-bottom: 25px;
+  border-bottom: 2px solid #9696969c;
+  scroll-margin-top: 56px;
+}
+
+h2 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+/* Innentől írd a saját szabályaidat! */

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <header class="container text-center py-4">
+    <h1 class="display-3">Trolibusz</h1>
+    <p class="lead">Gumikerekes, mint a busz, árammal megy, mint a villamos. Az áramot két rúdon át, a felsővezetékből kapja.</p>
+  </header>
+
+  <nav id="menu">
+    <ul class="container nav nav-pills nav-fill">
+      <li class="nav-item"><a class="nav-link" href="#history">Története</a></li>
+      <li class="nav-item"><a class="nav-link" href="#drive">Hajtása</a></li>
+      <li class="nav-item"><a class="nav-link" href="#parts">Felépítése</a></li>
+      <li class="nav-item"><a class="nav-link" href="#wires">Felsővezeték</a></li>
+    </ul>
+  </nav>
+
+  <main class="container py-4">
+    <div>
+      <img src="images/ikarus-280.jpg" alt="Ikarus 280T">
+      <p>Ikarus 280T, csuklós</p>
+      <img src="images/ikarus-411.svg" alt="Ikarus 411T">
+      <p>Ikarus 411T, szóló</p>
+      <img src="images/man.jpg" alt="MAN NGE152">
+      <p>MAN NGE152, csuklós</p>
+      <img src="images/solaris.jpg" alt="Solaris Trollino 18">
+      <p>Solaris Trollino 18, csuklós</p>
+    </div>
+
+    <div class="row">
+      <section id="history" class="col-lg-6">
+        <h2>Története</h2>
+        <p>Az elsőt Werner von Siemens építette 1882-ben, Berlin mellett, egy 540 méteres próbapályára. A vezetéken akkor még egy kis görgős kocsi gurult, és kábel kötötte a járműhöz. Ezt a kocsit angolul <em>trolley</em>-nak hívták, innen jön a trolibusz neve.</p>
+        <p>A mai, kétrudas áramszedő az 1920-as években terjedt el.</p>
+      </section>
+      <section id="drive" class="col-lg-6">
+        <h2>Hajtása</h2>
+        <p>A dízelmotor álló helyzetben leáll, és csak szűk fordulatszám-tartományban erős, ezért sebességváltó kell hozzá. A villanymotornak nem kell: már álló helyzetből is teljes erővel húz.</p>
+        <p>A troli így rángatás nélkül indul, a meredek utcákat pedig könnyebben veszi, mint a busz.</p>
+      </section>
+    </div>
+
+    <section id="parts">
+      <h2>Felépítése</h2>
+      <p>A rajzon egy csehszlovák gyártmány, a Škoda 14Tr látható. A csak a trolibuszra jellemző részek félkövérek.</p>
+      <ul>
+        <li><strong>Felsővezeték</strong></li>
+        <li>Viszonylatjelző tábla</li>
+        <li>Visszapillantó tükör</li>
+        <li>Fényszóró</li>
+        <li>Első ajtó</li>
+        <li>Hajtott hátsó tengely</li>
+        <li>Második és harmadik ajtó</li>
+        <li>Kormányzott első tengely</li>
+        <li>Díszléc</li>
+        <li><strong>Kötéldob</strong></li>
+        <li><strong>Lehúzó kötél</strong></li>
+        <li><strong>Az áramszedő csúszófeje</strong></li>
+        <li><strong>Áramszedő</strong></li>
+        <li><strong>Rögzítőlíra</strong></li>
+        <li><strong>Elektromos berendezés</strong></li>
+        <li>Pályaszám</li>
+      </ul>
+      <img src="images/parts.png" alt="Trolibusz rajza számozott részekkel">
+    </section>
+
+    <div class="row">
+      <section id="wires" class="col-lg-6">
+        <h2>Felsővezeték</h2>
+        <p>A villamosnál a sín az áramkör másik fele. A trolinak nincs sínje, ezért két vezetékre van szüksége. A feszültség a legtöbb városban 600 volt egyenáram.</p>
+        <p>Ahol két vezetékpár keresztezi egymást, ott a két pólust el kell szigetelni. Ezen a rövid szakaszon nincs áram, a troli lendületből gurul át rajta, a vezetőt pedig hangjelzés figyelmezteti.</p>
+      </section>
+      <section id="lines" class="col-lg-6">
+        <h2>Budapesti járatok</h2>
+        <p>Az első troli 1933-ban indult Óbudán, 7-es jelzéssel. A pesti hálózat első vonalát 1949. december 21-én, Sztálin 70. születésnapján adták át, ezért lett 70-es. A többi szám is innen folytatódik.</p>
+        <form>
+          <label for="line">Melyik járat érdekel?</label>
+          <select id="line"></select>
+        </form>
+        <p id="stops"></p>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="to-top">Fel</button>
+
+  <script src="data.js"></script>
+</body>
+</html>

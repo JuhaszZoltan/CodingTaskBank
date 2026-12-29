@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <nav id="top" class="navbar navbar-expand bg-light justify-content-center">
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="#">Magyarok</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Sportágak</a></li>
+    </ul>
+  </nav>
+
+  <main class="container py-4">
+    <h1>Paralimpia*</h1>
+
+    <p>A paralimpia a mozgássérült, a látássérült és az értelmi fogyatékossággal élő sportolók legnagyobb versenye. Az előzménye egy 1948-as angliai íjászverseny volt, háborús sérülteknek. Az első nyári játékokat 1960-ban Rómában, az első télit 1976-ban Svédországban rendezték.</p>
+
+    <section id="hungarians">
+      <h2>Magyarok a paralimpián</h2>
+      <div class="row">
+        <div class="col-lg-4">
+          <h3>Az első érmek</h3>
+          <p>Magyarország 1972-ben, Heidelbergben vett részt először a paralimpián. Fejes András atlétikában bronzérmet szerzett, ez volt az első magyar érem. Az első aranyra 1976-ig kellett várni: Tauber Zoltán nyerte Torontóban, asztaliteniszben.</p>
+          <p>A magyar paralimpiai mozgalom története: https://hparalimpia.hu/tortenet</p>
+        </div>
+        <div class="col-lg-8">
+          <h3>Kategóriák</h3>
+          <p>A sportolók kategóriákba kerülnek aszerint, hogy a sérülésük mennyire hat a teljesítményükre. Így nem az nyer, akinek enyhébb a sérülése.</p>
+          <p>A versenyzők között vannak: mozgássérültek; látássérültek; értelmi fogyatékossággal élők. A siket sportolóknak külön világversenyük van, a siketlimpia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sports">
+      <h2>Sportágak</h2>
+      <div>
+        <button type="button" data-season="summer">Nyári</button>
+        <button type="button" data-season="winter">Téli</button>
+        <span id="count"></span>
+      </div>
+      <div id="icons"></div>
+      <div id="details">
+        <p id="name">Asztalitenisz</p>
+        <p id="season">Nyári sportág</p>
+        <p id="text">Kattints egy sportág rajzára!</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

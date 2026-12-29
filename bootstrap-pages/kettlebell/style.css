@@ -1,0 +1,29 @@
+section {
+  scroll-margin-top: 56px;
+}
+
+.hero {
+  padding: 8rem 0;
+  background: radial-gradient(circle at 0 100%, #ff9d5c 0 22%, transparent 22.3%),
+    radial-gradient(circle at 100% 0, #ffb37f 0 16%, transparent 16.3%),
+    linear-gradient(160deg, #b8322a, #7d1f2d);
+}
+
+.hero h1 {
+  font-size: calc(1.6rem + 3vw);
+}
+
+#prices h3 {
+  font-size: 1rem;
+}
+
+#prices {
+  background: linear-gradient(to right, #7d1f2d, #b8322a);
+}
+
+/* Pipa a felsorolásjelek helyén */
+.checks {
+  list-style-type: "✓ ";
+}
+
+/* Innentől írd a saját szabályaidat! */

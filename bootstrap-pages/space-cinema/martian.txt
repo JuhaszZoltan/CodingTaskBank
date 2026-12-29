@@ -1,0 +1,6 @@
+Kép: images/martian.svg
+Helyettesítő szöveg: Kupola a vörös sziklák között, mellette egy zöld hajtás
+Címke: Újdonság (a text-bg-danger osztállyal)
+Cím: A marsi
+Leírás: Andy Weir regényéből készült. Mark Watney amerikai asztronauta egyedül marad a Marson, és azzal kell túlélnie, ami a bázison maradt. A tudományos részletei miatt is sokan szeretik.
+Vetítések: szerda 20:00; csütörtök 8:00, 12:00

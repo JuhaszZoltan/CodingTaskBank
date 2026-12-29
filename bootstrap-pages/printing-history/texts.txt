@@ -1,0 +1,35 @@
+HIVATKOZÁSOK
+
+Johannes Gutenberg -> https://hu.wikipedia.org/wiki/Johannes_Gutenberg
+Alois Senefelder -> https://hu.wikipedia.org/wiki/Alois_Senefelder
+William Henry Fox Talbot -> https://hu.wikipedia.org/wiki/William_Henry_Fox_Talbot
+
+
+KÉPEK
+
+images/hand-typesetting.jpg -> Kézi szedés: a betűk fakazettákban
+images/offset-press.jpg -> Ofszetnyomó gép
+images/press-console.jpg -> Nyomdagép vezérlőpultja
+
+
+ÚJ RÉSZ
+
+Plakátnyomtatás
+
+Egy plakát ára a papír méretétől és fajtájától függ. Számold ki, mennyibe kerül a tiéd!
+
+Szélesség (mm)
+Magasság (mm)
+
+Papír
+Pauszpapír, 115 g/m² -> 38 Ft/dm²
+Matt, vastag papír, 120 g/m² -> 32 Ft/dm²
+Matt fotópapír, 180 g/m² -> 45 Ft/dm²
+Fényes fotópapír, 200 g/m² -> 48 Ft/dm²
+Kreatív kartonpapír, 300 g/m² -> 65 Ft/dm²
+
+Kiszámolom
+
+A plakát területe: ... dm²
+A papír ára: ... Ft/dm²
+Fizetendő: ... Ft

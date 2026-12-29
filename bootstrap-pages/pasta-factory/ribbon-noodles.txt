@@ -1,0 +1,6 @@
+Kép: images/fettuccine.svg
+Helyettesítő szöveg és név: Durum szalageper
+Kategória: durumtészták
+Kiszerelés: 500 g
+Ár: 450 Ft
+Cikkszám: 7108

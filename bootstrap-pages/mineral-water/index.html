@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <nav class="navbar navbar-expand-sm bg-dark fixed-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Zúgó-forrás</a>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link">Az ásványvíz</a></li>
+        <li class="nav-item"><a class="nav-link">Összetevők</a></li>
+        <li class="nav-item"><a class="nav-link">Címkeolvasó</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Mi van a palackban?</h1>
+
+    <section id="about">
+      <h2>Az ásványvíz</h2>
+      <div>
+        <div>
+          <h3>Mitől ásványvíz?</h3>
+          <p>A természetes ásványvíz védett, föld alatti rétegből jön. Fertőtleníteni nem szabad, és az összetétele alig változik.</p>
+        </div>
+        <div>
+          <h3>Honnan vannak benne az ásványok?</h3>
+          <p>A beszivárgó esővíz évekig, akár évezredekig halad a kőzetek között, és közben kiold belőlük valamennyit. Mészkőből például kalcium és hidrogén-karbonát kerül bele, dolomitból magnézium is.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ingredients">
+      <h2>Összetevők</h2>
+      <p>A Zúgó-forrás vize kitalált, de ilyen ásványvíz lehetne. Egy liter ennyi milligrammot tartalmaz:</p>
+      <div class="row">
+        <div class="col-4">
+          <p>Kationok</p>
+            <table>
+              <tr><td>Nátrium</td><td>Na+</td><td>28,5</td></tr>
+              <tr><td>Kálium</td><td>K+</td><td>3,2</td></tr>
+              <tr><td>Kalcium</td><td>Ca2+</td><td>168,0</td></tr>
+              <tr><td>Magnézium</td><td>Mg2+</td><td>54,6</td></tr>
+            </table>
+        </div>
+        <div class="col-4">
+        </div>
+        <div class="col-4">
+          <p>Anionok</p>
+            <table>
+              <tr><td>Klorid</td><td>Cl−</td><td>22,0</td></tr>
+              <tr><td>Szulfát</td><td>SO42−</td><td>72,0</td></tr>
+              <tr><td>Hidrogén-karbonát</td><td>HCO3−</td><td>738,0</td></tr>
+              <tr><td>Fluorid</td><td>F−</td><td>0,4</td></tr>
+            </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="label-reader">
+      <h2>Címkeolvasó</h2>
+      <p>Írd be egy palack címkéjéről az adatokat (mg/l), és megmutatom, mit írhat rá a gyártó!</p>
+      <form id="water-form">
+            <label for="sodium">Nátrium</label>
+            <input type="number" id="sodium" value="28.5">
+            <label for="calcium">Kalcium</label>
+            <input type="number" id="calcium" value="168">
+            <label for="magnesium">Magnézium</label>
+            <input type="number" id="magnesium" value="54.6">
+            <label for="chloride">Klorid</label>
+            <input type="number" id="chloride" value="22">
+            <label for="sulfate">Szulfát</label>
+            <input type="number" id="sulfate" value="72">
+            <label for="bicarbonate">Hidrogén-karbonát</label>
+            <input type="number" id="bicarbonate" value="738">
+            <label for="fluoride">Fluorid</label>
+            <input type="number" id="fluoride" value="0.4">
+      </form>
+      <h3>Ezt írhatja rá:</h3>
+      <ul id="labels"></ul>
+    </section>
+  </main>
+
+  <footer>
+    A határértékek forrása: <a href="https://eur-lex.europa.eu/eli/dir/2009/54/oj" target="_blank">2009/54/EK irányelv, III. melléklet</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

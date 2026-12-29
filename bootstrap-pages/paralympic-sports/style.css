@@ -1,0 +1,36 @@
+body {
+  color: #14402b;
+}
+
+h1,
+h2 {
+  color: #c02b20;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #14402b;
+}
+
+.navbar .nav-link {
+  margin: 0 12px;
+  padding: 8px 16px;
+  color: white;
+  font-weight: bold;
+  background-color: #c02b20;
+  border-radius: 16px;
+}
+
+/* A rajzok gombjai: ezt az osztályt a JavaScript adja hozzájuk */
+.icon {
+  width: 72px;
+  height: 72px;
+  margin: 3px;
+  padding: 6px;
+  background-color: white;
+  border: 2px solid #cfd8d3;
+  border-radius: 12px;
+}
+
+.icon img {
+  width: 100%;
+  height: 100%;
+}

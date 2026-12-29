@@ -1,0 +1,30 @@
+body {
+  color: #33373b;
+}
+
+h2 {
+  color: #2f4f4f;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+.picture {
+  padding: 24px;
+  text-align: center;
+  background-color: #ffeebf;
+  border-left: 12px solid #8b8f94;
+  border-radius: 20px;
+}
+
+fieldset {
+  padding: 16px;
+  background-color: #ffeebf;
+  border-radius: 20px;
+}
+
+footer {
+  color: white;
+  background-color: #5c6166;
+}

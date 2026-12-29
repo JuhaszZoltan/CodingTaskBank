@@ -1,0 +1,5 @@
+Azonosító: app-modal
+Cím: Mobilalkalmazás
+Kép: images/app-screen.jpg
+Helyettesítő szöveg: Az alkalmazás térképe: útvonal a kijelölt parkolóhelyhez
+Szöveg: A parkolóházunkba mobilalkalmazással is regisztrálhat. Az applikációval könnyedén azonosíthatja magát a beléptető kapunál, és az alkalmazás a kijelölt parkolóhelyhez is elnavigálja.

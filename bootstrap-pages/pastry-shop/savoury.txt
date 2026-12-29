@@ -1,0 +1,5 @@
+Kép: images/savoury.jpg
+Helyettesítő szöveg: Tésztába tekert virslik, szemekkel díszítve
+Cím: Sós sütemények
+Leírás: A sós nassolnivalóinkat azoknak ajánljuk, akik kevésbé édesszájúak. Vegán és mindenmentes változatban is kaphatók.
+Gomb: Tovább

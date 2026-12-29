@@ -1,0 +1,5 @@
+Kép: images/online.jpg
+Helyettesítő szöveg: Hárman ülnek egymás mellett, a számítógépük előtt
+Cím: Online csapatépítés
+Leírás: Ha a kollégák túl messze dolgoznak egymástól, vagy nem lehet személyesen találkozni, számos online csapatépítő játékból választhatnak.
+Gomb: További információ

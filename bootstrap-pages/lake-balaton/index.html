@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="page-header">
+    <h1 class="display-2 text-center">Balaton</h1>
+  </header>
+
+  <main class="container pb-4">
+    <div class="nav nav-tabs" role="tablist">
+      <button type="button" class="nav-link active" data-bs-toggle="tab" data-bs-target="#about" role="tab">Névjegy</button>
+      <button type="button" class="nav-link" data-bs-toggle="tab" data-bs-target="#nature" role="tab">Élővilág</button>
+      <button type="button" class="nav-link" data-bs-toggle="tab" data-bs-target="#sport" role="tab">Sport</button>
+      <button type="button" class="nav-link" data-bs-toggle="tab" data-bs-target="#art" role="tab">Művészet</button>
+    </div>
+
+    <div class="tab-content">
+      <div id="about" class="tab-pane active" role="tabpanel">
+        <div>
+          <div>
+            <h2>Névjegy</h2>
+            <table>
+              <tr><td>Terület</td><td>596 km2</td></tr>
+              <tr><td>Hosszúság</td><td>77 km</td></tr>
+              <tr><td>Szélesség</td><td>1,5–11 km</td></tr>
+              <tr><td>Átlagos mélység</td><td>3,5 m</td></tr>
+              <tr><td>Legnagyobb mélység</td><td>10,2 m</td></tr>
+              <tr><td>A part hossza</td><td>235 km</td></tr>
+              <tr><td>Tengerszint feletti magasság</td><td>104 m</td></tr>
+            </table>
+            <img src="images/map.png" alt="A Balaton helye Magyarország térképén">
+          </div>
+          <div>
+            <p>A Balaton Közép-Európa legnagyobb tava, Magyarországon sokan csak a magyar tengernek hívják. Sekély, ezért nyáron gyorsan felmelegszik: jó benne fürödni, és a vízi sportoknak is kedvez. Az északi partján régi vulkánok tanúhegyei állnak.</p>
+            <p>A neve a szláv „blato” szóból jön, ami mocsarat, sarat jelent. A rómaiak Pelsónak hívták, ez sekély tavat jelentett.</p>
+            <p>A német Plattensee név is „lapos tó”. Lehet, hogy csak azért ilyen, mert a németül beszélők a blatno szóba a platten szót hallották bele.</p>
+            <p>A Balaton fővárosa címet Keszthely viseli, de Siófok és Balatonfüred is annak tartja magát a saját partján.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="nature" class="tab-pane" role="tabpanel">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2>Növények</h2>
+            <p>A part mentén nád, gyékény és káka nő, a vízben hínár. Nádasból egyre kevesebb van: 2012-ben 1230, 2017-ben már csak 1205 hektárt mértek. A legtöbb az északi parton maradt meg.</p>
+            <img src="images/reeds.jpg" alt="Nádas a tó partján">
+            <p>Nádas a kenesei parton</p>
+          </div>
+          <div class="col-lg-8">
+            <h2>Halak</h2>
+            <p>A Balatonban 15–17 halfaj él, a halak négyötöde keszegféle. Itt az őshonos fajok közül válogathatsz.</p>
+            <input type="search" id="search" placeholder="Keress a nevek között!" aria-label="Keresés">
+            <div>
+              <div>
+                <div id="fish-list"></div>
+              </div>
+              <div>
+                <p id="help">Kattints egy hal nevére!</p>
+                <figure id="fish-card" hidden>
+                  <a id="fish-link" href="#" target="_blank"><img id="fish-image" src="images/asp.jpg" alt=""></a>
+                  <figcaption>
+                    <strong id="fish-name"></strong> (<em id="fish-latin"></em>)
+                    <span id="other-names"></span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="sport" class="tab-pane" role="tabpanel">
+        <h2>Sport</h2>
+        <p>Szekrényessy Kálmán volt az első, aki átúszta a Balatont: 1880. augusztus 29-én, Siófok és Balatonfüred között, 14 kilométeren. A mai Balaton-átúszás 1983-ban indult, Révfülöp és Balatonboglár között, és 5,2 kilométer hosszú.</p>
+        <p>A Kékszalag a tavat megkerülő vitorlásverseny, Fonyód és Badacsony között pedig evezve kelhetsz át.</p>
+        <img src="images/sailboat.jpg" alt="Vitorlás hatalmas fehér vitorlával">
+        <p>A Nemere II. 2015-ben</p>
+      </div>
+
+      <div id="art" class="tab-pane" role="tabpanel">
+        <h2>Művészet</h2>
+        <p>A festők az 1850-es években fedezték fel a tavat: megfestette Mészöly Géza, Szinyei Merse Pál, Csók István és Egry József is. Jókai Mór Az arany ember című regényében a Balaton is szerepel, Eötvös Károly pedig könyvet írt Utazás a Balaton körül címmel.</p>
+        <p>A legismertebb balatoni nyomozó Ötvös Csöpi, akit Bujtor István talált ki és játszott el.</p>
+        <img src="images/seuso-plate.jpg" alt="Római ezüsttál domborműve, vadászok lakomája">
+        <p>A Seuso-tál, rajta a PELSO felirattal</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="data.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+:root {
+  --wood: #7a4a21;
+}
+
+body {
+  color: #2d2723;
+  background-color: #fdfaf4;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--wood);
+}
+
+h3 {
+  margin-top: 24px;
+}

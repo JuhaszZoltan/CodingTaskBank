@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <header>
+    <h1>Egyszemélyes logikai játékok</h1>
+  </header>
+
+  <main class="container py-4">
+    <section id="hanoi">
+      <div class="row">
+        <div class="col-md-8">
+          <h2>Hanoi tornyai</h2>
+          <p>Három rúdból és egyre kisebb korongokból áll.</p>
+          <p>A tornyot az első rúdról az utolsóra kell átraknod úgy, hogy egyszerre csak egy korongot mozgathatsz, és nagyobb korong nem kerülhet kisebbre.</p>
+          <p>Édouard Lucas francia matematikus találta ki 1883-ban. Egy legenda is tartozik hozzá: szerzetesek egy 64 korongos tornyot raknak át, és ha elkészülnek, véget ér a világ. Nem kell sietned: ha másodpercenként egyet lépnek, akkor is több mint 580 milliárd évig dolgoznak.</p>
+          <form id="hanoi-form">
+            <label for="disks">Korongok száma:</label>
+            <input type="number" id="disks" value="3">
+            <button type="submit">Hány lépés?</button>
+          </form>
+          <p id="steps"></p>
+        </div>
+        <div class="col-md-4 picture">
+        </div>
+      </div>
+    </section>
+
+    <section id="tangram">
+      <div class="row">
+        <div class="col-md-6">
+          <h2>Tangram</h2>
+          <p>Kínából származik, és a 19. század elején Európában is divatba jött. Hét darabból áll: két nagy, egy közepes és két kis háromszögből, egy négyzetből és egy paralelogrammából.</p>
+          <p>A darabokból állatokat, embereket, tárgyakat rakhatsz ki. Mind a hetet fel kell használnod, és egyik sem fedheti a másikat.</p>
+        </div>
+        <div class="col-md-6 picture">
+          <img src="images/tangram.svg" alt="Tangram: négyzetté összerakott hét darab">
+        </div>
+      </div>
+    </section>
+
+    <section id="rubik">
+      <div class="row">
+        <div class="col-md-8">
+          <h2>Rubik-kocka</h2>
+          <p>Rubik Ernő 1974-ben készítette el, a boltokban először Bűvös kocka néven lehetett kapni. Az összekevert kockát úgy kell visszaforgatni, hogy minden oldala egyszínű legyen.</p>
+          <fieldset>
+            <p>Magyar rekordok 2023-ban</p>
+            <table>
+              <tr><td>Méret</td><td id="size">3×3</td></tr>
+              <tr><td>Idő</td><td id="time">5,56</td></tr>
+              <tr><td>Név</td><td id="holder">Slezák Gábor</td></tr>
+            </table>
+            <input type="range" id="size-slider" min="2" aria-label="A kocka mérete">
+          </fieldset>
+        </div>
+        <div class="col-md-4 picture">
+          <img src="images/cube-3.svg" id="cube" alt="Rubik-kocka, 3×3">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-3 text-center">
+    A játékokról bővebben a Wikipédián olvashatsz.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

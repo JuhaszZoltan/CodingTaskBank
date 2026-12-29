@@ -1,0 +1,8 @@
+Cím: Tankönyv
+Az ár elemének azonosítója: book-price
+Felsorolás:
+- A mester leghíresebb könyve (kiemelve)
+- Kifejezetten kezdőknek íródott
+- Teljes edzéstervet tartalmaz, amely megalapozza a későbbi fejlődést
+- Remek kiegészítő edzés más sportok mellé is
+Gomb: Megrendelés

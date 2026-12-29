@@ -1,0 +1,18 @@
+:root {
+  --bottle-green: #1f6f4a;
+}
+
+body {
+  padding-top: 56px;
+  color: #24443a;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--bottle-green);
+}
+
+section {
+  margin-bottom: 32px;
+}

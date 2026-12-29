@@ -1,0 +1,25 @@
+:root {
+  --lake-blue: #0b3d6b;
+}
+
+body {
+  background-color: #eef5fb;
+}
+
+h1,
+h2 {
+  color: var(--lake-blue);
+}
+
+.nav-tabs {
+  margin-top: -42px;
+}
+
+.nav-tabs .nav-link {
+  color: var(--lake-blue);
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.nav-tabs .nav-link.active {
+  background-color: white;
+}

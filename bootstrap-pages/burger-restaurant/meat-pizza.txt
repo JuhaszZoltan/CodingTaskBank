@@ -1,0 +1,5 @@
+Név: Húsimádó pizza
+Kategória: pizza
+Leírás: BBQ-hús, sonka, szalámi, kolbász és szalonna, úgy, hogy épp ne folyjon le a tésztáról.
+Ár: 5 490 Ft
+Kép: images/meat-pizza.png

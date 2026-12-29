@@ -1,0 +1,5 @@
+Kép: images/mustang.svg
+Helyettesítő szöveg: 1970 Ford Mustang Boss 302
+Név: 1970 Ford Mustang Boss 302
+Ár: 20 000 Ft / óra
+Leírás: Az 1969-ben és 1970-ben készült Boss 302 a Mustang sportos változata. Nem összekeverendő a 2012-ben újraélesztett, azonos nevű modellel.

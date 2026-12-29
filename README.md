@@ -209,6 +209,30 @@ Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok
 | [Sóoldat](javascript/salt-solution/README.md) | középhaladó | 60 perc |
 | [Erdei vasút](javascript/forest-railway/README.md) | középhaladó | 60 perc |
 
+### Bootstrap-weboldalak
+
+Félkész oldalak befejezése Bootstrap 5-tel, saját CSS-sel és JavaScripttel, kiszolgáló nélkül.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Nyomtatás](bootstrap-pages/printing-history/README.md) | középhaladó | 75 perc |
+| [Trolibusz](bootstrap-pages/trolleybus/README.md) | középhaladó | 75 perc |
+| [Logikai játékok](bootstrap-pages/logic-games/README.md) | középhaladó | 75 perc |
+| [Gitár](bootstrap-pages/guitar/README.md) | középhaladó | 75 perc |
+| [Paralimpia](bootstrap-pages/paralympic-sports/README.md) | középhaladó | 75 perc |
+| [Ásványvíz](bootstrap-pages/mineral-water/README.md) | középhaladó | 75 perc |
+| [Balaton](bootstrap-pages/lake-balaton/README.md) | középhaladó | 90 perc |
+| [Oldtimer](bootstrap-pages/vintage-cars/README.md) | vizsgaszint | 90 perc |
+| [Tésztaüzem](bootstrap-pages/pasta-factory/README.md) | vizsgaszint | 90 perc |
+| [Kettlebell](bootstrap-pages/kettlebell/README.md) | vizsgaszint | 90 perc |
+| [Cukrászda](bootstrap-pages/pastry-shop/README.md) | vizsgaszint | 90 perc |
+| [Fejlesztőközpont](bootstrap-pages/development-center/README.md) | vizsgaszint | 90 perc |
+| [Űrmozi](bootstrap-pages/space-cinema/README.md) | vizsgaszint | 90 perc |
+| [Hegyi szálloda](bootstrap-pages/mountain-hotel/README.md) | haladó | 100 perc |
+| [Parkolóház](bootstrap-pages/parking-garage/README.md) | haladó | 100 perc |
+| [Rendezvényszervező](bootstrap-pages/event-agency/README.md) | haladó | 100 perc |
+| [Hamburgerező](bootstrap-pages/burger-restaurant/README.md) | haladó | 120 perc |
+
 ### Angular
 
 Frontendfeladatok Angular 22-vel és TypeScripttel, az egyoldalas alkalmazástól a kész kiszolgálóra épülő nyilvántartásig.

@@ -1,0 +1,29 @@
+body {
+  color: #293647;
+}
+
+.hero {
+  padding: 80px 16px;
+  background-color: #1d2530;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero h1 {
+  color: white;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.6rem;
+}
+
+.panel {
+  height: 100%;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.paper {
+  background-color: #e6e6cb;
+}
