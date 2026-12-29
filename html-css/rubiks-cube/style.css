@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 15px;
+  color: #000000;
+  background-color: #ededc1;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+}
+
+/* A kép és a cím egymás mellett, függőlegesen középen */
+header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+#title-image {
+  width: auto;
+}
+
+p {
+  text-align: justify;
+}
+
+.fact {
+  padding: 7px;
+  font-size: 85%;
+}

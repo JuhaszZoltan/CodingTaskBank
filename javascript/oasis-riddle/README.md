@@ -10,6 +10,7 @@ Egy oázisban tevék és struccok isznak. Összesen 23 fejük és 62 lábuk van.
 |---|---|
 | [`index.html`](index.html) | a kész oldal; csak a `script` elemet kell hozzáadnod |
 | [`style.css`](style.css) | a kész stíluslap, benne az `error` és a `success` osztály |
+| [`oasis.png`](images/oasis.png), [`desert.jpg`](images/desert.jpg) | az oldal képei |
 
 Az oldal elemei, amelyekre szükséged lesz:
 
@@ -71,4 +72,4 @@ A helyes választ neked kell megtalálnod.
 
 ## Forrás
 
-Az ötlet a 2018. októberi emelt szintű informatika ismeretek érettségi 4. feladatából származik (Oktatási Hivatal): [feladatlap](https://dload-oktatas.educatio.hu/erettsegi/feladatok_2018osz_emelt/e_infoism_18okt_fl.pdf). A szöveget, a számokat és az oldalt lecseréltük; a HTML- és CSS-részt készen adjuk, a visszajelzést bővítettük.
+Az ötlet a 2018. októberi emelt szintű informatika ismeretek érettségi 4. feladatából származik (Oktatási Hivatal): [feladatlap](https://dload-oktatas.educatio.hu/erettsegi/feladatok_2018osz_emelt/e_infoism_18okt_fl.pdf). A szöveget, a számokat és az oldalt lecseréltük; a HTML- és CSS-részt készen adjuk, a visszajelzést bővítettük. A képek az eredeti forráscsomagból valók.

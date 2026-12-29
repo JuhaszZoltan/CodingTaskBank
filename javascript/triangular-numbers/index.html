@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Háromszögszámok</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Háromszögszámok</h1>
+    <p>
+      Rakj ki kavicsokból háromszöget: az első sorba egy kavics kerüljön, a másodikba kettő, a harmadikba három!
+      Ahány kavics így összesen kell, az egy háromszögszám. Az <var>n</var>-edik háromszögszám:
+    </p>
+    <p class="formula">h<sub>n</sub> = 1 + 2 + 3 + … + n = n · (n + 1) / 2</p>
+
+    <h2>Az első 50 háromszögszám</h2>
+    <p id="numbers"></p>
+
+    <h2>Számítás</h2>
+    <form id="calculator" novalidate>
+      <label for="index">n =</label>
+      <input type="number" id="index" min="1" max="99">
+      <button type="submit">Kiszámolom</button>
+    </form>
+    <p id="result" role="status"></p>
+    <pre id="triangle"></pre>
+
+    <h2>Háromszögszám-e?</h2>
+    <form id="checker" novalidate>
+      <label for="number">Szám:</label>
+      <input type="number" id="number" min="1">
+      <button type="submit">Megnézem</button>
+    </form>
+    <p id="answer" role="status"></p>
+  </main>
+</body>
+</html>

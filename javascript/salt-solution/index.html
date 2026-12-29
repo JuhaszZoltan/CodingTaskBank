@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sóoldat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Sóoldat</h1>
+    <img src="images/flasks.jpg" id="photo" alt="Lombikok és kémcsövek kék fényben">
+    <p>
+      Az oldat oldószerből és oldott anyagból áll. A sóoldatban a víz az oldószer, a só az oldott anyag. A
+      töménységét gyakran tömegszázalékban adják meg: az oldott anyag tömege az <strong>egész oldat</strong>
+      tömegének hány százaléka.
+    </p>
+    <ul>
+      <li><strong>Telítetlen</strong> oldatban még több só is feloldódna.</li>
+      <li><strong>Telített</strong> oldatban pont annyi só van, amennyi az adott hőmérsékleten feloldódhat.</li>
+      <li>Ami ezen felül van, az oldatlanul a pohár alján marad.</li>
+    </ul>
+    <p class="formula">m/m% = m<sub>só</sub> / (m<sub>só</sub> + m<sub>víz</sub>) · 100</p>
+
+    <h2>Hány százalékos?</h2>
+    <form id="calculator">
+      <p>
+        <label for="salt">Só:</label>
+        <input type="number" id="salt" min="0" step="any"> g
+        <label for="water">Víz:</label>
+        <input type="number" id="water" min="0" step="any"> g
+      </p>
+    </form>
+    <p>Eredmény: <strong id="percent">?</strong> m/m%</p>
+    <p id="message" role="status"></p>
+    <progress id="saturation" max="1" value="0" aria-label="Telítettség"></progress>
+  </main>
+</body>
+</html>

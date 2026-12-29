@@ -15,7 +15,7 @@ Miért van minden címeren élénk piros, kék és arany? És hogyan nyomtatták
 
 ## Követelmények
 
-- A főmappában `index.html`, a `css` mappában `style.css`, az `images` mappában a képek legyenek.
+- Az `index.html` és a `style.css` egymás mellett legyen, a képek az `images` mappában.
 - Keretrendszert ne használj, és formázás csak a stíluslapban legyen.
 - Ami a hét kártyában közös, azt a stíluslapban **egyszer** írd le!
 - A kész HTML-ben az [ellenőrző](https://validator.w3.org/#validate_by_upload) ne találjon hibát.

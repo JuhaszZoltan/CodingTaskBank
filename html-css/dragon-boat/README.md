@@ -9,12 +9,12 @@ Egy evezősklub új tagokat keres a sárkányhajójába. Az oldalukat a legtöbb
 | fájl | mire való |
 |---|---|
 | [`texts.txt`](texts.txt) | az oldal minden szövege, `UTF-8` kódolással |
-| [`race.svg`](images/race.svg) | a fejléc képe |
+| [`race.jpg`](images/race.jpg) | a fejléc képe, egy verseny fotója |
 | [`drummer.svg`](images/drummer.svg), [`paddlers.svg`](images/paddlers.svg), [`helm.svg`](images/helm.svg) | a dobos, az evezősök és a kormányos |
 
 ## Követelmények
 
-- A főmappában `index.html`, a `css` mappában `style.css`, az `images` mappában a képek legyenek.
+- Az `index.html` és a `style.css` egymás mellett legyen, a képek az `images` mappában.
 - **Bootstrap 5**-öt használj, a [hivatalos oldalról](https://getbootstrap.com/) csatolva. JavaScript nem kell hozzá.
 - Amire van Bootstrap-osztály, azt azzal oldd meg! Saját médialekérdezést ne írj.
 - A kész HTML-ben az [ellenőrző](https://validator.w3.org/#validate_by_upload) ne találjon hibát.
@@ -33,7 +33,7 @@ Egy evezősklub új tagokat keres a sárkányhajójába. Az oldalukat a legtöbb
 
 | # | feladat |
 |---|---|
-| 4. | A fejléc tetején a `race.svg` áll, teljes szélességben, rugalmasan. Alatta középre igazítva az egyes szintű címsor, a mottó kiemelt bekezdésként (`lead`) és a menü. |
+| 4. | A fejléc tetején a `race.jpg` áll, teljes szélességben, rugalmasan. Alatta középre igazítva az egyes szintű címsor, a mottó kiemelt bekezdésként (`lead`) és a menü. |
 | 5. | A menü `nav` elemben lévő három link: a „Története”, a „Ki mit csinál a hajóban?” és a „Versenytávok” részhez ugrik. A linkek között legyen vízszintes margó! |
 | 6. | A négy alcím kettes szintű címsor. A „Története” szövege két bekezdés. |
 | 7. | A „Ki mit csinál a hajóban?” rész három oszlop: a kép, alatta hármas szintű címsorként a szerep neve, majd a leírása. Telefonon egymás alatt, `md` mérettől egymás mellett álljanak, köztük mindkét esetben térközzel! |
@@ -55,7 +55,7 @@ Egy evezősklub új tagokat keres a sárkányhajójába. Az oldalukat a legtöbb
 
 Így néz ki a kész oldal 1100 képpont szélesen:
 
-![A kész oldal szélesen: fent a verseny képe, alatta három oszlop, legalul a táblázat és a felsorolás egymás mellett](images/preview-wide.png)
+![A kész oldal szélesen: fent a verseny fotója, alatta három oszlop, legalul a táblázat és a felsorolás egymás mellett](images/preview-wide.png)
 
 És így 360 képpont szélesen:
 
@@ -73,4 +73,4 @@ A sortörések nálad máshová eshetnek. A két mintakép nem része az oldalna
 
 ## Forrás
 
-Az ötlet a 2019. májusi középszintű informatika ismeretek érettségi 4. feladatából származik (Oktatási Hivatal): [feladatlap](https://dload-oktatas.educatio.hu/erettsegi/feladatok_2019tavasz_kozep/k_infoism_19maj_fl.pdf). A szöveget, a képeket és a kért formázást átdolgoztuk, a feladatot a mobilos nézettel egészítettük ki.
+Az ötlet a 2019. májusi középszintű informatika ismeretek érettségi 4. feladatából származik (Oktatási Hivatal): [feladatlap](https://dload-oktatas.educatio.hu/erettsegi/feladatok_2019tavasz_kozep/k_infoism_19maj_fl.pdf). A szöveget és a kért formázást átdolgoztuk, a feladatot a mobilos nézettel egészítettük ki. A verseny fotója az eredeti forráscsomagból való, a három szerep képe saját rajz.

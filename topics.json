@@ -954,6 +954,13 @@
           "level": "alapvizsga",
           "time": "60 perc",
           "summary": "Alapvizsga-szintű feladat: weboldal drótváz alapján, saját stíluslappal, telefonra és széles képernyőre."
+        },
+        {
+          "id": "rubiks-cube",
+          "title": "Rubik-kocka",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: ismertető oldal ismétlődő háttérképpel, felső indexszel, több bekezdéses listával és telefonos nézettel."
         }
       ]
     },
@@ -1052,6 +1059,20 @@
           "level": "középhaladó",
           "time": "60 perc",
           "summary": "Középhaladó feladat: csúszka, egymásba ágyazott ciklus, ciklussal épített táblázat és rádiógombos villámkérdés."
+        },
+        {
+          "id": "triangular-numbers",
+          "title": "Háromszögszámok",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: ciklusok, saját függvények és két ellenőrzött űrlap egy matematikai érdekességhez."
+        },
+        {
+          "id": "salt-solution",
+          "title": "Sóoldat",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: két beviteli mezőből gépelés közben számolt tömegszázalék, üzenetekkel és telítettségjelzővel."
         },
         {
           "id": "forest-railway",

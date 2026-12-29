@@ -179,6 +179,7 @@ Weboldalak kész szövegből és képekből: szabályos HTML, saját stíluslap 
 | [Címertan](html-css/coat-of-arms/README.md) | alapvizsga | 60 perc |
 | [Sárkányhajó](html-css/dragon-boat/README.md) | alapvizsga | 60 perc |
 | [Merített papír](html-css/handmade-paper/README.md) | alapvizsga | 60 perc |
+| [Rubik-kocka](html-css/rubiks-cube/README.md) | középhaladó | 60 perc |
 
 ### JavaScript és TypeScript
 
@@ -204,6 +205,8 @@ Kész weboldalak életre keltése: események, számolás, feltételek, ciklusok
 | [Sárgatúró](javascript/easter-curd/README.md) | kezdő | 45 perc |
 | [Tevék és struccok](javascript/oasis-riddle/README.md) | kezdő | 45 perc |
 | [Hány kézfogás?](javascript/complete-graphs/README.md) | középhaladó | 60 perc |
+| [Háromszögszámok](javascript/triangular-numbers/README.md) | középhaladó | 60 perc |
+| [Sóoldat](javascript/salt-solution/README.md) | középhaladó | 60 perc |
 | [Erdei vasút](javascript/forest-railway/README.md) | középhaladó | 60 perc |
 
 ### Angular

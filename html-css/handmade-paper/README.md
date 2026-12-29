@@ -18,7 +18,7 @@ Egy kézműves műhely papírmerítést tanít, és egy rövid útmutatót szere
 
 ## Követelmények
 
-- A főmappában `index.html`, a `css` mappában `style.css`, az `images` mappában a képek legyenek.
+- Az `index.html` és a `style.css` egymás mellett legyen, a képek az `images` mappában.
 - Keretrendszert ne használj, és formázás csak a stíluslapban legyen.
 - Az alap a telefonos nézet legyen, a szélest egyetlen médialekérdezés adja hozzá!
 - A kész HTML-ben az [ellenőrző](https://validator.w3.org/#validate_by_upload) ne találjon hibát.

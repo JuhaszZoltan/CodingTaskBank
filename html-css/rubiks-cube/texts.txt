@@ -1,0 +1,13 @@
+Rubik-kocka
+A világ egyik legismertebb logikai játéka. Rubik Ernő 1974-ben készítette el az első működő példányt, és 1975. január 30-án jelentette be a szabadalmát. Azóta rengeteg hasonló játék született, a legtöbbjük ugyanúgy egymásba kapaszkodó, tengelyek körül elforduló elemekből áll.
+Variációk száma
+A kocka 43 252 003 274 489 856 000 különböző állásba forgatható, ez körülbelül 43 · 1018.
+Ha valaki másodpercenként fordítana egyet a kockán, és minden állás csak egyszer kerülne elő, akkor is több mint 1370 milliárd évig tartana végignézni az összeset.
+Kirakási módszerek
+Tucatnyi módszer létezik, a legtöbb erre a háromra épül:
+Rétegről rétegre
+Ez a legismertebb és az egyik legegyszerűbb módszer, a legtöbb kirakó ezzel kezdi. Elkészül az első réteg: előbb egy kereszt, aztán a sarkok. Utána jön a középső réteg négy éle, végül a harmadik réteg.
+Sarkok először
+Előbb mind a nyolc sarok a helyére kerül. Ezután a középső szeleteket már úgy is lehet forgatni, hogy a sarkok a helyükön maradnak, így az élek gyorsan beállíthatók. Nagy átlátóképesség kell hozzá.
+Élek először
+Az előző fordítottja: itt a tizenkét él kerül előbb a helyére, és csak utána a sarkok. A bekötött szemű kirakásnál is külön kezelik az éleket és a sarkokat.
