@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LEVELS = ("kezdő", "középhaladó", "vizsgaszint", "haladó")
+LEVELS = ("kezdő", "alapvizsga", "középhaladó", "vizsgaszint", "haladó")
 errors = []
 
 topics = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))["topics"]

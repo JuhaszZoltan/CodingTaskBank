@@ -2,9 +2,22 @@
 
 Gyakorló feladatok témánként, a könnyebbtől a nehezebb felé. Minden feladathoz tartozik leírás, ha kell, forrásfájl, és egy minta vagy ellenőrző táblázat, amellyel összevetheted a saját eredményedet. Mintamegoldás szándékosan nincs.
 
-A feladatok neveit és adatait kitaláltuk.
+A feladatok neveit és adatait többnyire kitaláltuk. Néhány feladat ötlete régi érettségiből származik: ezeknek a végén ott a forrás.
 
 ## Feladatok
+
+### Python
+
+Konzolos programok az ágazati alapvizsga szintjén: adatfájl beolvasása saját osztályba, majd válaszok a nevezetes algoritmusokkal.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Pontverseny jegyekből](python/class-points/README.md) | kezdő | 45 perc |
+| [A Titanic utasai](python/titanic-survivors/README.md) | alapvizsga | 60 perc |
+| [Sportfesztivál](python/sports-festival/README.md) | alapvizsga | 60 perc |
+| [Gyertyaműhely](python/candle-workshop/README.md) | alapvizsga | 60 perc |
+| [A legkisebb egyedi szám](python/lowest-unique-number/README.md) | alapvizsga | 70 perc |
+| [Tóparti triatlon](python/lake-triathlon/README.md) | alapvizsga | 70 perc |
 
 ### C# fájlbeolvasás
 
@@ -34,6 +47,45 @@ Egyablakos asztali programok vezérlőkkel és eseményekkel.
 |---|---|---|
 | [Edzésnapló](winforms/workout-log/README.md) | kezdő | 45 perc |
 | [Zsebpénz-napló](winforms/pocket-money/README.md) | kezdő | 60 perc |
+| [Utazósebesség](winforms/cruising-speed/README.md) | alapvizsga | 60 perc |
+| [Mézeskalács-műhely](winforms/gingerbread-workshop/README.md) | alapvizsga | 60 perc |
+| [DNS-ellenőrző](winforms/dna-checker/README.md) | alapvizsga | 60 perc |
+| [Toronyóra](winforms/clock-tower/README.md) | alapvizsga | 60 perc |
+| [Famatuzsálemek](winforms/ancient-trees/README.md) | alapvizsga | 75 perc |
+
+### Egységtesztelés xUnittal
+
+Kész vagy félkész osztályokhoz írt automatikus tesztek: a tesztekkel hibát keresel, vagy megírod, ami hiányzik.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Kötetszámok római számmal](xunit/roman-numerals/README.md) | kezdő | 45 perc |
+| [Benzinkút: két árváltozás között](xunit/fuel-prices/README.md) | alapvizsga | 60 perc |
+| [Törtek egyszerűsítése](xunit/fractions/README.md) | alapvizsga | 60 perc |
+| [Armstrong-számok, előbb a teszt](xunit/armstrong-numbers/README.md) | alapvizsga | 60 perc |
+
+### SQL-lekérdezések
+
+Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapcsolótábláig.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Lakásfelújítás](sql/flat-renovation/README.md) | kezdő | 45 perc |
+| [Olvasói szavazás](sql/reader-survey/README.md) | alapvizsga | 60 perc |
+| [Vízállás](sql/water-levels/README.md) | alapvizsga | 60 perc |
+| [Gitárosok és zenekarok](sql/guitar-bands/README.md) | alapvizsga | 60 perc |
+| [Trolihálózat](sql/trolley-lines/README.md) | alapvizsga | 60 perc |
+| [Kockaverseny](sql/cube-contest/README.md) | középhaladó | 60 perc |
+
+### ASP.NET Core MVC
+
+Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Az év madara](aspnet-mvc/birds-of-the-year/README.md) | kezdő | 60 perc |
+| [Könyvtárkereső](aspnet-mvc/library-finder/README.md) | alapvizsga | 60 perc |
+| [Gyógyfürdők](aspnet-mvc/thermal-baths/README.md) | alapvizsga | 60 perc |
 
 ### ASP.NET Core Web API
 
@@ -44,9 +96,23 @@ REST API-k kész adatbázisból, végpontokkal és ellenőrzött hibaválaszokka
 | [Kockavár társasjáték-kölcsönző](aspnet-api/board-game-library/README.md) | vizsgaszint | 80 perc |
 | [Fenyőliget karácsonyfa-telep](aspnet-api/christmas-tree-lot/README.md) | vizsgaszint | 80 perc |
 
+### Hálózatok (Packet Tracer)
+
+Otthoni és kisvállalati hálózatok felépítése, beállítása és javítása Cisco Packet Tracerben.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Otthoni iroda](networking/home-office/README.md) | kezdő | 45 perc |
+| [Városi könyvtár](networking/town-library/README.md) | alapvizsga | 60 perc |
+| [Gokartpálya](networking/go-kart-track/README.md) | alapvizsga | 60 perc |
+| [Kisvasút](networking/narrow-gauge-railway/README.md) | alapvizsga | 60 perc |
+| [Pékség két telephellyel](networking/bakery-two-sites/README.md) | alapvizsga | 60 perc |
+| [Edzőterem: hat hiba a hálózatban](networking/gym-troubleshooting/README.md) | alapvizsga | 60 perc |
+
 A szintek jelentése:
 
 - **kezdő:** a témával most ismerkedőknek, sokszor tippekkel vagy részletes útmutatóval;
+- **alapvizsga:** akkora feladat, mint az ágazati alapvizsga egy-egy része, legfeljebb nagyjából egy óra;
 - **középhaladó:** a téma alapjait már ismered, és önállóan használod;
 - **vizsgaszint:** becslésünk szerint akkora falat, mint a technikusi vizsga hasonló része;
 - **haladó:** hosszabb vagy összetettebb annál.

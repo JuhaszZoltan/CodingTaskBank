@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 275" width="424" height="275" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="422.5" height="273.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H416.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H423.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Famatuzsálemek</text>
+<path d="M398 11 l8 8 M406 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M372 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(2.0 11.0)">
+<text x="20.0" y="61.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Azonosító:</text>
+<rect x="140" y="42" width="90" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="147.0" y="58.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">101</text>
+<line x1="212" y1="42" x2="212" y2="66" stroke="#8c97a6"/>
+<line x1="212" y1="54.0" x2="230" y2="54.0" stroke="#8c97a6"/>
+<path d="M217 50 l4 -4 l4 4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<path d="M217 58 l4 4 l4 -4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<rect x="260" y="41" width="140" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="330.0" y="59.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Keresés</text>
+<rect x="20" y="80" width="380" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="28.0" y="95.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Vén Tölgy (kocsányos tölgy)</text>
+<text x="20.0" y="135.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Kerület (cm):</text>
+<rect x="140" y="116" width="90" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="147.0" y="132.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">612</text>
+<line x1="212" y1="116" x2="212" y2="140" stroke="#8c97a6"/>
+<line x1="212" y1="128.0" x2="230" y2="128.0" stroke="#8c97a6"/>
+<path d="M217 124 l4 -4 l4 4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<path d="M217 132 l4 4 l4 -4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<text x="20.0" y="169.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Magasság (m):</text>
+<rect x="140" y="150" width="90" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="147.0" y="166.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">24</text>
+<line x1="212" y1="150" x2="212" y2="174" stroke="#8c97a6"/>
+<line x1="212" y1="162.0" x2="230" y2="162.0" stroke="#8c97a6"/>
+<path d="M217 158 l4 -4 l4 4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<path d="M217 166 l4 4 l4 -4" fill="none" stroke="#5d6878" stroke-width="1.3"/>
+<rect x="260" y="115" width="140" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="330.0" y="133.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Mérés rögzítése</text>
+<rect x="20" y="190" width="380" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="28.0" y="205.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Fák száma: 12</text>
+<rect x="20" y="220" width="380" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="28.0" y="235.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Legvastagabb: Kastélykerti óriás, 655 cm</text>
+</g>
+</svg>

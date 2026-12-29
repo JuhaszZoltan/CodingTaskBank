@@ -1,6 +1,55 @@
 {
   "topics": [
     {
+      "id": "python",
+      "title": "Python",
+      "description": "Konzolos programok az ágazati alapvizsga szintjén: adatfájl beolvasása saját osztályba, majd válaszok a nevezetes algoritmusokkal.",
+      "tasks": [
+        {
+          "id": "class-points",
+          "title": "Pontverseny jegyekből",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: egy kis adatfájl beolvasása saját osztályba, saját metódus, összegzés, átlag és maximumkeresés holtversennyel."
+        },
+        {
+          "id": "titanic-survivors",
+          "title": "A Titanic utasai",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat valódi történelmi adatokkal: összegzés, százalék, minimumkeresés, keresés bekért adatra és fájlba írás."
+        },
+        {
+          "id": "sports-festival",
+          "title": "Sportfesztivál",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: soronként több szám tárolása listában, egymásba ágyazott ciklusok, ellenőrzött bekérés és maximumkeresés."
+        },
+        {
+          "id": "candle-workshop",
+          "title": "Gyertyaműhely",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: egy félkész program befejezése, az osztály kiegészítése, összegzés egy adott napig és fájlba írás."
+        },
+        {
+          "id": "lowest-unique-number",
+          "title": "A legkisebb egyedi szám",
+          "level": "alapvizsga",
+          "time": "70 perc",
+          "summary": "Alapvizsga-szintű, gondolkodtatóbb feladat: egy tippelős játék nyertesének megkeresése saját függvényekkel, listákkal és fájlba írással."
+        },
+        {
+          "id": "lake-triathlon",
+          "title": "Tóparti triatlon",
+          "level": "alapvizsga",
+          "time": "70 perc",
+          "summary": "Alapvizsga-szintű feladat időadatokkal: átváltás másodpercre és vissza saját függvényekkel, minimumkeresés több szempont szerint."
+        }
+      ]
+    },
+    {
       "id": "csharp-file-reading",
       "title": "C# fájlbeolvasás",
       "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.",
@@ -74,6 +123,153 @@
           "level": "kezdő",
           "time": "60 perc",
           "summary": "Kezdő Windows Forms-feladat tippekkel: eseménykezelés, számolás mezőkben, megerősítő ablak, a végén a `ComboBox` használata."
+        },
+        {
+          "id": "cruising-speed",
+          "title": "Utazósebesség",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű Windows Forms-feladat: két beírt szám ellenőrzése, számolás képlettel, tizedesjegyek kiírása és maximumkeresés mezőben."
+        },
+        {
+          "id": "gingerbread-workshop",
+          "title": "Mézeskalács-műhely",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű Windows Forms-feladat: `ComboBox` feltöltése kódból, készlet nyilvántartása mezőkben, hibaüzenet a felületen."
+        },
+        {
+          "id": "dna-checker",
+          "title": "DNS-ellenőrző",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű Windows Forms-feladat: szöveg ellenőrzése gépelés közben, gomb engedélyezése és tiltása, betűk megszámolása ciklussal."
+        },
+        {
+          "id": "clock-tower",
+          "title": "Toronyóra",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű Windows Forms-feladat: kétirányú átváltó, állapot nyilvántartása logikai mezőben, keresés tömbben, vezérlők letiltása."
+        },
+        {
+          "id": "ancient-trees",
+          "title": "Famatuzsálemek",
+          "level": "alapvizsga",
+          "time": "75 perc",
+          "summary": "Alapvizsga-szintű Windows Forms-feladat adatfájllal: beolvasás saját osztályba, keresés azonosító alapján, adat módosítása ellenőrzéssel."
+        }
+      ]
+    },
+    {
+      "id": "xunit",
+      "title": "Egységtesztelés xUnittal",
+      "description": "Kész vagy félkész osztályokhoz írt automatikus tesztek: a tesztekkel hibát keresel, vagy megírod, ami hiányzik.",
+      "tasks": [
+        {
+          "id": "roman-numerals",
+          "title": "Kötetszámok római számmal",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő xUnit-feladat: az első tesztprojekt, `[Fact]` és `[Theory]` tesztek egy kész metódushoz, majd egy elrejtett hiba megkeresése."
+        },
+        {
+          "id": "fuel-prices",
+          "title": "Benzinkút: két árváltozás között",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű xUnit-feladat: egy dátumokkal számoló osztály tesztelése `[Theory]` tesztekkel, két elrejtett hiba megkeresése és javítása."
+        },
+        {
+          "id": "fractions",
+          "title": "Törtek egyszerűsítése",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű xUnit-feladat: egy saját osztály konstruktorának, metódusának és kivételeinek tesztelése, két elrejtett hiba javításával."
+        },
+        {
+          "id": "armstrong-numbers",
+          "title": "Armstrong-számok, előbb a teszt",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű xUnit-feladat fordított sorrendben: előbb a teszteket írod meg, utána a három hiányzó metódust, lépésről lépésre."
+        }
+      ]
+    },
+    {
+      "id": "sql",
+      "title": "SQL-lekérdezések",
+      "description": "Adatbázisok lekérdezése és módosítása MariaDB-ben, egy táblától a kapcsolótábláig.",
+      "tasks": [
+        {
+          "id": "flat-renovation",
+          "title": "Lakásfelújítás",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat: egy adatbázis és egyetlen tábla létrehozása, majd szűrés, számított oszlop és csoportosítás SQL-ben."
+        },
+        {
+          "id": "reader-survey",
+          "title": "Olvasói szavazás",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: két összekapcsolt tábla módosítása és lekérdezése, hiányzó értékekkel, `JOIN`-nal és csoportosítással."
+        },
+        {
+          "id": "water-levels",
+          "title": "Vízállás",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: mérési adatok tisztítása és lekérdezése, dátumokkal, legkisebb és legnagyobb értékkel, havi átlaggal."
+        },
+        {
+          "id": "guitar-bands",
+          "title": "Gitárosok és zenekarok",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: kapcsolótábla létrehozása összetett kulccsal, majd lekérdezések három táblából."
+        },
+        {
+          "id": "trolley-lines",
+          "title": "Trolihálózat",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat: járatok és megállók kész kapcsolótáblával, amely a sorrendet is tárolja."
+        },
+        {
+          "id": "cube-contest",
+          "title": "Kockaverseny",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: egy rosszul tervezett tábla átalakítása, az öt azonos szerepű oszlopból öt sor lesz."
+        }
+      ]
+    },
+    {
+      "id": "aspnet-mvc",
+      "title": "ASP.NET Core MVC",
+      "description": "Weboldalak kész adatbázisból: lista, adatlap, keresés és űrlap Razor-nézetekkel.",
+      "tasks": [
+        {
+          "id": "birds-of-the-year",
+          "title": "Az év madara",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő MVC-feladat egyetlen kész táblával: lista és adatlap Razor-nézetekkel."
+        },
+        {
+          "id": "library-finder",
+          "title": "Könyvtárkereső",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű MVC-feladat két kapcsolt táblával: települések, könyvtáraik és egy kereső."
+        },
+        {
+          "id": "thermal-baths",
+          "title": "Gyógyfürdők",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű MVC-feladat űrlappal: gyógyfürdők listája és új fürdő felvétele ellenőrzött adatokkal."
         }
       ]
     },
@@ -95,6 +291,55 @@
           "level": "vizsgaszint",
           "time": "80 perc",
           "summary": "Vizsgaszintű REST API, középpontban a Visual Studio controller-generátorával: a generált kód hibáinak felismerése és kijavítása."
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "title": "Hálózatok (Packet Tracer)",
+      "description": "Otthoni és kisvállalati hálózatok felépítése, beállítása és javítása Cisco Packet Tracerben.",
+      "tasks": [
+        {
+          "id": "home-office",
+          "title": "Otthoni iroda",
+          "level": "kezdő",
+          "time": "45 perc",
+          "summary": "Kezdő feladat Packet Tracerben: otthoni hálózat wifi routerrel, automatikus címkiosztással és védett vezeték nélküli hálózattal."
+        },
+        {
+          "id": "town-library",
+          "title": "Városi könyvtár",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat Packet Tracerben: két hálózat összekötése egy forgalomirányítóval, konzolkábeles beállítással."
+        },
+        {
+          "id": "go-kart-track",
+          "title": "Gokartpálya",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat Packet Tracerben: egy címtartomány felosztása egyenlő alhálózatokra, majd a megtervezett hálózat felépítése."
+        },
+        {
+          "id": "narrow-gauge-railway",
+          "title": "Kisvasút",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat Packet Tracerben: forgalomirányító és kapcsoló biztonságos távoli elérése SSH-val."
+        },
+        {
+          "id": "bakery-two-sites",
+          "title": "Pékség két telephellyel",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű feladat Packet Tracerben: két telephely összekötése statikus útvonalakkal, az egyiken wifivel."
+        },
+        {
+          "id": "gym-troubleshooting",
+          "title": "Edzőterem: hat hiba a hálózatban",
+          "level": "alapvizsga",
+          "time": "60 perc",
+          "summary": "Alapvizsga-szintű hibakereső feladat Packet Tracerben: egy hibásan beállított hálózat felépítése, majd a hibák megkeresése és kijavítása."
         }
       ]
     }

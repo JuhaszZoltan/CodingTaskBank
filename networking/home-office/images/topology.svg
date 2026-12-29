@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-label="Az otthoni iroda hálózatának ábrája" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="718.5" height="328.5" rx="7" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<rect x="20" y="20" width="470" height="290" rx="8" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="540" y="20" width="160" height="290" rx="8" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="90" y1="105" x2="350" y2="150" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="90" y1="215" x2="350" y2="150" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="350" y1="150" x2="620" y2="150" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="250" y1="250" x2="350" y2="150" stroke="#14506b" stroke-width="1.8" stroke-dasharray="3 5"/>
+<line x1="420" y1="250" x2="350" y2="150" stroke="#14506b" stroke-width="1.8" stroke-dasharray="3 5"/>
+<rect x="325" y="147" width="50" height="18" rx="4" fill="#14506b"/><path d="M333 147 v-16 M367 147 v-16" stroke="#14506b" stroke-width="2.4"/><circle cx="337" cy="156" r="2" fill="#fff"/><circle cx="345" cy="156" r="2" fill="#fff"/><circle cx="353" cy="156" r="2" fill="#fff"/>
+<text x="350" y="187" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">WIFI</text>
+<rect x="70" y="87" width="40" height="27" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M90 114 v7 M79 121 h22" stroke="#14506b" stroke-width="1.8"/>
+<text x="90" y="142" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">ASZTALI</text>
+<rect x="78" y="197" width="24" height="12" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><rect x="69" y="208" width="42" height="17" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><rect x="78" y="219" width="24" height="13" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/>
+<text x="90" y="252" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">NYOMTATO</text>
+<text x="90" y="267" font-size="11.5" text-anchor="middle" fill="#5d6878" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">192.168.60.10</text>
+<rect x="241.0" y="232" width="18" height="36" rx="4" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><circle cx="250" cy="263" r="1.8" fill="#14506b"/>
+<text x="250" y="287" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">TELEFON</text>
+<rect x="407.0" y="232" width="26" height="36" rx="4" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><circle cx="420" cy="263" r="1.8" fill="#14506b"/>
+<text x="420" y="287" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">TABLET</text>
+<rect x="606" y="130" width="28" height="38" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M612 138 h16 M612 145 h16 M612 152 h16" stroke="#14506b" stroke-width="1.6"/><circle cx="620" cy="161" r="2.2" fill="#14506b"/>
+<text x="620" y="187" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">SZOLGALTATO</text>
+<text x="620" y="202" font-size="11.5" text-anchor="middle" fill="#5d6878" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">203.0.113.1</text>
+<text x="32" y="40" font-size="13" font-weight="600" fill="#14506b" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Otthon</text>
+<text x="32" y="57" font-size="12.5" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">192.168.60.0/24</text>
+<text x="552" y="40" font-size="13" font-weight="600" fill="#14506b" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Szolgáltató</text>
+<text x="552" y="57" font-size="12.5" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">203.0.113.0/30</text>
+<text x="384" y="142" font-size="11.5" text-anchor="start" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Internet port</text>
+<text x="384" y="172" font-size="11.5" text-anchor="start" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">203.0.113.2</text>
+</svg>

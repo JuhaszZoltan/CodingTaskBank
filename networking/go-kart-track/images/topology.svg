@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="A gokartpálya hálózatának ábrája" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<rect x="0.75" y="0.75" width="758.5" height="398.5" rx="7" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<rect x="20" y="60" width="220" height="320" rx="8" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="270" y="160" width="220" height="220" rx="8" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="520" y="60" width="220" height="320" rx="8" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="380" y1="60" x2="130" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="380" y1="60" x2="380" y2="225" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="380" y1="60" x2="630" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="75" y1="290" x2="130" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="185" y1="290" x2="130" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="380" y1="320" x2="380" y2="225" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="575" y1="290" x2="630" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<line x1="685" y1="290" x2="630" y2="140" stroke="#1b2330" stroke-width="1.8"/>
+<circle cx="380" cy="60" r="22" fill="#14506b"/><path d="M367 55 h10 m-4 -4 l4 4 l-4 4 M393 65 h-10 m4 -4 l-4 4 l4 4 M385 57 v-11 m-4 4 l4 -4 l4 4 M375 63 v11 m-4 -4 l4 4 l4 -4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="380" y="97" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">GOKART-RT</text>
+<rect x="103" y="126" width="54" height="28" rx="4" fill="#14506b"/><path d="M113 136 h28 m-4 -4 l4 4 l-4 4 M147 145 h-28 m4 -4 l-4 4 l4 4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="130" y="177" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">IDO-SW</text>
+<rect x="353" y="211" width="54" height="28" rx="4" fill="#14506b"/><path d="M363 221 h28 m-4 -4 l4 4 l-4 4 M397 230 h-28 m4 -4 l-4 4 l4 4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="380" y="262" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">IRODA-SW</text>
+<rect x="603" y="126" width="54" height="28" rx="4" fill="#14506b"/><path d="M613 136 h28 m-4 -4 l4 4 l-4 4 M647 145 h-28 m4 -4 l-4 4 l4 4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="630" y="177" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">VENDEG-SW</text>
+<rect x="61" y="270" width="28" height="38" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M67 278 h16 M67 285 h16 M67 292 h16" stroke="#14506b" stroke-width="1.6"/><circle cx="75" cy="301" r="2.2" fill="#14506b"/>
+<text x="75" y="327" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">IDOMERO</text>
+<rect x="165" y="272" width="40" height="27" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M185 299 v7 M174 306 h22" stroke="#14506b" stroke-width="1.8"/>
+<text x="185" y="327" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">IDO-PC</text>
+<rect x="360" y="302" width="40" height="27" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M380 329 v7 M369 336 h22" stroke="#14506b" stroke-width="1.8"/>
+<text x="380" y="357" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">IRODA-PC</text>
+<rect x="555" y="272" width="40" height="27" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M575 299 v7 M564 306 h22" stroke="#14506b" stroke-width="1.8"/>
+<text x="575" y="327" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">VENDEG-PC1</text>
+<rect x="665" y="272" width="40" height="27" rx="3" stroke="#14506b" stroke-width="1.6" fill="#ffffff"/><path d="M685 299 v7 M674 306 h22" stroke="#14506b" stroke-width="1.8"/>
+<text x="685" y="327" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">VENDEG-PC2</text>
+<text x="32" y="80" font-size="13" font-weight="600" fill="#14506b" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Időmérés</text>
+<text x="32" y="97" font-size="12.5" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">1. alhálózat</text>
+<text x="282" y="180" font-size="13" font-weight="600" fill="#14506b" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Iroda</text>
+<text x="282" y="197" font-size="12.5" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">2. alhálózat</text>
+<text x="532" y="80" font-size="13" font-weight="600" fill="#14506b" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Vendégek</text>
+<text x="532" y="97" font-size="12.5" fill="#1b2330" stroke="#e6f0f4" stroke-width="5" stroke-linejoin="round" paint-order="stroke">3. alhálózat</text>
+<text x="350" y="56" font-size="11.5" text-anchor="end" fill="#1b2330" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">G0/0</text>
+<text x="388" y="128" font-size="11.5" text-anchor="start" fill="#1b2330" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">G0/1</text>
+<text x="410" y="56" font-size="11.5" text-anchor="start" fill="#1b2330" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">G0/2</text>
+</svg>

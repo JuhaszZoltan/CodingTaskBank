@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 328" width="484" height="328" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#14506b"/></marker></defs>
+<rect x="0.75" y="0.75" width="482.5" height="326.5" rx="7" fill="#ffffff" stroke="#1b2330" stroke-width="1.5"/>
+<path d="M0.75 7.75 a7 7 0 0 1 7 -7 H476.25 a7 7 0 0 1 7 7 V30 H0.75 z" fill="#f3f5f8"/>
+<path d="M0.75 30 H483.25" stroke="#1b2330" stroke-width="1"/>
+<text x="14" y="20" font-size="13" font-weight="600" fill="#1b2330">Utazósebesség</text>
+<path d="M458 11 l8 8 M466 11 l-8 8" stroke="#5d6878" stroke-width="1.4"/>
+<path d="M432 19 h8" stroke="#5d6878" stroke-width="1.4"/>
+<g transform="translate(2.0 10.0)">
+<text x="20.0" y="61.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Útvonal:</text>
+<rect x="160" y="42" width="170" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="167.0" y="58.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic">honnan–hová</text>
+<text x="20.0" y="95.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Távolság (km):</text>
+<rect x="160" y="76" width="70" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="167.0" y="92.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="20.0" y="129.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Repülési idő (perc):</text>
+<rect x="160" y="110" width="70" height="24" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="167.0" y="126.0" font-size="12" fill="#5d6878" text-anchor="start" font-weight="400" font-style="italic"></text>
+<rect x="360" y="42" width="100" height="58" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="410.0" y="75.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Számol</text>
+<text x="20.0" y="159.0" font-size="13" fill="#1b2330" text-anchor="start" font-weight="400">Repülések:</text>
+<rect x="20" y="168" width="440" height="90" rx="2" fill="#ffffff" stroke="#8c97a6" stroke-width="1"/>
+<text x="28.0" y="187.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">Budapest–London: 1450 km, 155 perc, 561 km/h, 0,53 Mach</text>
+<text x="28.0" y="206.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">Budapest–Dubaj: 3970 km, 330 perc, 722 km/h, 0,68 Mach</text>
+<text x="28.0" y="225.0" font-size="12.5" fill="#1b2330" text-anchor="start" font-weight="400">Budapest–Bécs: 215 km, 45 perc, 287 km/h, 0,27 Mach</text>
+<rect x="20" y="270" width="310" height="22" rx="3" fill="#e6f0f4" stroke="#14506b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="28.0" y="285.7" font-size="13" fill="#14506b" text-anchor="start" font-weight="400" font-style="italic">Leggyorsabb: Budapest–Dubaj, 722 km/h</text>
+<rect x="360" y="268" width="100" height="28" rx="4" fill="#f3f5f8" stroke="#8c97a6" stroke-width="1.2"/>
+<text x="410.0" y="286.5" font-size="13" fill="#1b2330" text-anchor="middle" font-weight="500">Törlés</text>
+</g>
+</svg>
