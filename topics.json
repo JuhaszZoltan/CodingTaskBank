@@ -50,6 +50,48 @@
       ]
     },
     {
+      "id": "csharp-basics",
+      "title": "C# alapok",
+      "description": "Konzolos programok ciklussal, elágazással, tömbbel, listával és saját metódusokkal, még saját osztály nélkül.",
+      "tasks": [
+        {
+          "id": "rock-paper-scissors",
+          "title": "Kő, papír, olló a gép ellen",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: játék a számítógép ellen véletlen számmal, ismétlődő bekéréssel és saját metódusokkal."
+        },
+        {
+          "id": "fraction-simplifier",
+          "title": "Törtegyszerűsítő",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: tört egyszerűsítése a legnagyobb közös osztóval, ciklussal, maradékos osztással és saját metódusokkal."
+        },
+        {
+          "id": "armstrong-numbers",
+          "title": "Armstrong-számok nyomában",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: különleges számok keresése egymásba ágyazott ciklussal, számjegyekre bontással és saját metódusokkal."
+        },
+        {
+          "id": "quiz-night",
+          "title": "Kvízest: a csapatok értékelése",
+          "level": "kezdő",
+          "time": "60 perc",
+          "summary": "Kezdő feladat: ismeretlen számú adat bekérése, százalék, átlag, legnagyobb érték és táblázatos kiírás."
+        },
+        {
+          "id": "river-levels",
+          "title": "Árad a Kanyargó",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: számsorozat beolvasása szövegfájlból tömbbe, átlag, maximum, megszámolás, a leghosszabb növekvő szakasz és fájlba írás."
+        }
+      ]
+    },
+    {
       "id": "csharp-file-reading",
       "title": "C# fájlbeolvasás",
       "description": "Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.",
@@ -68,6 +110,41 @@
       "title": "C# LINQ",
       "description": "Konzolos programok, amelyek egy adatfájlból LINQ-lekérdezésekkel válaszolnak kérdésekre.",
       "tasks": [
+        {
+          "id": "caves",
+          "title": "A Mohos-hegység barlangjai",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: pontosvesszős fájl beolvasása saját osztályba, majd az első LINQ-lekérdezések: darabszám, átlag, szűrés, legnagyobb elem."
+        },
+        {
+          "id": "whale-watching",
+          "title": "Bálnales",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: napló beolvasása saját osztályba, időpontok átszámítása saját metódussal, egyszerű LINQ-lekérdezések és új fájl készítése."
+        },
+        {
+          "id": "island-nations",
+          "title": "Szigetvilág",
+          "level": "középhaladó",
+          "time": "60 perc",
+          "summary": "Középhaladó feladat: rövidített számok feldolgozása a beolvasáskor, számított tulajdonságok és LINQ-lekérdezések rendezéssel és szűréssel."
+        },
+        {
+          "id": "nobel-laureates",
+          "title": "Nobel-díjasok",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: valódi adatok beolvasása saját osztályba, összetett mező szétbontása, háromféle válasz egy bekért évre, és két csoportosítás (`GroupBy`)."
+        },
+        {
+          "id": "paper-planes",
+          "title": "Papírrepülő-verseny",
+          "level": "középhaladó",
+          "time": "75 perc",
+          "summary": "Középhaladó feladat: soronként öt mérés beolvasása tömbbe, a három legjobb összege számított tulajdonságként, százalék, szűrt csoportosítás és eredménylista fájlba."
+        },
         {
           "id": "hiking-tours",
           "title": "Bakancs Túraklub",

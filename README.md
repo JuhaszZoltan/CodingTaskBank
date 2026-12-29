@@ -19,6 +19,18 @@ Konzolos programok az ágazati alapvizsga szintjén: adatfájl beolvasása sajá
 | [A legkisebb egyedi szám](python/lowest-unique-number/README.md) | alapvizsga | 70 perc |
 | [Tóparti triatlon](python/lake-triathlon/README.md) | alapvizsga | 70 perc |
 
+### C# alapok
+
+Konzolos programok ciklussal, elágazással, tömbbel, listával és saját metódusokkal, még saját osztály nélkül.
+
+| feladat | szint | ajánlott idő |
+|---|---|---|
+| [Kő, papír, olló a gép ellen](csharp-basics/rock-paper-scissors/README.md) | kezdő | 60 perc |
+| [Törtegyszerűsítő](csharp-basics/fraction-simplifier/README.md) | kezdő | 60 perc |
+| [Armstrong-számok nyomában](csharp-basics/armstrong-numbers/README.md) | kezdő | 60 perc |
+| [Kvízest: a csapatok értékelése](csharp-basics/quiz-night/README.md) | kezdő | 60 perc |
+| [Árad a Kanyargó](csharp-basics/river-levels/README.md) | középhaladó | 60 perc |
+
 ### C# fájlbeolvasás
 
 Szöveges adatfájl beolvasása saját osztály példányaiba: ezzel kezdődik a legtöbb konzolos feladat.
@@ -33,6 +45,11 @@ Konzolos programok, amelyek egy adatfájlból LINQ-lekérdezésekkel válaszolna
 
 | feladat | szint | ajánlott idő |
 |---|---|---|
+| [A Mohos-hegység barlangjai](csharp-linq/caves/README.md) | középhaladó | 60 perc |
+| [Bálnales](csharp-linq/whale-watching/README.md) | középhaladó | 60 perc |
+| [Szigetvilág](csharp-linq/island-nations/README.md) | középhaladó | 60 perc |
+| [Nobel-díjasok](csharp-linq/nobel-laureates/README.md) | középhaladó | 75 perc |
+| [Papírrepülő-verseny](csharp-linq/paper-planes/README.md) | középhaladó | 75 perc |
 | [Bakancs Túraklub](csharp-linq/hiking-tours/README.md) | vizsgaszint | 60 perc |
 | [Tópart Hajózás](csharp-linq/balaton-cruises/README.md) | vizsgaszint | 60 perc |
 | [Hangtár zeneáruház](csharp-linq/music-store/README.md) | vizsgaszint | 70 perc |
